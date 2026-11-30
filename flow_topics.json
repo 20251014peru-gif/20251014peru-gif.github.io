@@ -1,15 +1,17 @@
 {
- "updated_at": "2026-11-30T12:02:10.300678+09:00",
+ "updated_at": "2026-11-30T18:16:54.356999+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
    "video_count": 12,
-   "channel_count": 8,
-   "total_views": 1019099,
-   "latest": "2026-11-30T11:05:51+09:00",
+   "channel_count": 6,
+   "total_views": 655771,
+   "latest": "2026-11-30T18:05:38+09:00",
    "video_ids": [
-    "kFzwumKLX20",
+    "kWZ6imZbebA",
+    "eFZG-5xO_44",
+    "rMKW3PaOX98",
     "PYxyqIaSrT8",
     "y6SrXYJt5Ik",
     "VzKdzz9woqQ",
@@ -17,16 +19,12 @@
     "5zSm4qTA490",
     "a8IsMmysRtE",
     "nys3GVUMlq4",
-    "RYTwTDOfxaQ",
     "uP6EBoSmyKU",
-    "j8EaDcK7Hc4",
-    "QQixhCWJ0oE"
+    "j8EaDcK7Hc4"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
-    "내일은 투자왕 - 김단테",
     "미주은 (미국주식으로 은퇴하기)",
-    "삼프로TV 3PROTV",
     "소수몽키",
     "이효석아카데미",
     "체슬리TV (박세익)",
@@ -34,12 +32,12 @@
    ],
    "subtopics": [
     {
-     "word": "데이터센터",
-     "videos": 2,
-     "channels": 2
+     "word": "청문회",
+     "videos": 3,
+     "channels": 1
     },
     {
-     "word": "청문회",
+     "word": "체슬리투자자문",
      "videos": 2,
      "channels": 1
     },
@@ -49,121 +47,17 @@
      "channels": 1
     },
     {
-     "word": "체슬리",
+     "word": "박세익",
      "videos": 2,
      "channels": 1
     },
     {
-     "word": "파산",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "국내증시",
-   "name": "국내증시",
-   "video_count": 7,
-   "channel_count": 6,
-   "total_views": 396231,
-   "latest": "2026-11-30T10:32:24+09:00",
-   "video_ids": [
-    "r1sxiryFga8",
-    "d9w9H7GbxQY",
-    "VSBsEI4W-EY",
-    "Q-P723GWh6s",
-    "-xnzcWSfCWQ",
-    "guDxpEOqiXc",
-    "xDr8yHuWbOc"
-   ],
-   "channels": [
-    "815머니톡",
-    "경제사냥꾼",
-    "달란트투자",
-    "삼프로TV 3PROTV",
-    "슈퍼개미 이세무사TV",
-    "증시각도기TV"
-   ],
-   "subtopics": [
-    {
-     "word": "코스피",
-     "videos": 5,
-     "channels": 5
-    },
-    {
-     "word": "대반전",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "월요일",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "코스닥",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "대표",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "주식",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "중국경제",
-   "name": "중국경제",
-   "video_count": 6,
-   "channel_count": 5,
-   "total_views": 593890,
-   "latest": "2026-11-29T20:55:18+09:00",
-   "video_ids": [
-    "EIq0OpXY6nA",
-    "ujEf-SGFhgs",
-    "pOR6TbDirAw",
-    "VIPxDpbTRk8",
-    "5zSm4qTA490",
-    "viuZGmgc0ZQ"
-   ],
-   "channels": [
-    "815머니톡",
-    "달란트투자",
-    "언더스탠딩",
-    "이효석아카데미",
-    "최준영 박사의 지구본 연구소"
-   ],
-   "subtopics": [
-    {
-     "word": "중국",
-     "videos": 5,
-     "channels": 4
-    },
-    {
-     "word": "반도체",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "미국",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "SK하이닉스",
+     "word": "파장",
      "videos": 2,
      "channels": 1
     },
     {
-     "word": "삼성전자",
+     "word": "전무",
      "videos": 2,
      "channels": 1
     }
@@ -173,25 +67,94 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 6,
-   "channel_count": 4,
-   "total_views": 808299,
-   "latest": "2026-11-29T20:00:00+09:00",
+   "video_count": 11,
+   "channel_count": 6,
+   "total_views": 609803,
+   "latest": "2026-11-30T18:00:25+09:00",
    "video_ids": [
-    "ujEf-SGFhgs",
-    "VIPxDpbTRk8",
+    "n6lxQk_jEU4",
+    "SZtDVqWmOMU",
+    "POuHcPBhb8c",
+    "0RfjVcszCRs",
+    "YVj7nBJq_Mc",
+    "rA96LZ6WNeY",
+    "dFQ3wUbqZW4",
+    "TxPJ8u4B1g4",
+    "uDvUt2x9c6k",
     "guDxpEOqiXc",
-    "5zSm4qTA490",
-    "qmFGDIWZ95s",
-    "QQixhCWJ0oE"
+    "5zSm4qTA490"
    ],
    "channels": [
     "815머니톡",
-    "내일은 투자왕 - 김단테",
+    "경제사냥꾼",
+    "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
+    "염블리와 함께 (염승환)",
     "이효석아카데미"
    ],
    "subtopics": [
+    {
+     "word": "SK하이닉스",
+     "videos": 7,
+     "channels": 3
+    },
+    {
+     "word": "삼성전자",
+     "videos": 6,
+     "channels": 3
+    },
+    {
+     "word": "외국인",
+     "videos": 4,
+     "channels": 3
+    },
+    {
+     "word": "코스피",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "11월",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "30일",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "국내증시",
+   "name": "국내증시",
+   "video_count": 7,
+   "channel_count": 5,
+   "total_views": 468031,
+   "latest": "2026-11-30T17:07:02+09:00",
+   "video_ids": [
+    "0RfjVcszCRs",
+    "YVj7nBJq_Mc",
+    "548ssKh5qYE",
+    "TxPJ8u4B1g4",
+    "VSBsEI4W-EY",
+    "-xnzcWSfCWQ",
+    "guDxpEOqiXc"
+   ],
+   "channels": [
+    "815머니톡",
+    "경제사냥꾼",
+    "삼프로TV 3PROTV",
+    "슈퍼개미 이세무사TV",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "코스피",
+     "videos": 4,
+     "channels": 3
+    },
     {
      "word": "SK하이닉스",
      "videos": 4,
@@ -199,21 +162,120 @@
     },
     {
      "word": "삼성전자",
-     "videos": 4,
-     "channels": 2
-    },
-    {
-     "word": "중국",
      "videos": 3,
      "channels": 2
     },
     {
-     "word": "미국",
+     "word": "대반전",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "대표",
+     "word": "코스닥",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "자사주",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "중국경제",
+   "name": "중국경제",
+   "video_count": 5,
+   "channel_count": 5,
+   "total_views": 526646,
+   "latest": "2026-11-30T12:35:38+09:00",
+   "video_ids": [
+    "cmc6rpQS164",
+    "EIq0OpXY6nA",
+    "pOR6TbDirAw",
+    "5zSm4qTA490",
+    "viuZGmgc0ZQ"
+   ],
+   "channels": [
+    "달란트투자",
+    "삼프로TV 3PROTV",
+    "언더스탠딩",
+    "이효석아카데미",
+    "최준영 박사의 지구본 연구소"
+   ],
+   "subtopics": [
+    {
+     "word": "중국",
+     "videos": 4,
+     "channels": 4
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "부동산",
+   "name": "부동산",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 32767,
+   "latest": "2026-11-30T17:30:13+09:00",
+   "video_ids": [
+    "r4w7lS_tJbQ",
+    "I28k5fr3CNM",
+    "arerZ_H2JhY"
+   ],
+   "channels": [
+    "달란트투자",
+    "티타임즈TV",
+    "한문도TV 부동산채널"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 3,
+   "channel_count": 2,
+   "total_views": 134937,
+   "latest": "2026-11-30T14:57:31+09:00",
+   "video_ids": [
+    "548ssKh5qYE",
+    "cmc6rpQS164",
+    "y6SrXYJt5Ik"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "삼프로TV 3PROTV"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "미국증시",
+   "name": "미국증시",
+   "video_count": 3,
+   "channel_count": 2,
+   "total_views": 329856,
+   "latest": "2026-11-30T12:45:26+09:00",
+   "video_ids": [
+    "rMKW3PaOX98",
+    "uDvUt2x9c6k",
+    "uP6EBoSmyKU"
+   ],
+   "channels": [
+    "815머니톡",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [
+    {
+     "word": "나스닥",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "체슬리투자자문",
      "videos": 2,
      "channels": 1
     }
@@ -221,37 +283,16 @@
    "active": true
   },
   {
-   "id": "금리_연준",
-   "name": "금리·연준",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 1391899,
-   "latest": "2026-11-30T11:59:02+09:00",
-   "video_ids": [
-    "4EcUyd2LRy4",
-    "y6SrXYJt5Ik",
-    "jSM8ynU4sw0"
-   ],
-   "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "박종훈의 지식한방",
-    "삼프로TV 3PROTV"
-   ],
-   "subtopics": [],
-   "active": true
-  },
-  {
    "id": "정책_정치",
    "name": "정책·정치",
-   "video_count": 4,
+   "video_count": 3,
    "channel_count": 2,
-   "total_views": 323281,
+   "total_views": 278736,
    "latest": "2026-11-29T14:55:23+09:00",
    "video_ids": [
     "hvS9XHyKNXU",
     "a8IsMmysRtE",
-    "2_OgpWJ3CV4",
-    "OY30RNuWcPA"
+    "2_OgpWJ3CV4"
    ],
    "channels": [
     "언더스탠딩",
@@ -259,27 +300,27 @@
    ],
    "subtopics": [
     {
-     "word": "체슬리",
-     "videos": 3,
-     "channels": 1
-    },
-    {
-     "word": "박세익",
-     "videos": 3,
-     "channels": 1
-    },
-    {
-     "word": "전무",
-     "videos": 3,
-     "channels": 1
-    },
-    {
      "word": "학습부장",
      "videos": 2,
      "channels": 1
     },
     {
      "word": "별주부전",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "체슬리",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "박세익",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "전무",
      "videos": 2,
      "channels": 1
     }
