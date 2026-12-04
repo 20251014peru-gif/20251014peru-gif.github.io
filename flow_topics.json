@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-04T18:51:09.913472+09:00",
+ "updated_at": "2026-12-04T19:52:27.024060+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 19,
-   "channel_count": 13,
-   "total_views": 2369957,
+   "video_count": 16,
+   "channel_count": 10,
+   "total_views": 1448468,
    "latest": "2026-12-04T18:26:34+09:00",
    "video_ids": [
     "4GYNpUbskS4",
@@ -15,7 +15,6 @@
     "7uVrkJQD1sM",
     "mfPxfncl1GA",
     "vlIov_ksPQM",
-    "NmolelZIe5E",
     "qBqpJ0DwNls",
     "YRBKLRYmWkM",
     "N3E-7B_MoF4",
@@ -25,17 +24,12 @@
     "pEc6u1WILG8",
     "8YOb3lyqe0I",
     "eR1vN5eke1U",
-    "pUVq6B0RPl4",
-    "yra1E1fbZvk",
-    "na5UR1_HQ-c"
+    "pUVq6B0RPl4"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
-    "경제사냥꾼",
     "미주은 (미국주식으로 은퇴하기)",
-    "삼프로TV 3PROTV",
-    "슈카월드",
     "슈퍼개미 이세무사TV",
     "언더스탠딩",
     "염블리와 함께 (염승환)",
@@ -46,12 +40,12 @@
    ],
    "subtopics": [
     {
-     "word": "미국",
-     "videos": 5,
-     "channels": 4
+     "word": "반도체",
+     "videos": 4,
+     "channels": 3
     },
     {
-     "word": "반도체",
+     "word": "미국",
      "videos": 4,
      "channels": 3
     },
@@ -83,7 +77,7 @@
    "name": "반도체",
    "video_count": 10,
    "channel_count": 8,
-   "total_views": 992109,
+   "total_views": 1044607,
    "latest": "2026-12-04T17:31:50+09:00",
    "video_ids": [
     "QT9ED8rawtQ",
@@ -144,11 +138,12 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 8,
+   "video_count": 9,
    "channel_count": 6,
-   "total_views": 192533,
-   "latest": "2026-12-04T18:41:35+09:00",
+   "total_views": 524069,
+   "latest": "2026-12-04T19:11:55+09:00",
    "video_ids": [
+    "PooEFSmwNeI",
     "kA-QB3k0rrY",
     "Bq2Jrm4ofFA",
     "_1FxrLUPQHQ",
@@ -183,6 +178,11 @@
      "channels": 2
     },
     {
+     "word": "코스닥",
+     "videos": 2,
+     "channels": 2
+    },
+    {
      "word": "외국인",
      "videos": 2,
      "channels": 2
@@ -191,68 +191,61 @@
      "word": "이권희",
      "videos": 2,
      "channels": 2
-    },
-    {
-     "word": "급락",
-     "videos": 2,
-     "channels": 2
     }
    ],
    "active": true
   },
   {
-   "id": "정책_정치",
-   "name": "정책·정치",
-   "video_count": 8,
-   "channel_count": 6,
-   "total_views": 506035,
-   "latest": "2026-12-04T09:28:35+09:00",
+   "id": "부동산",
+   "name": "부동산",
+   "video_count": 7,
+   "channel_count": 5,
+   "total_views": 604442,
+   "latest": "2026-12-04T18:30:06+09:00",
    "video_ids": [
-    "gGAYpp7WCiU",
+    "26poFWFo1ME",
+    "VNr9sUcHKKI",
+    "C-MFJGAVTlA",
     "a_ES67NVzNQ",
     "vDVF4oOBQ4o",
-    "cGIJ4lGdIUE",
-    "ogc0QGkow0g",
-    "BTvfWswhqiw",
-    "pEc6u1WILG8",
-    "VQoT83LI0aA"
+    "6VvMoTf9Evc",
+    "wRw-ekwUIoM"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
-    "경제사냥꾼",
     "달란트투자",
+    "슈카월드",
     "언더스탠딩",
-    "염블리와 함께 (염승환)",
     "체슬리TV (박세익)"
    ],
    "subtopics": [
+    {
+     "word": "교수",
+     "videos": 4,
+     "channels": 2
+    },
+    {
+     "word": "집값",
+     "videos": 3,
+     "channels": 2
+    },
     {
      "word": "전월세",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "부동산",
+     "word": "될까",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "집값",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "체슬리투자자문",
+     "word": "토론합시다",
      "videos": 3,
      "channels": 1
     },
     {
-     "word": "박세익",
-     "videos": 3,
-     "channels": 1
-    },
-    {
-     "word": "전무",
+     "word": "경읽남",
      "videos": 3,
      "channels": 1
     }
@@ -264,7 +257,7 @@
    "name": "금리·연준",
    "video_count": 7,
    "channel_count": 5,
-   "total_views": 233152,
+   "total_views": 255211,
    "latest": "2026-12-04T18:05:32+09:00",
    "video_ids": [
     "VNr9sUcHKKI",
@@ -316,7 +309,7 @@
    "name": "실적시즌",
    "video_count": 6,
    "channel_count": 5,
-   "total_views": 180530,
+   "total_views": 212574,
    "latest": "2026-12-04T18:00:28+09:00",
    "video_ids": [
     "TASLMwIusSs",
@@ -368,55 +361,56 @@
    "active": true
   },
   {
-   "id": "부동산",
-   "name": "부동산",
+   "id": "정책_정치",
+   "name": "정책·정치",
    "video_count": 6,
-   "channel_count": 4,
-   "total_views": 566205,
-   "latest": "2026-12-04T18:05:32+09:00",
+   "channel_count": 5,
+   "total_views": 264213,
+   "latest": "2026-12-04T09:28:35+09:00",
    "video_ids": [
-    "VNr9sUcHKKI",
-    "C-MFJGAVTlA",
+    "gGAYpp7WCiU",
     "a_ES67NVzNQ",
     "vDVF4oOBQ4o",
-    "6VvMoTf9Evc",
-    "wRw-ekwUIoM"
+    "cGIJ4lGdIUE",
+    "BTvfWswhqiw",
+    "pEc6u1WILG8"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
-    "슈카월드",
+    "경제사냥꾼",
     "언더스탠딩",
+    "염블리와 함께 (염승환)",
     "체슬리TV (박세익)"
    ],
    "subtopics": [
-    {
-     "word": "집값",
-     "videos": 3,
-     "channels": 2
-    },
     {
      "word": "전월세",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "될까",
+     "word": "부동산",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "토론합시다",
-     "videos": 3,
+     "word": "집값",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "체슬리투자자문",
+     "videos": 2,
      "channels": 1
     },
     {
-     "word": "경읽남",
-     "videos": 3,
+     "word": "박세익",
+     "videos": 2,
      "channels": 1
     },
     {
-     "word": "김경민",
-     "videos": 3,
+     "word": "전무",
+     "videos": 2,
      "channels": 1
     }
    ],
@@ -427,7 +421,7 @@
    "name": "코인",
    "video_count": 4,
    "channel_count": 4,
-   "total_views": 873669,
+   "total_views": 901713,
    "latest": "2026-12-04T18:26:34+09:00",
    "video_ids": [
     "4GYNpUbskS4",
@@ -468,30 +462,58 @@
   {
    "id": "중국경제",
    "name": "중국경제",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 183267,
+   "video_count": 4,
+   "channel_count": 4,
+   "total_views": 196799,
    "latest": "2026-12-04T17:01:49+09:00",
    "video_ids": [
     "mfPxfncl1GA",
+    "Ftjf6o5YqKo",
     "Qr4xRU0ifjw",
     "qmYNRcRFDw0"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
+    "달란트투자",
     "언더스탠딩",
     "증시각도기TV"
    ],
    "subtopics": [
     {
      "word": "중국",
-     "videos": 3,
-     "channels": 3
+     "videos": 4,
+     "channels": 4
     },
     {
      "word": "제조업",
      "videos": 2,
      "channels": 2
+    }
+   ],
+   "active": false
+  },
+  {
+   "id": "고용_경기",
+   "name": "고용·경기",
+   "video_count": 4,
+   "channel_count": 2,
+   "total_views": 332969,
+   "latest": "2026-12-04T19:45:13+09:00",
+   "video_ids": [
+    "lNawB2qu8eo",
+    "PooEFSmwNeI",
+    "tZwImH4vJvw",
+    "oZU0GHyrIuU"
+   ],
+   "channels": [
+    "경제사냥꾼",
+    "삼프로TV 3PROTV"
+   ],
+   "subtopics": [
+    {
+     "word": "투자자들",
+     "videos": 2,
+     "channels": 1
     }
    ],
    "active": false
