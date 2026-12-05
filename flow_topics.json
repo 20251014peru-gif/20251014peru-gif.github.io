@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-05T21:45:57.780539+09:00",
+ "updated_at": "2026-12-06T05:59:51.088875+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
    "video_count": 21,
    "channel_count": 14,
-   "total_views": 1932857,
+   "total_views": 2705758,
    "latest": "2026-12-05T19:05:27+09:00",
    "video_ids": [
     "6VNVFXXpGe8",
@@ -86,7 +86,7 @@
    "name": "반도체",
    "video_count": 10,
    "channel_count": 6,
-   "total_views": 839860,
+   "total_views": 1110061,
    "latest": "2026-12-05T20:00:31+09:00",
    "video_ids": [
     "EMEernPIKY0",
@@ -143,11 +143,66 @@
    "active": true
   },
   {
+   "id": "코인",
+   "name": "코인",
+   "video_count": 6,
+   "channel_count": 4,
+   "total_views": 1347045,
+   "latest": "2026-12-06T03:40:23+09:00",
+   "video_ids": [
+    "W5hWjH4yOCg",
+    "t6W7LFTRmPI",
+    "Q1ho87CcwVk",
+    "kC8Cwc4J0yI",
+    "4GYNpUbskS4",
+    "N3E-7B_MoF4"
+   ],
+   "channels": [
+    "내일은 투자왕 - 김단테",
+    "달란트투자",
+    "이효석아카데미",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "비트코인",
+     "videos": 6,
+     "channels": 4
+    },
+    {
+     "word": "폭락",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "붕괴",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "AI",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "미국시황",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "엔비디아",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "국내증시",
    "name": "국내증시",
    "video_count": 6,
    "channel_count": 4,
-   "total_views": 618372,
+   "total_views": 758102,
    "latest": "2026-12-05T20:00:31+09:00",
    "video_ids": [
     "EMEernPIKY0",
@@ -188,65 +243,11 @@
    "active": true
   },
   {
-   "id": "코인",
-   "name": "코인",
-   "video_count": 5,
-   "channel_count": 4,
-   "total_views": 1093758,
-   "latest": "2026-12-05T17:00:08+09:00",
-   "video_ids": [
-    "t6W7LFTRmPI",
-    "Q1ho87CcwVk",
-    "kC8Cwc4J0yI",
-    "4GYNpUbskS4",
-    "N3E-7B_MoF4"
-   ],
-   "channels": [
-    "내일은 투자왕 - 김단테",
-    "달란트투자",
-    "이효석아카데미",
-    "증시각도기TV"
-   ],
-   "subtopics": [
-    {
-     "word": "비트코인",
-     "videos": 5,
-     "channels": 4
-    },
-    {
-     "word": "폭락",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "AI",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "미국시황",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "엔비디아",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "12월",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
    "id": "중국경제",
    "name": "중국경제",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 1388283,
+   "total_views": 1546448,
    "latest": "2026-12-05T17:00:10+09:00",
    "video_ids": [
     "_OdAQ1Vt5ZY",
@@ -272,7 +273,7 @@
    "name": "고용·경기",
    "video_count": 6,
    "channel_count": 2,
-   "total_views": 411732,
+   "total_views": 457427,
    "latest": "2026-12-05T21:30:33+09:00",
    "video_ids": [
     "jXxZIlej0Js",
