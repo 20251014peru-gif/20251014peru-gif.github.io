@@ -1,21 +1,24 @@
 {
- "updated_at": "2026-12-06T11:51:55.622520+09:00",
+ "updated_at": "2026-12-06T17:21:19.192144+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
    "video_count": 19,
-   "channel_count": 13,
-   "total_views": 2535140,
-   "latest": "2026-12-06T09:00:04+09:00",
+   "channel_count": 12,
+   "total_views": 2604981,
+   "latest": "2026-12-06T16:30:19+09:00",
    "video_ids": [
+    "bR8NVp4UxXE",
+    "JDZDZV8uglQ",
+    "OMLYrTMwLUY",
+    "npzC2oQR7v8",
     "Y62m7Vxh14U",
     "tpHVYfHqswk",
     "yniTqrnExC4",
     "6VNVFXXpGe8",
     "dDHptdC6NmM",
     "_OdAQ1Vt5ZY",
-    "et6c8xNzYFI",
     "CZ-Oaq0O1So",
     "kC8Cwc4J0yI",
     "qsj6w_lOI8Q",
@@ -24,10 +27,7 @@
     "kJDeVJR4YQM",
     "4GYNpUbskS4",
     "DZ9C4kB09oo",
-    "TASLMwIusSs",
-    "7uVrkJQD1sM",
-    "mfPxfncl1GA",
-    "YRBKLRYmWkM"
+    "TASLMwIusSs"
    ],
    "channels": [
     "815머니톡",
@@ -41,12 +41,16 @@
     "이효석아카데미",
     "증시각도기TV",
     "체슬리TV (박세익)",
-    "티타임즈TV",
-    "할 수 있다! 알고 투자 (강환국)"
+    "티타임즈TV"
    ],
    "subtopics": [
     {
-     "word": "앤트로픽",
+     "word": "젠슨",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "중국",
      "videos": 3,
      "channels": 3
     },
@@ -61,17 +65,12 @@
      "channels": 2
     },
     {
-     "word": "반도체",
+     "word": "청문회",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "반토막",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "젠슨황",
+     "word": "오히려",
      "videos": 2,
      "channels": 2
     }
@@ -81,17 +80,16 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 10,
-   "channel_count": 7,
-   "total_views": 820757,
-   "latest": "2026-12-06T09:00:21+09:00",
+   "video_count": 9,
+   "channel_count": 6,
+   "total_views": 878551,
+   "latest": "2026-12-06T16:30:19+09:00",
    "video_ids": [
+    "bR8NVp4UxXE",
     "bu1ycl70goA",
     "Y62m7Vxh14U",
     "LZyCGAr7Wdc",
     "EMEernPIKY0",
-    "392MSRnCvog",
-    "et6c8xNzYFI",
     "kC8Cwc4J0yI",
     "eFCHb__iPb0",
     "anVwRKDZa1s",
@@ -101,7 +99,6 @@
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼",
-    "달란트투자",
     "소수몽키",
     "이효석아카데미",
     "증시각도기TV"
@@ -109,8 +106,8 @@
    "subtopics": [
     {
      "word": "삼성전자",
-     "videos": 4,
-     "channels": 3
+     "videos": 3,
+     "channels": 2
     },
     {
      "word": "SK하이닉스",
@@ -118,17 +115,17 @@
      "channels": 2
     },
     {
-     "word": "앤트로픽",
+     "word": "엔비디아",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "메모리",
      "videos": 2,
      "channels": 2
     },
     {
      "word": "증시",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "급락",
      "videos": 2,
      "channels": 2
     },
@@ -141,34 +138,74 @@
    "active": true
   },
   {
+   "id": "중국경제",
+   "name": "중국경제",
+   "video_count": 6,
+   "channel_count": 6,
+   "total_views": 1619769,
+   "latest": "2026-12-06T17:00:22+09:00",
+   "video_ids": [
+    "Thhk0dVcxa4",
+    "kt5A41m67kM",
+    "JDZDZV8uglQ",
+    "npzC2oQR7v8",
+    "_OdAQ1Vt5ZY",
+    "AHBvh11v4-o"
+   ],
+   "channels": [
+    "달란트투자",
+    "삼프로TV 3PROTV",
+    "슈카월드",
+    "언더스탠딩",
+    "이효석아카데미",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "중국",
+     "videos": 5,
+     "channels": 5
+    },
+    {
+     "word": "한국",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "AI",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 6,
-   "channel_count": 4,
-   "total_views": 765339,
+   "video_count": 5,
+   "channel_count": 3,
+   "total_views": 799521,
    "latest": "2026-12-06T10:30:11+09:00",
    "video_ids": [
     "9UME5ZewWP0",
     "EMEernPIKY0",
     "Lv5fvRl-VPY",
     "anVwRKDZa1s",
-    "kA-QB3k0rrY",
     "_1FxrLUPQHQ"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
-    "슈퍼개미 이세무사TV",
     "증시각도기TV"
    ],
    "subtopics": [
     {
-     "word": "코스피",
-     "videos": 3,
-     "channels": 2
+     "word": "한국증시",
+     "videos": 2,
+     "channels": 1
     },
     {
-     "word": "한국증시",
+     "word": "코스피",
      "videos": 2,
      "channels": 1
     },
@@ -188,28 +225,26 @@
   {
    "id": "코인",
    "name": "코인",
-   "video_count": 5,
-   "channel_count": 4,
-   "total_views": 1340117,
+   "video_count": 4,
+   "channel_count": 3,
+   "total_views": 1424655,
    "latest": "2026-12-06T03:40:23+09:00",
    "video_ids": [
     "W5hWjH4yOCg",
-    "t6W7LFTRmPI",
     "Q1ho87CcwVk",
     "kC8Cwc4J0yI",
     "4GYNpUbskS4"
    ],
    "channels": [
     "내일은 투자왕 - 김단테",
-    "달란트투자",
     "이효석아카데미",
     "증시각도기TV"
    ],
    "subtopics": [
     {
      "word": "비트코인",
-     "videos": 5,
-     "channels": 4
+     "videos": 4,
+     "channels": 3
     },
     {
      "word": "붕괴",
@@ -225,60 +260,51 @@
    "active": true
   },
   {
-   "id": "중국경제",
-   "name": "중국경제",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 1608778,
-   "latest": "2026-12-05T17:00:10+09:00",
-   "video_ids": [
-    "_OdAQ1Vt5ZY",
-    "AHBvh11v4-o",
-    "mfPxfncl1GA"
-   ],
-   "channels": [
-    "슈카월드",
-    "언더스탠딩",
-    "이효석아카데미"
-   ],
-   "subtopics": [
-    {
-     "word": "중국",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
    "id": "고용_경기",
    "name": "고용·경기",
-   "video_count": 6,
+   "video_count": 4,
    "channel_count": 2,
-   "total_views": 476196,
+   "total_views": 122635,
    "latest": "2026-12-05T21:30:33+09:00",
    "video_ids": [
     "jXxZIlej0Js",
     "0vjRxWo_5rc",
     "AeTH27tr9hI",
-    "nntu5sNWI-Q",
-    "lNawB2qu8eo",
-    "tZwImH4vJvw"
+    "lNawB2qu8eo"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼"
    ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "관세_무역",
+   "name": "관세·무역",
+   "video_count": 3,
+   "channel_count": 2,
+   "total_views": 151381,
+   "latest": "2026-12-06T14:55:31+09:00",
+   "video_ids": [
+    "JDZDZV8uglQ",
+    "XA58VNO6ruo",
+    "MX4nuG4BRbQ"
+   ],
+   "channels": [
+    "삼프로TV 3PROTV",
+    "언더스탠딩"
+   ],
    "subtopics": [
     {
-     "word": "즉시분석",
+     "word": "수출",
      "videos": 2,
-     "channels": 1
+     "channels": 2
     },
     {
-     "word": "미국",
+     "word": "대표",
      "videos": 2,
-     "channels": 1
+     "channels": 2
     }
    ],
    "active": true
