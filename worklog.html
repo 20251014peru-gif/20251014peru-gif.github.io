@@ -14398,27 +14398,35 @@ document.getElementById('inspMonthMgrBtn')?.addEventListener('click',()=>{
       if(!_cur||!_cur.staff.length){ if(typeof toast==='function') toast('복사할 내역이 없어요'); return; }
       var ym=_cur.ym, n=daysInMonth(ym);
       var days=[]; for(var d=1;d<=n;d++) days.push(d);
-      /* 이름·합계 없이: 직원별 체크(1) 행 + 맨 아래 비고 행(특식·공휴일명)
-         → 엑셀 시트의 첫 직원 × 1일 셀에 붙여넣으면 그대로 들어감 */
+      /* 엑셀 템플릿 D2 기준 붙여넣기 블록 (D~AI, 32열 고정)
+         2행: 요일 · 3행: 날짜+AI3 "합계" · 4행~: 직원별 체크(1)+AI 개인 합계
+         합계행: 일별 인원수+AI 총합계 · 비고행: 공휴일명/특식/복날특식
+         날짜는 31칸(D~AH)으로 맞추고 AI가 합계 열이 되도록 항상 같은 폭으로 만든다 */
+      var COLS=31;
+      var WK=['일','월','화','수','목','금','토'];
+      var pad=function(arr){ var a=arr.slice(); while(a.length<COLS) a.push(''); return a; };
       var out=[];
+      out.push(pad(days.map(function(d){ return WK[weekday(ym,d)]; })).concat(['']));
+      out.push(pad(days.map(function(d){ return String(d); })).concat(['합계']));
+      var grandTotal=0;
       _cur.staff.forEach(function(s){
-        var arr=_cur.checks[s.name]||[];
-        out.push(days.map(function(d){ return arr.indexOf(d)>=0?'1':''; }));
+        var arr=_cur.checks[s.name]||[], cnt=0;
+        var row=days.map(function(d){ var on=arr.indexOf(d)>=0; if(on) cnt++; return on?'1':''; });
+        grandTotal+=cnt;
+        out.push(pad(row).concat([cnt?String(cnt):'']));
       });
-      /* 합계 행: 일별 인원수 (우측 총합계 열 제외 — 엑셀 17행 위치) */
-      out.push(days.map(function(d){
+      out.push(pad(days.map(function(d){
         var c=0;
         _cur.staff.forEach(function(s){ if((_cur.checks[s.name]||[]).indexOf(d)>=0) c++; });
         return c?String(c):'';
-      }));
-      /* 비고 행: 공휴일명+특식 (엑셀 셀이 세로 서식이면 붙여넣기 시 자동 세로 표시) */
-      out.push(days.map(function(d){
+      })).concat([grandTotal?String(grandTotal):'']));
+      out.push(pad(days.map(function(d){
         var tags=[];
         if(_cur.offNames[d]) tags.push(_cur.offNames[d]);
         if(_cur.specialDays.indexOf(d)>=0) tags.push('특식');
         if((_cur.boknalDays||[]).indexOf(d)>=0) tags.push('복날특식');
         return tags.join('/');
-      }));
+      })).concat(['']));
       var tsv=out.map(function(r){ return r.map(function(c){ return (c||'').toString().replace(/[\t\n]/g,' '); }).join('\t'); }).join('\n');
       function done(){ if(typeof toast==='function') toast('📑 체크표+합계+비고 행이 복사됐어요 — 첫 직원 × 1일 칸에 붙여넣으세요'); }
       if(navigator.clipboard&&navigator.clipboard.writeText){
