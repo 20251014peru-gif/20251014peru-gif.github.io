@@ -14445,6 +14445,28 @@ document.getElementById('inspMonthMgrBtn')?.addEventListener('click',()=>{
     }
   }
 
+  /* ── 드래그 복사: 중식 표에서 선택한 칸만 복사, 성명(첫 칸) 열은 제외 ── */
+  function mealGridCopy(e){
+    var box=g('expMealGrid'); if(!box) return;
+    var sel=window.getSelection(); if(!sel||sel.rangeCount===0||sel.isCollapsed) return;
+    var range=sel.getRangeAt(0);
+    if(!box.contains(range.commonAncestorContainer)) return;
+    var table=box.querySelector('table'); if(!table) return;
+    var lines=[], htmlRows=[];
+    [].slice.call(table.rows).forEach(function(tr){
+      var picked=[].slice.call(tr.cells).slice(1).filter(function(c){ return range.intersectsNode(c); });
+      if(!picked.length) return;
+      var texts=picked.map(function(c){ return c.textContent.replace(/\s+/g,' ').trim(); });
+      lines.push(texts.join('\t'));
+      htmlRows.push('<tr>'+texts.map(function(t){ return '<td>'+t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</td>'; }).join('')+'</tr>');
+    });
+    if(!lines.length) return;
+    e.clipboardData.setData('text/plain', lines.join('\n'));
+    e.clipboardData.setData('text/html', '<table>'+htmlRows.join('')+'</table>');
+    e.preventDefault();
+  }
+  document.addEventListener('copy', mealGridCopy);
+
   /* ── 바인딩 ── */
   function bindMeal(){
     var ms=g('expMealMonthSel'); if(ms&&!ms._b){ms._b=true;ms.addEventListener('change',function(){ _cur=null; window.renderExpMeal(); });}
