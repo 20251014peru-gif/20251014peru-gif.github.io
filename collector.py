@@ -72,9 +72,43 @@ NAVER_PER_KW   = 8
 GOOGLE_PER_KW  = 6
 FOREIGN_PER_KW = 5
 
+# ── 해외 AI 뉴스 (고정 소스) ──────────────────────────────────────
+# 국내 키워드 수집과 별개로, 해외 AI 뉴스 몇 곳을 항상 함께 긁는다.
+# ★ TechCrunch 직결 RSS(techcrunch.com/category/artificial-intelligence/feed/)는
+#   데이터센터 IP(깃허브 Actions)에서 Cloudflare 403 으로 막혔다(2026-12-13 실측).
+#   그래서 구글 뉴스 RSS 의 site: 검색을 1순위로 두고, 직결 피드는 마지막 보험으로만 둔다.
+#   소스 하나가 죽어도 나머지는 계속 수집한다(fetch_ai_foreign 참고).
+AI_PER_SOURCE = 8          # 소스 하나에서 가져올 최대 건수
+AI_KEYWORD    = "AI"       # news.json 의 kw 로 붙는 이름(사이트에서 이 이름으로 묶인다)
+AI_SOURCES = [
+    # 1순위: 구글 뉴스 RSS — TechCrunch AI (데이터센터 IP에서도 열린다)
+    {"name": "TechCrunch AI", "kind": "gnews", "origin": "TechCrunch",
+     "url": "https://news.google.com/rss/search?q=site%3Atechcrunch.com+artificial+intelligence"
+            "&hl=en-US&gl=US&ceid=US%3Aen"},
+    # 해외 AI 뉴스 전반(매체는 구글 뉴스가 알려주는 source 를 쓴다) — 최근 2일
+    {"name": "해외 AI 뉴스", "kind": "gnews", "origin": "",
+     "url": "https://news.google.com/rss/search?q=%22artificial+intelligence%22+when%3A2d"
+            "&hl=en-US&gl=US&ceid=US%3Aen"},
+    # The Verge AI — 직결 Atom 피드 200 확인
+    {"name": "The Verge AI", "kind": "rss", "origin": "The Verge",
+     "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
+    # TechCrunch 직결 — 403 이 날 수 있고, 위 구글 뉴스판과 기사가 겹친다.
+    # 그래서 구글 뉴스판이 한 건이라도 받아왔으면 건너뛰는 보험으로만 둔다(fallback_of).
+    {"name": "TechCrunch AI(직결)", "kind": "rss", "origin": "TechCrunch",
+     "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+     "fallback_of": "TechCrunch AI"},
+]
+
 # 본문 최소 길이(이보다 짧으면 추출 실패로 간주 → 요약만 사용)
 MIN_BODY_LEN = 200
 GOOGLE_FIX_MAX = 80        # 한 번 수집에서 네이버로 다시 찾아볼 구글 기사 최대 건수
+
+# ── 예약 시각 대비 지연 (알림에 한 줄 남기기) ─────────────────────────
+# 깃허브 예약 실행은 바쁘면 통째로 건너뛰고 몇 시간씩 밀린다(2026-12 실측: 20분 간격인데 8~16시간 퉁김).
+# 로그에만 남으면 사용자가 모르므로, 앞선 수집과 간격이 크면 수집 완료 푸시 본문 맨 앞에 한 줄 붙인다.
+# 직전 실행 시각은 lite/run.json 에 남긴다 — news.yml 이 lite/ 를 통째로 커밋하므로 워크플로는 손대지 않는다.
+RUN_STATE_PATH  = os.path.join("lite", "run.json")
+DELAY_NOTICE_MIN = 60      # 앞선 수집에서 이만큼(분) 비었으면 알린다 = 20분 간격 3칸 이상
 
 HEADERS = {
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -96,6 +130,49 @@ def norm_title(t: str) -> str:
     t = re.sub(r"\[[^\]]*\]", " ", t)          # [속보] 등 제거
     t = re.sub(r"[^0-9a-z가-힣]+", " ", t)
     return re.sub(r"\s+", " ", t).strip()
+
+
+# ── 예약 실행 지연 표시 ────────────────────────────────────────────
+def fmt_minutes(m) -> str:
+    """95 -> '1시간 35분'"""
+    h, m = divmod(int(m), 60)
+    return f"{h}시간 {m}분" if h else f"{m}분"
+
+
+def read_prev_run():
+    """직전 실행 기록(lite/run.json)에서 last_run(UTC ISO)을 읽는다. 없으면 None."""
+    try:
+        with open(RUN_STATE_PATH, encoding="utf-8") as f:
+            return json.load(f).get("last_run")
+    except Exception:
+        return None
+
+
+def run_gap_minutes(prev_iso, now_utc):
+    """직전 실행과 이번 실행 사이 간격(분). 계산할 수 없으면 None."""
+    if not prev_iso:
+        return None
+    try:
+        prev = dt.datetime.fromisoformat(prev_iso)
+        if prev.tzinfo is None:
+            prev = prev.replace(tzinfo=dt.timezone.utc)
+        return int((now_utc - prev).total_seconds() // 60)
+    except Exception:
+        return None
+
+
+def save_run_state(now_utc, gap, extra=None):
+    """이번 실행 시각을 남긴다. 다음 실행이 '얼마나 밀렸는지'를 알 수 있게."""
+    try:
+        os.makedirs(os.path.dirname(RUN_STATE_PATH), exist_ok=True)
+        state = {"last_run": now_utc.replace(microsecond=0).isoformat(), "gap_min": gap}
+        if extra:
+            state.update(extra)
+        with open(RUN_STATE_PATH, "w", encoding="utf-8") as f:
+            json.dump(state, f, ensure_ascii=False, indent=1)
+    except Exception as e:
+        print("  ! lite/run.json 저장 실패(무시하고 계속):", e)
+
 
 # ── 급상승어 투자 관련 판정 (v2, 2026-09-23) ──
 # 예전: 관련 기사 제목에 투자 단어가 '하나라도' 있으면 통과 → '두류공원(5천억 투입 돔구장)' 같은 오판.
@@ -489,6 +566,47 @@ def fetch_google_rss(keyword: str, lang="ko", region="KR", foreign=False) -> lis
     return out
 
 
+def fetch_ai_foreign() -> list:
+    """해외 AI 뉴스 고정 소스 수집.
+
+    구조 원칙은 기존 수집과 같다 — 한 소스가 403/타임아웃으로 죽어도 나머지는 계속 긁는다.
+    결과는 기존 foreign 기사와 똑같은 모양(src='foreign', trans=True)으로 돌려주므로
+    중복 제거(dedupe)·중요도 태깅·본문 추출을 그대로 거친다(새 규칙을 만들지 않는다).
+    """
+    out = []
+    got_by_source = {}
+    for s in AI_SOURCES:
+        if s.get("fallback_of") and got_by_source.get(s["fallback_of"]):
+            print(f"  · 해외 AI [{s['name']}] 건너뜀 — {s['fallback_of']} 가 이미 수집됨")
+            continue
+        try:
+            feed = feedparser.parse(s["url"], agent=HEADERS["User-Agent"])
+            got = 0
+            for e in feed.entries[:AI_PER_SOURCE]:
+                title = strip_tags(getattr(e, "title", ""))
+                link = getattr(e, "link", "")
+                if not title or not link:
+                    continue
+                # 구글 뉴스는 feed '안에' 원래 매체명을 넣어 준다 → origin 으로 쓴다.
+                src_name = strip_tags((getattr(e, "source", {}) or {}).get("title", ""))
+                out.append({
+                    "src": "foreign", "kw": AI_KEYWORD, "trans": True,
+                    "title": title,
+                    "raw_summary": strip_tags(getattr(e, "summary", "")),
+                    "url": link,
+                    "pub": getattr(e, "published", "") or getattr(e, "updated", ""),
+                    "origin": s["origin"] or src_name or "해외",
+                    "ai": True,
+                })
+                got += 1
+            got_by_source[s["name"]] = got
+            print(f"  · 해외 AI [{s['name']}] {got}건")
+        except Exception as e:
+            # 한 소스의 실패로 수집 전체가 멈추지 않게 (TechCrunch 403 등)
+            print(f"  ! 해외 AI [{s['name']}] 실패: {type(e).__name__}: {e}")
+    return out
+
+
 def naver_search_one(title: str):
     """제목으로 네이버 뉴스를 찾아 (언론사 원문주소, 네이버가 준 제목) 을 돌려준다.
 
@@ -682,6 +800,13 @@ def save_glossary(gl):
 # 메인
 # ──────────────────────────────────────────────────────────────
 def main():
+    at_utc = dt.datetime.now(dt.timezone.utc)      # 이번 실행 시작 시각(지연 계산 기준)
+    prev_run = read_prev_run()
+    gap_min = run_gap_minutes(prev_run, at_utc)
+    if gap_min is not None and gap_min >= DELAY_NOTICE_MIN:
+        print(f"::notice::앞선 수집이 {fmt_minutes(gap_min)} 전 — 예약 실행이 그만큼 밀렸습니다")
+    elif gap_min is not None:
+        print(f"· 앞선 수집 {fmt_minutes(gap_min)} 전")
     core = load_keywords()
     trend_items = fetch_trending_items()
     trending = fetch_trending(TREND_ADD_COUNT, trend_items)
@@ -703,6 +828,11 @@ def main():
         print("  ! trending_log 저장 건너뜀:", e)
     print("이번 수집 키워드:", keywords)
 
+    # 해외 AI 뉴스 (고정 소스) — 국내 키워드와 별개로 항상 함께 긁는다
+    print("· 해외 AI 뉴스(고정 소스) 수집")
+    ai_raw = fetch_ai_foreign()
+    print(f"해외 AI 원본 {len(ai_raw)}건")
+
     raw = []
     for kw in keywords:
         print("· 수집:", kw)
@@ -711,10 +841,16 @@ def main():
         raw += fetch_google_rss(kw, lang="en", foreign=True)
         time.sleep(0.3)
 
-    print(f"수집 원본 {len(raw)}건 → 중복 제거 중")
-    items = dedupe(raw)
-    if len(items) > 250:
-        items = items[:250]  # 폭주 방지 상한(속도는 병렬+묶음으로 커버)
+    print(f"수집 원본 {len(raw)}건 + 해외 AI {len(ai_raw)}건 → 중복 제거 중")
+    # 중복 제거는 두 묶음을 한 번에 한다 — 같은 사건이 국내 기사와 겹치면 기존 규칙대로 한 건으로 묶인다.
+    merged = dedupe(raw + ai_raw)
+    ai_kept = [it for it in merged if it.get("ai")]
+    # 순서는 기존과 같게(국내 먼저) 두고, 폭주 방지 상한(250)도 국내 뉴스에만 건다.
+    # 해외 AI 는 뒤에 붙여 상한에 잘리지 않게 한다 → 알림·화면의 앞자리는 그대로 국내 뉴스가 지킨다.
+    items = [it for it in merged if not it.get("ai")][:250]
+    if ai_raw:
+        print(f"  · 해외 AI {len(ai_kept)}건이 중복 제거 후 남음")
+    items += ai_kept
     print(f"고유 뉴스 {len(items)}건 → 본문 추출 + 중요도 태깅(AI 미사용)")
 
     glossary = load_glossary()
@@ -845,6 +981,9 @@ def main():
         print(f"  · 가벼운 목록 저장: {_lt/1048576:.2f}MB (원본 {_full/1048576:.2f}MB) · 본문 {len(bodies)}건 분리", flush=True)
     except Exception as e:
         print("  ! lite/bodies 저장 실패(무시하고 계속):", e, flush=True)
+
+    # 이번 실행 시각을 남긴다 → 다음 실행이 "얼마나 밀렸는지" 알 수 있게 (지연 표시용)
+    save_run_state(at_utc, gap_min, {"new_items": added, "ai_items": len(ai_kept)})
     # ── 네이버 데이터랩: 종목 검색어 트렌드 → trends.json ──
     try:
         # 검색 관심(데이터랩): 대중이 많이 찾는 경제·투자 키워드 (별도 파일)
@@ -922,7 +1061,11 @@ def main():
         title = f"✅ 수집 완료 {hhmm} · 새 뉴스 {len(new_added)}건"
         if reds_new:
             title += f" (🔴 중요 {len(reds_new)})"
-        ntfy_push(title, "\n".join(titles) + more, url=SITE_URL, tags="white_check_mark", priority="default")
+        body = "\n".join(titles) + more
+        if gap_min is not None and gap_min >= DELAY_NOTICE_MIN:
+            # 예약이 밀려 늦게 돈 사실을 알림에서 바로 보이게 (예전엔 로그에만 남았다)
+            body = f"⏱ 앞선 수집 {fmt_minutes(gap_min)} 전 — 그동안 예약 실행이 밀렸습니다\n" + body
+        ntfy_push(title, body, url=SITE_URL, tags="white_check_mark", priority="default")
         print(f"→ ntfy 푸시: 속보 {min(len(breaking_new),5)}건 + 완료알림 1건 (채널 {NTFY_TOPIC})")
     elif not NTFY_TOPIC:
         print("  · ntfy 푸시 건너뜀 (NTFY_TOPIC 미설정)")
