@@ -1,333 +1,333 @@
 {
- "updated": "2026-12-14 00:53",
+ "updated": "2026-12-14 15:35",
  "byAmount": [
   {
    "name": "SK하이닉스",
    "code": "000660",
-   "price": 1211000,
-   "changeRate": 3.95,
-   "amount": 589181000000,
-   "surgeRate": -83.9,
-   "turnoverRate": 0.1
+   "price": 1187000,
+   "changeRate": 1.89,
+   "amount": 3092416000000,
+   "surgeRate": -15.2,
+   "turnoverRate": 0.4
   },
   {
    "name": "삼성전자",
    "code": "005930",
-   "price": 178000,
-   "changeRate": 1.19,
-   "amount": 582256000000,
-   "surgeRate": -79.4,
-   "turnoverRate": 0.1
+   "price": 175200,
+   "changeRate": -0.4,
+   "amount": 2716156000000,
+   "surgeRate": -3.1,
+   "turnoverRate": 0.3
   },
   {
    "name": "엔키화이트햇",
    "code": "0091L0",
    "price": 72800,
    "changeRate": 30.0,
-   "amount": 392822866000,
-   "surgeRate": -76.9,
-   "turnoverRate": 50.9
+   "amount": 398787807000,
+   "surgeRate": -76.6,
+   "turnoverRate": 51.7
   },
   {
    "name": "삼성전자우",
    "code": "005935",
-   "price": 151200,
-   "changeRate": 2.3,
-   "amount": 113484000000,
-   "surgeRate": -84.0,
-   "turnoverRate": 0.1
-  },
-  {
-   "name": "삼성SDI",
-   "code": "006400",
-   "price": 482500,
-   "changeRate": 6.39,
-   "amount": 92579000000,
-   "surgeRate": -42.4,
-   "turnoverRate": 0.2
+   "price": 149100,
+   "changeRate": 0.88,
+   "amount": 364470000000,
+   "surgeRate": -48.5,
+   "turnoverRate": 0.3
   },
   {
    "name": "안랩",
    "code": "053800",
-   "price": 251000,
-   "changeRate": 16.74,
-   "amount": 84958605000,
-   "surgeRate": -36.0,
-   "turnoverRate": 3.0
+   "price": 266500,
+   "changeRate": 23.95,
+   "amount": 306236592000,
+   "surgeRate": 115.6,
+   "turnoverRate": 10.3
   },
   {
-   "name": "대한항공",
-   "code": "003490",
-   "price": 33400,
-   "changeRate": 6.71,
-   "amount": 80817000000,
-   "surgeRate": -6.8,
+   "name": "삼성SDI",
+   "code": "006400",
+   "price": 483000,
+   "changeRate": 6.5,
+   "amount": 261770000000,
+   "surgeRate": 61.3,
    "turnoverRate": 0.7
-  },
-  {
-   "name": "엑스게이트",
-   "code": "356680",
-   "price": 32500,
-   "changeRate": 12.46,
-   "amount": 80289893000,
-   "surgeRate": 35.2,
-   "turnoverRate": 8.7
   },
   {
    "name": "삼성전기",
    "code": "009150",
-   "price": 914000,
-   "changeRate": 2.12,
-   "amount": 63569000000,
-   "surgeRate": -87.3,
-   "turnoverRate": 0.1
+   "price": 907000,
+   "changeRate": 1.34,
+   "amount": 258097000000,
+   "surgeRate": -48.5,
+   "turnoverRate": 0.4
+  },
+  {
+   "name": "SK스퀘어",
+   "code": "402340",
+   "price": 685000,
+   "changeRate": 0.74,
+   "amount": 214174000000,
+   "surgeRate": -28.3,
+   "turnoverRate": 0.2
+  },
+  {
+   "name": "대한항공",
+   "code": "003490",
+   "price": 33050,
+   "changeRate": 5.59,
+   "amount": 182818000000,
+   "surgeRate": 111.9,
+   "turnoverRate": 1.5
   },
   {
    "name": "한국전자인증",
    "code": "041460",
-   "price": 5700,
-   "changeRate": 20.38,
-   "amount": 63301525000,
-   "surgeRate": 27.6,
-   "turnoverRate": 60.3
-  },
-  {
-   "name": "미래에셋벤처투자",
-   "code": "100790",
-   "price": 20100,
-   "changeRate": 9.12,
-   "amount": 59984676000,
-   "surgeRate": 82.1,
-   "turnoverRate": 5.6
+   "price": 6150,
+   "changeRate": 29.88,
+   "amount": 178870374000,
+   "surgeRate": 245.9,
+   "turnoverRate": 157.8
   },
   {
    "name": "지니언스",
    "code": "263860",
-   "price": 74900,
-   "changeRate": 9.99,
-   "amount": 55254870000,
-   "surgeRate": -40.7,
-   "turnoverRate": 8.1
+   "price": 74200,
+   "changeRate": 8.96,
+   "amount": 173417109000,
+   "surgeRate": 83.2,
+   "turnoverRate": 25.7
+  },
+  {
+   "name": "화신정공",
+   "code": "126640",
+   "price": 4170,
+   "changeRate": 14.72,
+   "amount": 163648193000,
+   "surgeRate": 73.4,
+   "turnoverRate": 111.9
   }
  ],
  "bySurge": [
   {
-   "name": "에이디테크놀로지",
-   "code": "200710",
-   "price": 18620,
-   "changeRate": 15.65,
-   "amount": 20746841000,
-   "surgeRate": 1627.7,
-   "turnoverRate": 8.3
+   "name": "케이엘넷",
+   "code": "039420",
+   "price": 2795,
+   "changeRate": 3.9,
+   "amount": 9047458000,
+   "surgeRate": 26494.6,
+   "turnoverRate": 14.1
   },
   {
-   "name": "에스와이",
-   "code": "109610",
-   "price": 2320,
-   "changeRate": 11.81,
-   "amount": 9834630000,
-   "surgeRate": 786.6,
-   "turnoverRate": 8.7
+   "name": "대모",
+   "code": "317850",
+   "price": 5260,
+   "changeRate": 9.47,
+   "amount": 43975569000,
+   "surgeRate": 19618.2,
+   "turnoverRate": 100.4
+  },
+  {
+   "name": "하이스틸",
+   "code": "071090",
+   "price": 2975,
+   "changeRate": 10.39,
+   "amount": 9561000000,
+   "surgeRate": 5437.8,
+   "turnoverRate": 15.9
   },
   {
    "name": "오로라",
    "code": "039830",
-   "price": 18930,
-   "changeRate": 16.21,
-   "amount": 4468057000,
-   "surgeRate": 768.5,
-   "turnoverRate": 2.2
+   "price": 19970,
+   "changeRate": 22.59,
+   "amount": 17197112000,
+   "surgeRate": 3046.9,
+   "turnoverRate": 8.0
+  },
+  {
+   "name": "에이디테크놀로지",
+   "code": "200710",
+   "price": 18000,
+   "changeRate": 11.8,
+   "amount": 34987942000,
+   "surgeRate": 2882.9,
+   "turnoverRate": 14.4
   },
   {
    "name": "모니터랩",
    "code": "434480",
-   "price": 4045,
-   "changeRate": 19.67,
-   "amount": 8285483000,
-   "surgeRate": 671.2,
-   "turnoverRate": 16.6
+   "price": 4070,
+   "changeRate": 20.41,
+   "amount": 17381400000,
+   "surgeRate": 1519.8,
+   "turnoverRate": 34.7
+  },
+  {
+   "name": "금강철강",
+   "code": "053260",
+   "price": 6120,
+   "changeRate": 3.73,
+   "amount": 3141242000,
+   "surgeRate": 1458.9,
+   "turnoverRate": 2.7
+  },
+  {
+   "name": "에어부산",
+   "code": "298690",
+   "price": 2440,
+   "changeRate": 17.03,
+   "amount": 7796000000,
+   "surgeRate": 1438.9,
+   "turnoverRate": 2.0
+  },
+  {
+   "name": "엑스페릭스",
+   "code": "317770",
+   "price": 1915,
+   "changeRate": 11.73,
+   "amount": 3308025000,
+   "surgeRate": 1169.0,
+   "turnoverRate": 4.5
+  },
+  {
+   "name": "에스와이",
+   "code": "109610",
+   "price": 2275,
+   "changeRate": 9.64,
+   "amount": 12796459000,
+   "surgeRate": 1062.4,
+   "turnoverRate": 11.5
   },
   {
    "name": "유니켐",
    "code": "011330",
-   "price": 6500,
-   "changeRate": 17.75,
-   "amount": 3507000000,
-   "surgeRate": 425.1,
-   "turnoverRate": 5.4
+   "price": 6770,
+   "changeRate": 22.64,
+   "amount": 7946000000,
+   "surgeRate": 1055.6,
+   "turnoverRate": 11.7
   },
   {
-   "name": "헥토이노베이션",
-   "code": "214180",
-   "price": 18390,
-   "changeRate": 9.66,
-   "amount": 5602209000,
-   "surgeRate": 294.6,
-   "turnoverRate": 2.4
-  },
-  {
-   "name": "넥스아이",
-   "code": "493410",
-   "price": 4255,
-   "changeRate": 19.35,
-   "amount": 4038272000,
-   "surgeRate": 149.8,
-   "turnoverRate": 2.1
-  },
-  {
-   "name": "진에어",
-   "code": "272450",
-   "price": 9820,
-   "changeRate": 13.26,
-   "amount": 11128000000,
-   "surgeRate": 143.1,
-   "turnoverRate": 2.2
-  },
-  {
-   "name": "SV인베스트먼트",
-   "code": "289080",
-   "price": 3035,
-   "changeRate": 22.38,
-   "amount": 47488416000,
-   "surgeRate": 122.2,
-   "turnoverRate": 26.0
-  },
-  {
-   "name": "링네트",
-   "code": "042500",
-   "price": 5690,
-   "changeRate": 11.57,
-   "amount": 3841056000,
-   "surgeRate": 99.9,
-   "turnoverRate": 3.0
-  },
-  {
-   "name": "제이앤티씨",
-   "code": "204270",
-   "price": 19410,
-   "changeRate": 12.91,
-   "amount": 15478159000,
-   "surgeRate": 87.0,
-   "turnoverRate": 1.4
-  },
-  {
-   "name": "미래에셋벤처투자",
-   "code": "100790",
-   "price": 20100,
-   "changeRate": 9.12,
-   "amount": 59984676000,
-   "surgeRate": 82.1,
-   "turnoverRate": 5.6
+   "name": "샌즈랩",
+   "code": "411080",
+   "price": 10060,
+   "changeRate": 29.97,
+   "amount": 80444845000,
+   "surgeRate": 948.7,
+   "turnoverRate": 52.4
   }
  ],
  "byTurnover": [
   {
    "name": "우리투자제1호스팩",
    "code": "0227D0",
-   "price": 1872,
-   "changeRate": -6.4,
-   "amount": 39053732000,
+   "price": 1851,
+   "changeRate": -7.45,
+   "amount": 50642208000,
    "surgeRate": 0.0,
-   "turnoverRate": 304.6
+   "turnoverRate": 399.4
   },
   {
    "name": "한국전자인증",
    "code": "041460",
-   "price": 5700,
-   "changeRate": 20.38,
-   "amount": 63301525000,
-   "surgeRate": 27.6,
-   "turnoverRate": 60.3
+   "price": 6150,
+   "changeRate": 29.88,
+   "amount": 178870374000,
+   "surgeRate": 245.9,
+   "turnoverRate": 157.8
+  },
+  {
+   "name": "화신정공",
+   "code": "126640",
+   "price": 4170,
+   "changeRate": 14.72,
+   "amount": 163648193000,
+   "surgeRate": 73.4,
+   "turnoverRate": 111.9
+  },
+  {
+   "name": "대모",
+   "code": "317850",
+   "price": 5260,
+   "changeRate": 9.47,
+   "amount": 43975569000,
+   "surgeRate": 19618.2,
+   "turnoverRate": 100.4
+  },
+  {
+   "name": "샌즈랩",
+   "code": "411080",
+   "price": 10060,
+   "changeRate": 29.97,
+   "amount": 80444845000,
+   "surgeRate": 948.7,
+   "turnoverRate": 52.4
   },
   {
    "name": "엔키화이트햇",
    "code": "0091L0",
    "price": 72800,
    "changeRate": 30.0,
-   "amount": 392822866000,
-   "surgeRate": -76.9,
-   "turnoverRate": 50.9
+   "amount": 398787807000,
+   "surgeRate": -76.6,
+   "turnoverRate": 51.7
   },
   {
    "name": "SV인베스트먼트",
    "code": "289080",
-   "price": 3035,
-   "changeRate": 22.38,
-   "amount": 47488416000,
-   "surgeRate": 122.2,
-   "turnoverRate": 26.0
+   "price": 3030,
+   "changeRate": 22.18,
+   "amount": 79348164000,
+   "surgeRate": 272.3,
+   "turnoverRate": 43.5
   },
   {
-   "name": "화신정공",
-   "code": "126640",
-   "price": 3765,
-   "changeRate": 3.58,
-   "amount": 22386349000,
-   "surgeRate": -73.8,
-   "turnoverRate": 17.0
+   "name": "스톤브릿지벤처스",
+   "code": "330730",
+   "price": 5450,
+   "changeRate": 12.95,
+   "amount": 42453184000,
+   "surgeRate": 727.8,
+   "turnoverRate": 42.4
   },
   {
-   "name": "인텔리빅스",
-   "code": "420610",
-   "price": 11220,
-   "changeRate": 9.14,
-   "amount": 21274967000,
-   "surgeRate": -21.5,
-   "turnoverRate": 16.7
+   "name": "유비벨록스",
+   "code": "089850",
+   "price": 4645,
+   "changeRate": -1.28,
+   "amount": 28897842000,
+   "surgeRate": -28.3,
+   "turnoverRate": 42.2
+  },
+  {
+   "name": "에스피소프트",
+   "code": "443670",
+   "price": 8240,
+   "changeRate": 4.97,
+   "amount": 78601460000,
+   "surgeRate": 41.8,
+   "turnoverRate": 39.7
   },
   {
    "name": "모니터랩",
    "code": "434480",
-   "price": 4045,
-   "changeRate": 19.67,
-   "amount": 8285483000,
-   "surgeRate": 671.2,
-   "turnoverRate": 16.6
+   "price": 4070,
+   "changeRate": 20.41,
+   "amount": 17381400000,
+   "surgeRate": 1519.8,
+   "turnoverRate": 34.7
   },
   {
-   "name": "에스투더블유",
-   "code": "488280",
-   "price": 19620,
-   "changeRate": 13.48,
-   "amount": 28701041000,
-   "surgeRate": 19.0,
-   "turnoverRate": 13.5
-  },
-  {
-   "name": "빅웨이브로보틱스",
-   "code": "0035S0",
-   "price": 28650,
-   "changeRate": -0.69,
-   "amount": 32522780000,
-   "surgeRate": -86.2,
-   "turnoverRate": 11.0
-  },
-  {
-   "name": "브릴스",
-   "code": "468670",
-   "price": 16220,
-   "changeRate": -2.41,
-   "amount": 17520488000,
-   "surgeRate": -76.2,
-   "turnoverRate": 9.5
-  },
-  {
-   "name": "한컴위드",
-   "code": "054920",
-   "price": 6680,
-   "changeRate": 9.33,
-   "amount": 16497677000,
-   "surgeRate": -12.4,
-   "turnoverRate": 8.8
-  },
-  {
-   "name": "에스와이",
-   "code": "109610",
-   "price": 2320,
-   "changeRate": 11.81,
-   "amount": 9834630000,
-   "surgeRate": 786.6,
-   "turnoverRate": 8.7
+   "name": "휴네시온",
+   "code": "290270",
+   "price": 5460,
+   "changeRate": 30.0,
+   "amount": 17826578000,
+   "surgeRate": 65.3,
+   "turnoverRate": 34.0
   }
  ]
 }
