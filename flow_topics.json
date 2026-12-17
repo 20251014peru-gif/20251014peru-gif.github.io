@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-17T09:40:17.838156+09:00",
+ "updated_at": "2026-12-17T10:58:29.237295+09:00",
  "topics": [
   {
    "id": "반도체",
    "name": "반도체",
    "video_count": 14,
    "channel_count": 8,
-   "total_views": 627198,
-   "latest": "2026-12-17T09:18:09+09:00",
+   "total_views": 618109,
+   "latest": "2026-12-17T10:07:59+09:00",
    "video_ids": [
+    "b2TEQh6SSgo",
     "gztmJmorqx8",
     "enP_h4Tynms",
-    "1ewn_oZR69s",
     "hL3fkn-qhPA",
     "5Ih8lirMp9A",
     "x9sRjP-d5pc",
@@ -37,12 +37,17 @@
    "subtopics": [
     {
      "word": "대표",
-     "videos": 5,
+     "videos": 6,
      "channels": 3
     },
     {
      "word": "SK하이닉스",
      "videos": 4,
+     "channels": 3
+    },
+    {
+     "word": "코스피",
+     "videos": 3,
      "channels": 3
     },
     {
@@ -56,12 +61,7 @@
      "channels": 2
     },
     {
-     "word": "코스피",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "증시",
+     "word": "이주연",
      "videos": 2,
      "channels": 2
     }
@@ -73,7 +73,7 @@
    "name": "금리·연준",
    "video_count": 11,
    "channel_count": 8,
-   "total_views": 1061762,
+   "total_views": 1104811,
    "latest": "2026-12-17T08:25:40+09:00",
    "video_ids": [
     "enP_h4Tynms",
@@ -135,11 +135,12 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 11,
-   "channel_count": 6,
-   "total_views": 918481,
-   "latest": "2026-12-16T19:30:34+09:00",
+   "video_count": 12,
+   "channel_count": 7,
+   "total_views": 927360,
+   "latest": "2026-12-17T10:07:59+09:00",
    "video_ids": [
+    "b2TEQh6SSgo",
     "sj8m1XiucKk",
     "6WnXX0PrrhY",
     "PhwEu1B0qHA",
@@ -155,6 +156,7 @@
    "channels": [
     "815머니톡",
     "경제사냥꾼",
+    "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
     "증시각도기TV",
     "체슬리TV (박세익)",
@@ -163,12 +165,22 @@
    "subtopics": [
     {
      "word": "코스피",
-     "videos": 6,
-     "channels": 5
+     "videos": 7,
+     "channels": 6
     },
     {
      "word": "코스닥",
      "videos": 4,
+     "channels": 2
+    },
+    {
+     "word": "반도체",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "대표",
+     "videos": 2,
      "channels": 2
     },
     {
@@ -180,16 +192,6 @@
      "word": "체슬리투자자문",
      "videos": 2,
      "channels": 1
-    },
-    {
-     "word": "워매신박",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "한국시황",
-     "videos": 2,
-     "channels": 1
     }
    ],
    "active": true
@@ -197,13 +199,12 @@
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 10,
+   "video_count": 9,
    "channel_count": 5,
-   "total_views": 361193,
+   "total_views": 397587,
    "latest": "2026-12-17T08:08:09+09:00",
    "video_ids": [
     "_IBD7-lISoQ",
-    "Y5zp-JnZzyA",
     "FPxIp82oknU",
     "x8W1R60Wl7Q",
     "L2HYXmOPGEw",
@@ -222,17 +223,7 @@
    ],
    "subtopics": [
     {
-     "word": "마이클",
-     "videos": 2,
-     "channels": 2
-    },
-    {
      "word": "대표",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "버리",
      "videos": 2,
      "channels": 2
     },
@@ -250,6 +241,11 @@
      "word": "최태원",
      "videos": 2,
      "channels": 1
+    },
+    {
+     "word": "되는",
+     "videos": 2,
+     "channels": 1
     }
    ],
    "active": true
@@ -259,7 +255,7 @@
    "name": "실적시즌",
    "video_count": 4,
    "channel_count": 4,
-   "total_views": 118844,
+   "total_views": 127658,
    "latest": "2026-12-17T09:18:09+09:00",
    "video_ids": [
     "gztmJmorqx8",
@@ -297,7 +293,7 @@
    "name": "물가·인플레",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 461757,
+   "total_views": 463091,
    "latest": "2026-12-16T18:00:32+09:00",
    "video_ids": [
     "A_ntt2R32lw",
@@ -318,6 +314,31 @@
     {
      "word": "총재",
      "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "중국경제",
+   "name": "중국경제",
+   "video_count": 3,
+   "channel_count": 2,
+   "total_views": 266427,
+   "latest": "2026-12-16T20:30:36+09:00",
+   "video_ids": [
+    "uQIAku8XoLU",
+    "XxC8awDagmA",
+    "SS27G0NIaO0"
+   ],
+   "channels": [
+    "달란트투자",
+    "언더스탠딩"
+   ],
+   "subtopics": [
+    {
+     "word": "중국",
+     "videos": 3,
      "channels": 2
     }
    ],
