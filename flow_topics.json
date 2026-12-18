@@ -1,18 +1,19 @@
 {
- "updated_at": "2026-12-18T15:00:47.238574+09:00",
+ "updated_at": "2026-12-18T22:29:41.386924+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 16,
+   "video_count": 14,
    "channel_count": 11,
-   "total_views": 2114893,
-   "latest": "2026-12-18T14:41:22+09:00",
+   "total_views": 1341931,
+   "latest": "2026-12-18T20:00:24+09:00",
    "video_ids": [
-    "aQnPrzZsk4Y",
-    "m8l4vDZgg7c",
-    "OB-SViTryRo",
-    "Eqj1XblfRsw",
+    "XQ-JzIDiAQg",
+    "_eqaFRQt3ME",
+    "_5AO0rf43lI",
+    "GrShJzxW2dc",
+    "mJkCjfBcpow",
     "dBA5iNFMvts",
     "qP4qddEBSBg",
     "zmuwfouG-qU",
@@ -21,19 +22,16 @@
     "RNnZCW4Cosw",
     "GQktGYqlibM",
     "FPxIp82oknU",
-    "x8W1R60Wl7Q",
-    "L2HYXmOPGEw",
-    "A_ntt2R32lw",
-    "KSNVLhYRkSc"
+    "x8W1R60Wl7Q"
    ],
    "channels": [
-    "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "내일은 투자왕 - 김단테",
     "미주은 (미국주식으로 은퇴하기)",
     "삼프로TV 3PROTV",
     "슈카월드",
     "슈퍼개미 이세무사TV",
+    "언더스탠딩",
     "염블리와 함께 (염승환)",
     "이효석아카데미",
     "증시각도기TV",
@@ -41,9 +39,14 @@
    ],
    "subtopics": [
     {
+     "word": "반도체",
+     "videos": 4,
+     "channels": 3
+    },
+    {
      "word": "마이크론",
      "videos": 4,
-     "channels": 4
+     "channels": 2
     },
     {
      "word": "12월",
@@ -51,12 +54,7 @@
      "channels": 2
     },
     {
-     "word": "비트코인",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "나스닥",
+     "word": "에이전트",
      "videos": 2,
      "channels": 2
     },
@@ -66,7 +64,7 @@
      "channels": 2
     },
     {
-     "word": "급등",
+     "word": "수요",
      "videos": 2,
      "channels": 2
     }
@@ -76,29 +74,35 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 14,
-   "channel_count": 8,
-   "total_views": 1388269,
-   "latest": "2026-12-18T14:30:29+09:00",
+   "video_count": 19,
+   "channel_count": 9,
+   "total_views": 585162,
+   "latest": "2026-12-18T21:00:09+09:00",
    "video_ids": [
+    "hkrXrn0y8mM",
+    "OTGDfz8JaOQ",
+    "XQ-JzIDiAQg",
+    "lmffYWpWfa0",
+    "unYbeL27ojE",
+    "_eqaFRQt3ME",
+    "_5AO0rf43lI",
+    "6RHlcH8JLeE",
+    "ndcXLxyGO-4",
+    "PHApt8Hnlz0",
+    "vmsknQiBYkE",
     "ykSrmkAWKQU",
     "iyCt1NMQV6o",
-    "m8l4vDZgg7c",
-    "OB-SViTryRo",
-    "YdaJwq9Qqy8",
     "zEBOKHRQox8",
     "dBA5iNFMvts",
     "MfZzJ5XYq9M",
-    "vhOOXWT51hc",
     "OL4n6E-rDt4",
     "qJyUDRV14lc",
-    "enP_h4Tynms",
-    "x9sRjP-d5pc",
-    "-ergDCF2gMI"
+    "enP_h4Tynms"
    ],
    "channels": [
     "815머니톡",
-    "미주은 (미국주식으로 은퇴하기)",
+    "경제 읽어주는 남자 (김광석)",
+    "달란트투자",
     "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
     "염블리와 함께 (염승환)",
@@ -108,8 +112,18 @@
    ],
    "subtopics": [
     {
+     "word": "삼성전자",
+     "videos": 8,
+     "channels": 4
+    },
+    {
      "word": "마이크론",
      "videos": 6,
+     "channels": 4
+    },
+    {
+     "word": "AI",
+     "videos": 5,
      "channels": 4
     },
     {
@@ -118,23 +132,13 @@
      "channels": 3
     },
     {
-     "word": "삼성전자",
-     "videos": 7,
+     "word": "12월",
+     "videos": 4,
      "channels": 3
     },
     {
-     "word": "AI",
+     "word": "2027년",
      "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "대표",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "엔비디아",
-     "videos": 2,
      "channels": 2
     }
    ],
@@ -144,30 +148,36 @@
    "id": "국내증시",
    "name": "국내증시",
    "video_count": 7,
-   "channel_count": 5,
-   "total_views": 788462,
-   "latest": "2026-12-18T14:30:29+09:00",
+   "channel_count": 6,
+   "total_views": 713593,
+   "latest": "2026-12-18T19:01:24+09:00",
    "video_ids": [
+    "ICB3S73hqVM",
+    "JifQPzz2kKs",
+    "F-FcqdPfvcE",
     "ykSrmkAWKQU",
-    "vhOOXWT51hc",
     "5beHmSE02R8",
-    "6_uRnvaH-GQ",
     "jPnnFVmjmGE",
-    "RNnZCW4Cosw",
-    "sj8m1XiucKk"
+    "RNnZCW4Cosw"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "김영익의 경제스쿨",
-    "달란트투자",
-    "증시각도기TV"
+    "삼프로TV 3PROTV",
+    "증시각도기TV",
+    "체슬리TV (박세익)"
    ],
    "subtopics": [
     {
      "word": "코스피",
-     "videos": 4,
-     "channels": 4
+     "videos": 6,
+     "channels": 6
+    },
+    {
+     "word": "2027년",
+     "videos": 2,
+     "channels": 2
     },
     {
      "word": "김영익",
@@ -175,17 +185,12 @@
      "channels": 2
     },
     {
-     "word": "외국인",
+     "word": "동안",
      "videos": 2,
      "channels": 2
     },
     {
      "word": "바닥",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "증시",
      "videos": 2,
      "channels": 2
     },
@@ -198,29 +203,31 @@
    "active": true
   },
   {
-   "id": "금리_연준",
-   "name": "금리·연준",
-   "video_count": 5,
-   "channel_count": 5,
-   "total_views": 419270,
-   "latest": "2026-12-18T14:53:02+09:00",
+   "id": "관세_무역",
+   "name": "관세·무역",
+   "video_count": 6,
+   "channel_count": 6,
+   "total_views": 350892,
+   "latest": "2026-12-18T20:00:00+09:00",
    "video_ids": [
+    "lmffYWpWfa0",
     "mx8nc5AD-_A",
-    "5beHmSE02R8",
-    "enP_h4Tynms",
-    "FPxIp82oknU",
-    "A_ntt2R32lw"
+    "oc1bwR7GdTo",
+    "MfZzJ5XYq9M",
+    "qJyUDRV14lc",
+    "qU8Kp0bcN9Y"
    ],
    "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "김영익의 경제스쿨",
+    "815머니톡",
+    "슈퍼개미 이세무사TV",
+    "언더스탠딩",
     "염블리와 함께 (염승환)",
-    "증시각도기TV",
+    "이효석아카데미",
     "체슬리TV (박세익)"
    ],
    "subtopics": [
     {
-     "word": "12월",
+     "word": "반도체",
      "videos": 2,
      "channels": 2
     },
@@ -228,7 +235,137 @@
      "word": "증시",
      "videos": 2,
      "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "미국증시",
+   "name": "미국증시",
+   "video_count": 5,
+   "channel_count": 4,
+   "total_views": 377010,
+   "latest": "2026-12-18T18:13:06+09:00",
+   "video_ids": [
+    "J8DMn3WfLvU",
+    "qmjkwvLpcbE",
+    "mJkCjfBcpow",
+    "dBA5iNFMvts",
+    "CahdDumv2qc"
+   ],
+   "channels": [
+    "내일은 투자왕 - 김단테",
+    "미주은 (미국주식으로 은퇴하기)",
+    "슈퍼개미 이세무사TV",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [
+    {
+     "word": "나스닥",
+     "videos": 3,
+     "channels": 2
     },
+    {
+     "word": "밸런스투자아카데미",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "LIVE몽당연필",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "이세무사",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "P500",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "엔비디아",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "실적시즌",
+   "name": "실적시즌",
+   "video_count": 4,
+   "channel_count": 4,
+   "total_views": 655666,
+   "latest": "2026-12-18T19:15:48+09:00",
+   "video_ids": [
+    "NA191ysC5Dc",
+    "_5AO0rf43lI",
+    "Qumo4WDluuU",
+    "iBfl1WpD0bE"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "삼프로TV 3PROTV",
+    "염블리와 함께 (염승환)",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "마이크론",
+     "videos": 4,
+     "channels": 4
+    },
+    {
+     "word": "실적",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "12월",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "18일",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "시간외",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "급락",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 4,
+   "channel_count": 4,
+   "total_views": 402444,
+   "latest": "2026-12-18T14:53:02+09:00",
+   "video_ids": [
+    "mx8nc5AD-_A",
+    "5beHmSE02R8",
+    "enP_h4Tynms",
+    "FPxIp82oknU"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "김영익의 경제스쿨",
+    "증시각도기TV",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [
     {
      "word": "보내",
      "videos": 2,
@@ -243,175 +380,25 @@
    "active": true
   },
   {
-   "id": "관세_무역",
-   "name": "관세·무역",
-   "video_count": 5,
-   "channel_count": 5,
-   "total_views": 277660,
-   "latest": "2026-12-18T14:53:02+09:00",
+   "id": "일본_엔화",
+   "name": "일본·엔화",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 178086,
+   "latest": "2026-12-18T19:30:14+09:00",
    "video_ids": [
-    "mx8nc5AD-_A",
-    "oc1bwR7GdTo",
-    "MfZzJ5XYq9M",
-    "qJyUDRV14lc",
-    "qU8Kp0bcN9Y"
+    "Y6orZoJVM5g",
+    "mJkCjfBcpow",
+    "m4dgVCsFSmE"
    ],
    "channels": [
-    "슈퍼개미 이세무사TV",
-    "언더스탠딩",
-    "염블리와 함께 (염승환)",
-    "이효석아카데미",
-    "체슬리TV (박세익)"
-   ],
-   "subtopics": [
-    {
-     "word": "반도체",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "환율_달러",
-   "name": "환율·달러",
-   "video_count": 5,
-   "channel_count": 4,
-   "total_views": 260659,
-   "latest": "2026-12-18T12:36:11+09:00",
-   "video_ids": [
-    "qj4MOOFgq9s",
-    "Eqj1XblfRsw",
-    "GjNw484rIUc",
-    "M00tMOQrV8I",
-    "enP_h4Tynms"
-   ],
-   "channels": [
-    "삼프로TV 3PROTV",
-    "증시각도기TV",
-    "체슬리TV (박세익)",
-    "홍춘욱의 경제강의노트"
-   ],
-   "subtopics": [
-    {
-     "word": "비트코인",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "PLUS",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "서동주",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "김동환",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "크립토",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "5만",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "실적시즌",
-   "name": "실적시즌",
-   "video_count": 5,
-   "channel_count": 4,
-   "total_views": 319202,
-   "latest": "2026-12-18T10:45:17+09:00",
-   "video_ids": [
-    "YdaJwq9Qqy8",
-    "Qumo4WDluuU",
-    "iBfl1WpD0bE",
-    "L2HYXmOPGEw",
-    "-ergDCF2gMI"
-   ],
-   "channels": [
-    "815머니톡",
     "경제 읽어주는 남자 (김광석)",
-    "이효석아카데미",
-    "증시각도기TV"
-   ],
-   "subtopics": [
-    {
-     "word": "마이크론",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "SK하이닉스",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "삼성전자",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "시간외",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "실적",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "급락",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "미국증시",
-   "name": "미국증시",
-   "video_count": 4,
-   "channel_count": 4,
-   "total_views": 1200446,
-   "latest": "2026-12-18T12:32:11+09:00",
-   "video_ids": [
-    "m8l4vDZgg7c",
-    "OB-SViTryRo",
-    "dBA5iNFMvts",
-    "CahdDumv2qc"
-   ],
-   "channels": [
-    "815머니톡",
-    "내일은 투자왕 - 김단테",
-    "삼프로TV 3PROTV",
+    "달란트투자",
     "슈퍼개미 이세무사TV"
    ],
    "subtopics": [
     {
-     "word": "마이크론",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "나스닥",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "엔비디아",
+     "word": "BOJ",
      "videos": 2,
      "channels": 2
     }
@@ -419,17 +406,36 @@
    "active": true
   },
   {
+   "id": "유가_에너지",
+   "name": "유가·에너지",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 178096,
+   "latest": "2026-12-18T19:17:24+09:00",
+   "video_ids": [
+    "WEfJhskBwx0",
+    "GrShJzxW2dc",
+    "zEBOKHRQox8"
+   ],
+   "channels": [
+    "슈카월드",
+    "언더스탠딩",
+    "이효석아카데미"
+   ],
+   "subtopics": [],
+   "active": false
+  },
+  {
    "id": "중국경제",
    "name": "중국경제",
-   "video_count": 4,
+   "video_count": 3,
    "channel_count": 3,
-   "total_views": 391098,
+   "total_views": 309832,
    "latest": "2026-12-17T19:00:22+09:00",
    "video_ids": [
     "OL4n6E-rDt4",
     "7MLJyyVWCyo",
-    "qU8Kp0bcN9Y",
-    "XxC8awDagmA"
+    "qU8Kp0bcN9Y"
    ],
    "channels": [
     "언더스탠딩",
@@ -439,61 +445,31 @@
    "subtopics": [
     {
      "word": "중국",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "기자",
      "videos": 2,
-     "channels": 1
+     "channels": 2
     }
    ],
    "active": false
   },
   {
-   "id": "코인",
-   "name": "코인",
+   "id": "환율_달러",
+   "name": "환율·달러",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 19830,
-   "latest": "2026-12-18T12:36:11+09:00",
+   "total_views": 408014,
+   "latest": "2026-12-18T17:19:39+09:00",
    "video_ids": [
-    "qj4MOOFgq9s",
-    "Eqj1XblfRsw",
-    "zmuwfouG-qU"
+    "F-FcqdPfvcE",
+    "GjNw484rIUc",
+    "enP_h4Tynms"
    ],
    "channels": [
-    "삼프로TV 3PROTV",
-    "티타임즈TV"
+    "증시각도기TV",
+    "홍춘욱의 경제강의노트"
    ],
    "subtopics": [
     {
-     "word": "비트코인",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "PLUS",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "서동주",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "김동환",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "크립토",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "달러",
+     "word": "12월",
      "videos": 2,
      "channels": 1
     }
