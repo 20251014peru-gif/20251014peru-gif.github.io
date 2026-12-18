@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-18T22:29:41.386924+09:00",
+ "updated_at": "2026-12-19T05:12:43.682092+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 14,
-   "channel_count": 11,
-   "total_views": 1341931,
-   "latest": "2026-12-18T20:00:24+09:00",
+   "video_count": 13,
+   "channel_count": 10,
+   "total_views": 1182756,
+   "latest": "2026-12-19T04:49:51+09:00",
    "video_ids": [
+    "mJkCjfBcpow",
     "XQ-JzIDiAQg",
     "_eqaFRQt3ME",
     "_5AO0rf43lI",
     "GrShJzxW2dc",
-    "mJkCjfBcpow",
     "dBA5iNFMvts",
     "qP4qddEBSBg",
     "zmuwfouG-qU",
@@ -21,12 +21,10 @@
     "Zr9vjj0sSKY",
     "RNnZCW4Cosw",
     "GQktGYqlibM",
-    "FPxIp82oknU",
-    "x8W1R60Wl7Q"
+    "FPxIp82oknU"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
-    "내일은 투자왕 - 김단테",
     "미주은 (미국주식으로 은퇴하기)",
     "삼프로TV 3PROTV",
     "슈카월드",
@@ -76,7 +74,7 @@
    "name": "반도체",
    "video_count": 19,
    "channel_count": 9,
-   "total_views": 585162,
+   "total_views": 821606,
    "latest": "2026-12-18T21:00:09+09:00",
    "video_ids": [
     "hkrXrn0y8mM",
@@ -112,16 +110,6 @@
    ],
    "subtopics": [
     {
-     "word": "삼성전자",
-     "videos": 8,
-     "channels": 4
-    },
-    {
-     "word": "마이크론",
-     "videos": 6,
-     "channels": 4
-    },
-    {
      "word": "AI",
      "videos": 5,
      "channels": 4
@@ -129,6 +117,16 @@
     {
      "word": "SK하이닉스",
      "videos": 7,
+     "channels": 3
+    },
+    {
+     "word": "삼성전자",
+     "videos": 7,
+     "channels": 3
+    },
+    {
+     "word": "마이크론",
+     "videos": 5,
      "channels": 3
     },
     {
@@ -149,7 +147,7 @@
    "name": "국내증시",
    "video_count": 7,
    "channel_count": 6,
-   "total_views": 713593,
+   "total_views": 819002,
    "latest": "2026-12-18T19:01:24+09:00",
    "video_ids": [
     "ICB3S73hqVM",
@@ -207,7 +205,7 @@
    "name": "관세·무역",
    "video_count": 6,
    "channel_count": 6,
-   "total_views": 350892,
+   "total_views": 421812,
    "latest": "2026-12-18T20:00:00+09:00",
    "video_ids": [
     "lmffYWpWfa0",
@@ -242,14 +240,15 @@
   {
    "id": "미국증시",
    "name": "미국증시",
-   "video_count": 5,
+   "video_count": 6,
    "channel_count": 4,
-   "total_views": 377010,
-   "latest": "2026-12-18T18:13:06+09:00",
+   "total_views": 431545,
+   "latest": "2026-12-19T04:49:51+09:00",
    "video_ids": [
+    "mJkCjfBcpow",
+    "FXXl3o1s_H0",
     "J8DMn3WfLvU",
     "qmjkwvLpcbE",
-    "mJkCjfBcpow",
     "dBA5iNFMvts",
     "CahdDumv2qc"
    ],
@@ -262,7 +261,7 @@
    "subtopics": [
     {
      "word": "나스닥",
-     "videos": 3,
+     "videos": 4,
      "channels": 2
     },
     {
@@ -298,7 +297,7 @@
    "name": "실적시즌",
    "video_count": 4,
    "channel_count": 4,
-   "total_views": 655666,
+   "total_views": 680144,
    "latest": "2026-12-18T19:15:48+09:00",
    "video_ids": [
     "NA191ysC5Dc",
@@ -351,7 +350,7 @@
    "name": "금리·연준",
    "video_count": 4,
    "channel_count": 4,
-   "total_views": 402444,
+   "total_views": 413945,
    "latest": "2026-12-18T14:53:02+09:00",
    "video_ids": [
     "mx8nc5AD-_A",
@@ -384,11 +383,11 @@
    "name": "일본·엔화",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 178086,
-   "latest": "2026-12-18T19:30:14+09:00",
+   "total_views": 224285,
+   "latest": "2026-12-19T04:49:51+09:00",
    "video_ids": [
-    "Y6orZoJVM5g",
     "mJkCjfBcpow",
+    "Y6orZoJVM5g",
     "m4dgVCsFSmE"
    ],
    "channels": [
@@ -410,7 +409,7 @@
    "name": "유가·에너지",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 178096,
+   "total_views": 428074,
    "latest": "2026-12-18T19:17:24+09:00",
    "video_ids": [
     "WEfJhskBwx0",
@@ -430,7 +429,7 @@
    "name": "중국경제",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 309832,
+   "total_views": 321495,
    "latest": "2026-12-17T19:00:22+09:00",
    "video_ids": [
     "OL4n6E-rDt4",
@@ -456,7 +455,7 @@
    "name": "환율·달러",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 408014,
+   "total_views": 467863,
    "latest": "2026-12-18T17:19:39+09:00",
    "video_ids": [
     "F-FcqdPfvcE",
