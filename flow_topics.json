@@ -1,14 +1,15 @@
 {
- "updated_at": "2026-12-20T02:24:22.416542+09:00",
+ "updated_at": "2026-12-20T06:47:53.957551+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 9,
+   "video_count": 10,
    "channel_count": 9,
-   "total_views": 661822,
-   "latest": "2026-12-19T16:30:00+09:00",
+   "total_views": 692809,
+   "latest": "2026-12-20T06:05:33+09:00",
    "video_ids": [
+    "o77iKZjyg_8",
     "zQhUwoSalWM",
     "kIAWmt-rYQw",
     "PMhnpv9VYIk",
@@ -67,9 +68,9 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 14,
+   "video_count": 13,
    "channel_count": 7,
-   "total_views": 532812,
+   "total_views": 522549,
    "latest": "2026-12-19T18:00:13+09:00",
    "video_ids": [
     "OQani9PJ6zA",
@@ -84,8 +85,7 @@
     "unYbeL27ojE",
     "_eqaFRQt3ME",
     "_5AO0rf43lI",
-    "zEBOKHRQox8",
-    "MfZzJ5XYq9M"
+    "zEBOKHRQox8"
    ],
    "channels": [
     "815머니톡",
@@ -99,12 +99,12 @@
    "subtopics": [
     {
      "word": "삼성전자",
-     "videos": 6,
+     "videos": 5,
      "channels": 3
     },
     {
      "word": "SK하이닉스",
-     "videos": 4,
+     "videos": 3,
      "channels": 3
     },
     {
@@ -133,17 +133,16 @@
   {
    "id": "미국증시",
    "name": "미국증시",
-   "video_count": 6,
+   "video_count": 5,
    "channel_count": 5,
-   "total_views": 844323,
+   "total_views": 516860,
    "latest": "2026-12-19T20:00:13+09:00",
    "video_ids": [
     "IYGOfXlj5RA",
     "mJkCjfBcpow",
     "FXXl3o1s_H0",
     "J8DMn3WfLvU",
-    "qmjkwvLpcbE",
-    "CahdDumv2qc"
+    "qmjkwvLpcbE"
    ],
    "channels": [
     "815머니톡",
@@ -155,61 +154,8 @@
    "subtopics": [
     {
      "word": "나스닥",
-     "videos": 4,
+     "videos": 3,
      "channels": 3
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "실적시즌",
-   "name": "실적시즌",
-   "video_count": 4,
-   "channel_count": 4,
-   "total_views": 411205,
-   "latest": "2026-12-19T16:30:00+09:00",
-   "video_ids": [
-    "kIAWmt-rYQw",
-    "_5AO0rf43lI",
-    "Qumo4WDluuU",
-    "iBfl1WpD0bE"
-   ],
-   "channels": [
-    "815머니톡",
-    "경제 읽어주는 남자 (김광석)",
-    "염블리와 함께 (염승환)",
-    "증시각도기TV"
-   ],
-   "subtopics": [
-    {
-     "word": "마이크론",
-     "videos": 4,
-     "channels": 4
-    },
-    {
-     "word": "12월",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "18일",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "시간외",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "실적",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "급락",
-     "videos": 2,
-     "channels": 2
     }
    ],
    "active": true
@@ -219,7 +165,7 @@
    "name": "국내증시",
    "video_count": 4,
    "channel_count": 4,
-   "total_views": 518830,
+   "total_views": 530847,
    "latest": "2026-12-19T10:24:30+09:00",
    "video_ids": [
     "_uB40Gz0mA8",
@@ -253,11 +199,67 @@
    "active": true
   },
   {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 185382,
+   "latest": "2026-12-20T06:05:33+09:00",
+   "video_ids": [
+    "o77iKZjyg_8",
+    "_uB40Gz0mA8",
+    "mx8nc5AD-_A"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "김영익의 경제스쿨",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "실적시즌",
+   "name": "실적시즌",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 344994,
+   "latest": "2026-12-19T16:30:00+09:00",
+   "video_ids": [
+    "kIAWmt-rYQw",
+    "_5AO0rf43lI",
+    "Qumo4WDluuU"
+   ],
+   "channels": [
+    "815머니톡",
+    "염블리와 함께 (염승환)",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "마이크론",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "12월",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "18일",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "유가_에너지",
    "name": "유가·에너지",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 776650,
+   "total_views": 799162,
    "latest": "2026-12-18T19:17:24+09:00",
    "video_ids": [
     "WEfJhskBwx0",
