@@ -1,119 +1,50 @@
 {
- "updated_at": "2026-12-20T14:46:38.401867+09:00",
+ "updated_at": "2026-12-20T21:57:25.049158+09:00",
  "topics": [
-  {
-   "id": "AI_엔비디아",
-   "name": "AI·엔비디아",
-   "video_count": 10,
-   "channel_count": 8,
-   "total_views": 721476,
-   "latest": "2026-12-20T07:00:30+09:00",
-   "video_ids": [
-    "4R-grAsjJYc",
-    "o77iKZjyg_8",
-    "zQhUwoSalWM",
-    "kIAWmt-rYQw",
-    "PMhnpv9VYIk",
-    "PDHSgAsz_IE",
-    "mJkCjfBcpow",
-    "_eqaFRQt3ME",
-    "_5AO0rf43lI",
-    "GrShJzxW2dc"
-   ],
-   "channels": [
-    "815머니톡",
-    "경제 읽어주는 남자 (김광석)",
-    "경제사냥꾼",
-    "슈퍼개미 이세무사TV",
-    "언더스탠딩",
-    "염블리와 함께 (염승환)",
-    "증시각도기TV",
-    "티타임즈TV"
-   ],
-   "subtopics": [
-    {
-     "word": "마이크론",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "12월",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "반도체",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "온다",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "김광석",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "북리뷰",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 9,
-   "channel_count": 5,
-   "total_views": 433221,
-   "latest": "2026-12-20T08:00:16+09:00",
+   "video_count": 7,
+   "channel_count": 6,
+   "total_views": 414507,
+   "latest": "2026-12-20T20:00:22+09:00",
    "video_ids": [
+    "6h2cwvTJHfU",
+    "yjEow8h4UVA",
+    "4VzWzSE-YxI",
     "MD1eXMK4nEQ",
     "rlcJfkKNHX0",
-    "OQani9PJ6zA",
-    "kIAWmt-rYQw",
     "8y50rp5mM58",
-    "rLmRhNsyIDQ",
-    "Hs6rBFRCxIQ",
-    "_eqaFRQt3ME",
-    "_5AO0rf43lI"
+    "Hs6rBFRCxIQ"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "삼프로TV 3PROTV",
     "염블리와 함께 (염승환)",
+    "이효석아카데미",
     "최준영 박사의 지구본 연구소"
    ],
    "subtopics": [
     {
      "word": "대표",
      "videos": 3,
-     "channels": 2
+     "channels": 3
     },
     {
-     "word": "마이크론",
+     "word": "노근창",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "끝나면",
+     "word": "호황",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "한국",
+     "word": "SK하이닉스",
      "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "AI",
-     "videos": 2,
-     "channels": 2
+     "channels": 1
     },
     {
      "word": "삼성전자",
@@ -124,41 +55,109 @@
    "active": true
   },
   {
+   "id": "AI_엔비디아",
+   "name": "AI·엔비디아",
+   "video_count": 7,
+   "channel_count": 6,
+   "total_views": 425398,
+   "latest": "2026-12-20T19:30:29+09:00",
+   "video_ids": [
+    "daLFI93MQ3c",
+    "nIhILz_x8Qc",
+    "4R-grAsjJYc",
+    "o77iKZjyg_8",
+    "zQhUwoSalWM",
+    "PMhnpv9VYIk",
+    "PDHSgAsz_IE"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "경제사냥꾼",
+    "박종훈의 지식한방",
+    "증시각도기TV",
+    "체슬리TV (박세익)",
+    "티타임즈TV"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 5,
+   "channel_count": 4,
+   "total_views": 338904,
+   "latest": "2026-12-20T19:15:29+09:00",
+   "video_ids": [
+    "nIhILz_x8Qc",
+    "TGoi2xeWG-o",
+    "GjAIBtkAzbE",
+    "o77iKZjyg_8",
+    "_uB40Gz0mA8"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "김영익의 경제스쿨",
+    "박종훈의 지식한방",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "김영익",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "코스피",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "교수",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "장단기",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "보내",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 7,
-   "channel_count": 5,
-   "total_views": 587314,
-   "latest": "2026-12-20T12:00:15+09:00",
+   "video_count": 5,
+   "channel_count": 4,
+   "total_views": 427679,
+   "latest": "2026-12-20T19:00:21+09:00",
    "video_ids": [
+    "CmXgwcD0VRs",
     "GjAIBtkAzbE",
     "WEDHvt4CSdo",
     "b_hhJC6sYBI",
-    "_uB40Gz0mA8",
-    "rLmRhNsyIDQ",
-    "ICB3S73hqVM",
-    "F-FcqdPfvcE"
+    "_uB40Gz0mA8"
    ],
    "channels": [
     "815머니톡",
     "김영익의 경제스쿨",
     "달란트투자",
-    "증시각도기TV",
-    "체슬리TV (박세익)"
+    "증시각도기TV"
    ],
    "subtopics": [
     {
      "word": "코스피",
-     "videos": 6,
-     "channels": 5
+     "videos": 4,
+     "channels": 3
     },
     {
      "word": "2027년",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "외국인",
      "videos": 2,
      "channels": 2
     },
@@ -168,94 +167,16 @@
      "channels": 2
     },
     {
-     "word": "주식",
+     "word": "한국",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "한국",
+     "word": "터지나",
      "videos": 2,
-     "channels": 2
+     "channels": 1
     }
    ],
-   "active": true
-  },
-  {
-   "id": "미국증시",
-   "name": "미국증시",
-   "video_count": 5,
-   "channel_count": 5,
-   "total_views": 577117,
-   "latest": "2026-12-19T20:00:13+09:00",
-   "video_ids": [
-    "IYGOfXlj5RA",
-    "mJkCjfBcpow",
-    "FXXl3o1s_H0",
-    "J8DMn3WfLvU",
-    "qmjkwvLpcbE"
-   ],
-   "channels": [
-    "815머니톡",
-    "내일은 투자왕 - 김단테",
-    "미주은 (미국주식으로 은퇴하기)",
-    "슈퍼개미 이세무사TV",
-    "체슬리TV (박세익)"
-   ],
-   "subtopics": [
-    {
-     "word": "나스닥",
-     "videos": 3,
-     "channels": 3
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "금리_연준",
-   "name": "금리·연준",
-   "video_count": 4,
-   "channel_count": 4,
-   "total_views": 230806,
-   "latest": "2026-12-20T12:00:15+09:00",
-   "video_ids": [
-    "GjAIBtkAzbE",
-    "o77iKZjyg_8",
-    "_uB40Gz0mA8",
-    "mx8nc5AD-_A"
-   ],
-   "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "김영익의 경제스쿨",
-    "증시각도기TV",
-    "체슬리TV (박세익)"
-   ],
-   "subtopics": [
-    {
-     "word": "코스피",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "환율_달러",
-   "name": "환율·달러",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 1024324,
-   "latest": "2026-12-20T07:00:30+09:00",
-   "video_ids": [
-    "4R-grAsjJYc",
-    "sP33AbRrfU4",
-    "F-FcqdPfvcE"
-   ],
-   "channels": [
-    "박종훈의 지식한방",
-    "증시각도기TV",
-    "티타임즈TV"
-   ],
-   "subtopics": [],
    "active": true
   }
  ]
