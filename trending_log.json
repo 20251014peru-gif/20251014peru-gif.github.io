@@ -21,26 +21,6 @@
     "‘살림남’ 박서진, 명품 장구 사라지자 발끈…박효정 눈물의 사과"
    ]
   },
-  "사랑이 온다": {
-   "first": "2026-11-01 22:51",
-   "seen": 6,
-   "hits": [
-    "2026-11-01 22:51",
-    "2026-11-15 23:13",
-    "2026-11-29 08:38",
-    "2026-11-29 22:16",
-    "2026-11-30 06:25",
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": false,
-   "score": -2,
-   "why": [
-    "단어  / 무관 결혼 (-2)"
-   ],
-   "src": "signal"
-  },
   "굿파트너 2": {
    "first": "2026-11-21 09:55",
    "seen": 12,
@@ -353,212 +333,6 @@
     "주식 주춤하자…'최고 연 4%' 특판 예금 인기"
    ]
   },
-  "spurs vs arsenal": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "200+",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/9"
-   ],
-   "src": "google",
-   "news": [
-    "Team news: Rice, Havertz and Eze start the derby",
-    "The Tottenham hoodoo that highlights Roberto De Zerbi's biggest message ahead of Arsenal clash"
-   ]
-  },
-  "토트넘 대 아스널": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "10000+",
-   "invest": false,
-   "score": -2,
-   "why": [
-    "단어  / 무관 감독 (-2)"
-   ],
-   "src": "google",
-   "news": [
-    "북런던 더비: 사카 없이 아스널은 토트넘 홈구장에서 46년 만의 무패 기록을 세우는 꿈을 꾼다.",
-    "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결"
-   ]
-  },
-  "정성호": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "100+",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/15"
-   ],
-   "src": "google",
-   "news": [
-    "‘조희대 탄핵 발의’ 앞두고 연쇄 판사회의…입법·사법 긴장 고조",
-    "법원장 46명 반발에 與 “법복 벗어라”…법원행정처 폐지 등 거론"
-   ]
-  },
-  "newcastle vs sunderland": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "200+",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/6"
-   ],
-   "src": "google",
-   "news": [
-    "Premier League: Sunderland beat 10-man Newcastle, Fulham draw at Everton",
-    "Newcastle 0-1 Sunderland: Black Cats relish derby joy after Amar Dedic sees red – live"
-   ]
-  },
-  "아틀레틱 대 레알 마드리드": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "10000+",
-   "invest": false,
-   "score": -4,
-   "why": [
-    "단어  / 무관 선수,우승 (-4)"
-   ],
-   "src": "google",
-   "news": [
-    "경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다",
-    "축구 경기 생중계: 빌바오 vs 레알 마드리드, 라리가 15라운드"
-   ]
-  },
-  "athletic vs real madrid": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "1000+",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/20"
-   ],
-   "src": "google",
-   "news": [
-    "Athletic - Real Madrid, en directo, el partido de LaLiga en vivo |Los blancos dominan el encuentro",
-    "La llegada de Mbappé a San Mamés tras saber que es suplente"
-   ]
-  },
-  "이다해": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "2000+",
-   "invest": false,
-   "score": -3,
-   "why": [
-    "경제면 0/7",
-    "단어  / 무관 결혼 (-2)"
-   ],
-   "src": "google",
-   "news": [
-    "눈물 뚝뚝…이다해♥세븐, 뭉클한 부모 된 순간 \"못 걷겠는데 온 힘다해 일으켜\"",
-    "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”"
-   ]
-  },
-  "샬케 대 도르트문트": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "1000+",
-   "invest": false,
-   "score": -4,
-   "why": [
-    "단어  / 무관 시즌,감독,득점 (-4)"
-   ],
-   "src": "google",
-   "news": [
-    "보루시아 도르트문트, 샬케 04에 1-0 승리…황희찬 교체 출전 유효슈팅 2개 기록 : 해외축구",
-    "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football"
-   ]
-  },
-  "박은영": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "200+",
-   "invest": false,
-   "score": -2,
-   "why": [
-    "단어  / 무관 결혼 (-2)"
-   ],
-   "src": "google",
-   "news": [
-    "'중식여신' 박은영 셰프, 내년 4월 엄마 된다…\"태명은 수사자\"",
-    "박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표"
-   ]
-  },
-  "동행복권": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "1000+",
-   "invest": false,
-   "score": 1,
-   "why": [
-    "경제면 3/19"
-   ],
-   "src": "google",
-   "news": [
-    "제1253회 로또 1등 16명…당첨금 각 16억8143만원",
-    "[속보]로또 1253회 당첨번호 '6·12·16·20·32·41'…보너스 '18'"
-   ]
-  },
-  "강금실, 국보법 폐지 비판": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/17"
-   ],
-   "src": "signal"
-  },
   "신의 구슬": {
    "first": "2026-12-07 02:23",
    "seen": 5,
@@ -574,83 +348,6 @@
    "invest": false,
    "score": 0,
    "why": [],
-   "src": "signal"
-  },
-  "지예은과 바타 결혼 화보 공개": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": false,
-   "score": -2,
-   "why": [
-    "단어  / 무관 결혼 (-2)"
-   ],
-   "src": "signal"
-  },
-  "삼성생명 신한은행 공동 선두": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": true,
-   "score": 3,
-   "why": [
-    "상장사 '삼성생명'"
-   ],
-   "src": "signal"
-  },
-  "배우 이호재 별세": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": false,
-   "score": -3,
-   "why": [
-    "경제면 0/20",
-    "단어  / 무관 배우 (-2)"
-   ],
-   "src": "signal"
-  },
-  "AI 채용 축소 전망": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": true,
-   "score": 4,
-   "why": [
-    "경제면 16/20",
-    "단어 기업 (+1)"
-   ],
-   "src": "signal"
-  },
-  "아무르 표범": {
-   "first": "2026-12-07 02:23",
-   "seen": 1,
-   "hits": [
-    "2026-12-07 02:23"
-   ],
-   "last": "2026-12-07 02:23",
-   "traffic": "",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/12"
-   ],
    "src": "signal"
   },
   "손흥민": {
@@ -7147,21 +6844,22 @@
   },
   "대진연": {
    "first": "2026-12-18 06:10",
-   "seen": 1,
+   "seen": 2,
    "hits": [
-    "2026-12-18 06:10"
+    "2026-12-18 06:10",
+    "2026-12-21 04:17"
    ],
-   "last": "2026-12-18 06:10",
-   "traffic": "2000+",
+   "last": "2026-12-21 04:17",
+   "traffic": "100+",
    "invest": false,
    "score": -1,
    "why": [
-    "경제면 0/19"
+    "경제면 0/20"
    ],
    "src": "google",
    "news": [
-    "시민단체들, 조희대 탄핵 촉구‥\"무너진 사법 신뢰에 성찰 없어\"",
-    "與 청년간부 “대법원장 탄핵 왜 하는지 모르겠단 청년들 많아”"
+    "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+    "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려"
    ]
   },
   "스팀 겨울할인": {
@@ -10976,16 +10674,17 @@
   },
   "미국 소말리아 난민 추방": {
    "first": "2026-12-20 23:54",
-   "seen": 1,
+   "seen": 2,
    "hits": [
-    "2026-12-20 23:54"
+    "2026-12-20 23:54",
+    "2026-12-21 04:17"
    ],
-   "last": "2026-12-20 23:54",
+   "last": "2026-12-21 04:17",
    "traffic": "",
    "invest": false,
    "score": -1,
    "why": [
-    "경제면 0/16"
+    "경제면 0/17"
    ],
    "src": "signal"
   },
@@ -11047,7 +10746,301 @@
     "단어  / 무관 날씨 (-2)"
    ],
    "src": "signal"
+  },
+  "pl": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Leśnicy alarmują, może dojść do tragedii. Polacy podchodzą za blisko",
+    "Radosław Sikorski na Bliskim Wschodzie. \"Historyczny moment\" po 14 latach"
+   ]
+  },
+  "숲": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "500+",
+   "invest": false,
+   "score": 0,
+   "why": [
+    "경제면 1/11"
+   ],
+   "src": "google",
+   "news": [
+    "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+    "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’"
+   ]
+  },
+  "อาร์เซนอล พบ แมนยู": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+    "ปืนหืดจับ! ทุบผี3-2ส่งร่วงบ๊วยพรีเมียร์ลีก"
+   ]
+  },
+  "arsenal đấu với man utd": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
+    "Erling Haaland bức xúc lên tiếng về tranh cãi trận Arsenal vs MU"
+   ]
+  },
+  "al-nassr vs al kholood": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
+    "Licensable picture: Ministry of Health issues a sanitary alert for Chile's Santiago Metropolitan Regio"
+   ]
+  },
+  "우니온 베를린 대 호펜하임": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "500+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "단어  / 무관 시즌,선수 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
+    "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패"
+   ]
+  },
+  "celta vs atlético": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "100+",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "google",
+   "news": [
+    "El calendario de los próximos 5 partidos del Atlético de Madrid tras vencer 2-0 al Celta",
+    "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League"
+   ]
+  },
+  "arsenal vs man utd": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "1000+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+    "Team news: Konsa and Hincapie come into defence"
+   ]
+  },
+  "알나스르 대 알콜루드 클럽": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "1000+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Licensable picture: Besiktas v Caykur Rizespor - Turkish Super Lig",
+    "Turkish President Recep Tayyip Erdogan"
+   ]
+  },
+  "홍현지 골프존 차이나 오픈 우승": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": 1,
+   "why": [
+    "상장사 '골프존'",
+    "단어  / 무관 우승 (-2)"
+   ],
+   "src": "signal"
+  },
+  "한수원 개인정보 유출": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": true,
+   "score": 3,
+   "why": [
+    "경제면 11/20"
+   ],
+   "src": "signal"
+  },
+  "총학, 23일 국회 행진!": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "signal"
+  },
+  "당정 정년연장 상생고용추진단": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": 0,
+   "why": [
+    "경제면 0/20",
+    "단어 경제 (+1)"
+   ],
+   "src": "signal"
+  },
+  "비대면 진료 정식 시행": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": 1,
+   "why": [
+    "경제면 4/20"
+   ],
+   "src": "signal"
+  },
+  "투수 방망이 김우빈의 기프트": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 감독 (-2)"
+   ],
+   "src": "signal"
+  },
+  "양현준 3호 도움": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 시즌 (-2)"
+   ],
+   "src": "signal"
+  },
+  "맨유": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 검찰 (-2)"
+   ],
+   "src": "signal"
+  },
+  "정영주 신민아 30억 왕관": {
+   "first": "2026-12-21 04:17",
+   "seen": 1,
+   "hits": [
+    "2026-12-21 04:17"
+   ],
+   "last": "2026-12-21 04:17",
+   "traffic": "",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "signal"
   }
  },
- "updated": "2026-12-20 23:54"
+ "updated": "2026-12-21 04:17"
 }
