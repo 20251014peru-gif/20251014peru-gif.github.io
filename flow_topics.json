@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-20T21:57:25.049158+09:00",
+ "updated_at": "2026-12-21T02:34:52.368841+09:00",
  "topics": [
   {
    "id": "반도체",
    "name": "반도체",
    "video_count": 7,
    "channel_count": 6,
-   "total_views": 414507,
+   "total_views": 576302,
    "latest": "2026-12-20T20:00:22+09:00",
    "video_ids": [
     "6h2cwvTJHfU",
@@ -59,7 +59,7 @@
    "name": "AI·엔비디아",
    "video_count": 7,
    "channel_count": 6,
-   "total_views": 425398,
+   "total_views": 761272,
    "latest": "2026-12-20T19:30:29+09:00",
    "video_ids": [
     "daLFI93MQ3c",
@@ -84,11 +84,12 @@
   {
    "id": "금리_연준",
    "name": "금리·연준",
-   "video_count": 5,
+   "video_count": 6,
    "channel_count": 4,
-   "total_views": 338904,
-   "latest": "2026-12-20T19:15:29+09:00",
+   "total_views": 791177,
+   "latest": "2026-12-20T23:53:52+09:00",
    "video_ids": [
+    "YfruKvbwa0I",
     "nIhILz_x8Qc",
     "TGoi2xeWG-o",
     "GjAIBtkAzbE",
@@ -119,6 +120,11 @@
     },
     {
      "word": "장단기",
+     "videos": 3,
+     "channels": 1
+    },
+    {
+     "word": "역전",
      "videos": 2,
      "channels": 1
     },
@@ -135,7 +141,7 @@
    "name": "국내증시",
    "video_count": 5,
    "channel_count": 4,
-   "total_views": 427679,
+   "total_views": 547998,
    "latest": "2026-12-20T19:00:21+09:00",
    "video_ids": [
     "CmXgwcD0VRs",
