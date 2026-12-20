@@ -1,12 +1,97 @@
 {
- "updated_at": "2026-12-21T02:34:52.368841+09:00",
+ "updated_at": "2026-12-21T07:00:07.137096+09:00",
  "topics": [
+  {
+   "id": "AI_엔비디아",
+   "name": "AI·엔비디아",
+   "video_count": 7,
+   "channel_count": 6,
+   "total_views": 1032139,
+   "latest": "2026-12-20T19:30:29+09:00",
+   "video_ids": [
+    "daLFI93MQ3c",
+    "nIhILz_x8Qc",
+    "4R-grAsjJYc",
+    "o77iKZjyg_8",
+    "zQhUwoSalWM",
+    "PMhnpv9VYIk",
+    "PDHSgAsz_IE"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "경제사냥꾼",
+    "박종훈의 지식한방",
+    "증시각도기TV",
+    "체슬리TV (박세익)",
+    "티타임즈TV"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 8,
+   "channel_count": 5,
+   "total_views": 1177789,
+   "latest": "2026-12-21T06:05:22+09:00",
+   "video_ids": [
+    "-3SrcGWGqhQ",
+    "Go7JAj3Kw2U",
+    "YfruKvbwa0I",
+    "nIhILz_x8Qc",
+    "TGoi2xeWG-o",
+    "GjAIBtkAzbE",
+    "o77iKZjyg_8",
+    "_uB40Gz0mA8"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "김영익의 경제스쿨",
+    "박종훈의 지식한방",
+    "증시각도기TV",
+    "한문도TV 부동산채널"
+   ],
+   "subtopics": [
+    {
+     "word": "산타랠리",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "김영익",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "코스피",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "교수",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "장단기",
+     "videos": 4,
+     "channels": 1
+    },
+    {
+     "word": "역전",
+     "videos": 3,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 7,
-   "channel_count": 6,
-   "total_views": 576302,
+   "video_count": 6,
+   "channel_count": 5,
+   "total_views": 653015,
    "latest": "2026-12-20T20:00:22+09:00",
    "video_ids": [
     "6h2cwvTJHfU",
@@ -14,12 +99,10 @@
     "4VzWzSE-YxI",
     "MD1eXMK4nEQ",
     "rlcJfkKNHX0",
-    "8y50rp5mM58",
-    "Hs6rBFRCxIQ"
+    "8y50rp5mM58"
    ],
    "channels": [
     "815머니톡",
-    "경제 읽어주는 남자 (김광석)",
     "삼프로TV 3PROTV",
     "염블리와 함께 (염승환)",
     "이효석아카데미",
@@ -55,93 +138,11 @@
    "active": true
   },
   {
-   "id": "AI_엔비디아",
-   "name": "AI·엔비디아",
-   "video_count": 7,
-   "channel_count": 6,
-   "total_views": 761272,
-   "latest": "2026-12-20T19:30:29+09:00",
-   "video_ids": [
-    "daLFI93MQ3c",
-    "nIhILz_x8Qc",
-    "4R-grAsjJYc",
-    "o77iKZjyg_8",
-    "zQhUwoSalWM",
-    "PMhnpv9VYIk",
-    "PDHSgAsz_IE"
-   ],
-   "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "경제사냥꾼",
-    "박종훈의 지식한방",
-    "증시각도기TV",
-    "체슬리TV (박세익)",
-    "티타임즈TV"
-   ],
-   "subtopics": [],
-   "active": true
-  },
-  {
-   "id": "금리_연준",
-   "name": "금리·연준",
-   "video_count": 6,
-   "channel_count": 4,
-   "total_views": 791177,
-   "latest": "2026-12-20T23:53:52+09:00",
-   "video_ids": [
-    "YfruKvbwa0I",
-    "nIhILz_x8Qc",
-    "TGoi2xeWG-o",
-    "GjAIBtkAzbE",
-    "o77iKZjyg_8",
-    "_uB40Gz0mA8"
-   ],
-   "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "김영익의 경제스쿨",
-    "박종훈의 지식한방",
-    "증시각도기TV"
-   ],
-   "subtopics": [
-    {
-     "word": "김영익",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "코스피",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "교수",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "장단기",
-     "videos": 3,
-     "channels": 1
-    },
-    {
-     "word": "역전",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "보내",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
    "id": "국내증시",
    "name": "국내증시",
    "video_count": 5,
    "channel_count": 4,
-   "total_views": 547998,
+   "total_views": 645646,
    "latest": "2026-12-20T19:00:21+09:00",
    "video_ids": [
     "CmXgwcD0VRs",
@@ -183,6 +184,26 @@
      "channels": 1
     }
    ],
+   "active": true
+  },
+  {
+   "id": "부동산",
+   "name": "부동산",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 170017,
+   "latest": "2026-12-21T03:01:28+09:00",
+   "video_ids": [
+    "Go7JAj3Kw2U",
+    "GjAIBtkAzbE",
+    "lvn6KRgKAgY"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "증시각도기TV",
+    "한문도TV 부동산채널"
+   ],
+   "subtopics": [],
    "active": true
   }
  ]
