@@ -1,41 +1,126 @@
 {
- "updated_at": "2026-12-21T07:00:07.137096+09:00",
+ "updated_at": "2026-12-21T09:50:57.719667+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 7,
-   "channel_count": 6,
-   "total_views": 1032139,
-   "latest": "2026-12-20T19:30:29+09:00",
+   "video_count": 9,
+   "channel_count": 8,
+   "total_views": 1148230,
+   "latest": "2026-12-21T09:00:16+09:00",
    "video_ids": [
+    "3C0o1ZRKz-c",
+    "X6QH8txdNm0",
+    "V39zaXTXGWU",
     "daLFI93MQ3c",
     "nIhILz_x8Qc",
     "4R-grAsjJYc",
     "o77iKZjyg_8",
     "zQhUwoSalWM",
-    "PMhnpv9VYIk",
-    "PDHSgAsz_IE"
+    "PMhnpv9VYIk"
    ],
    "channels": [
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼",
+    "뉴욕주민",
     "박종훈의 지식한방",
+    "삼프로TV 3PROTV",
     "증시각도기TV",
     "체슬리TV (박세익)",
     "티타임즈TV"
    ],
-   "subtopics": [],
+   "subtopics": [
+    {
+     "word": "금리",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "전무",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "12월",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "성장",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "반도체",
+   "name": "반도체",
+   "video_count": 8,
+   "channel_count": 6,
+   "total_views": 523519,
+   "latest": "2026-12-21T09:15:36+09:00",
+   "video_ids": [
+    "Wek2-4tleOc",
+    "X6QH8txdNm0",
+    "XTtMuqJ4_W0",
+    "6h2cwvTJHfU",
+    "yjEow8h4UVA",
+    "4VzWzSE-YxI",
+    "MD1eXMK4nEQ",
+    "8y50rp5mM58"
+   ],
+   "channels": [
+    "815머니톡",
+    "삼프로TV 3PROTV",
+    "염블리와 함께 (염승환)",
+    "이효석아카데미",
+    "증시각도기TV",
+    "최준영 박사의 지구본 연구소"
+   ],
+   "subtopics": [
+    {
+     "word": "변수",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "대표",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "SK하이닉스",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "삼성전자",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "노근창",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "한국",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
    "active": true
   },
   {
    "id": "금리_연준",
    "name": "금리·연준",
-   "video_count": 8,
+   "video_count": 9,
    "channel_count": 5,
-   "total_views": 1177789,
-   "latest": "2026-12-21T06:05:22+09:00",
+   "total_views": 1376474,
+   "latest": "2026-12-21T08:28:41+09:00",
    "video_ids": [
+    "X6QH8txdNm0",
     "-3SrcGWGqhQ",
     "Go7JAj3Kw2U",
     "YfruKvbwa0I",
@@ -69,6 +154,11 @@
      "channels": 2
     },
     {
+     "word": "AI",
+     "videos": 2,
+     "channels": 2
+    },
+    {
      "word": "교수",
      "videos": 2,
      "channels": 2
@@ -76,62 +166,6 @@
     {
      "word": "장단기",
      "videos": 4,
-     "channels": 1
-    },
-    {
-     "word": "역전",
-     "videos": 3,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "반도체",
-   "name": "반도체",
-   "video_count": 6,
-   "channel_count": 5,
-   "total_views": 653015,
-   "latest": "2026-12-20T20:00:22+09:00",
-   "video_ids": [
-    "6h2cwvTJHfU",
-    "yjEow8h4UVA",
-    "4VzWzSE-YxI",
-    "MD1eXMK4nEQ",
-    "rlcJfkKNHX0",
-    "8y50rp5mM58"
-   ],
-   "channels": [
-    "815머니톡",
-    "삼프로TV 3PROTV",
-    "염블리와 함께 (염승환)",
-    "이효석아카데미",
-    "최준영 박사의 지구본 연구소"
-   ],
-   "subtopics": [
-    {
-     "word": "대표",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "노근창",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "호황",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "SK하이닉스",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "삼성전자",
-     "videos": 2,
      "channels": 1
     }
    ],
@@ -142,7 +176,7 @@
    "name": "국내증시",
    "video_count": 5,
    "channel_count": 4,
-   "total_views": 645646,
+   "total_views": 681091,
    "latest": "2026-12-20T19:00:21+09:00",
    "video_ids": [
     "CmXgwcD0VRs",
@@ -184,26 +218,6 @@
      "channels": 1
     }
    ],
-   "active": true
-  },
-  {
-   "id": "부동산",
-   "name": "부동산",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 170017,
-   "latest": "2026-12-21T03:01:28+09:00",
-   "video_ids": [
-    "Go7JAj3Kw2U",
-    "GjAIBtkAzbE",
-    "lvn6KRgKAgY"
-   ],
-   "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "증시각도기TV",
-    "한문도TV 부동산채널"
-   ],
-   "subtopics": [],
    "active": true
   }
  ]
