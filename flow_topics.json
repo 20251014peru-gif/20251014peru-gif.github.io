@@ -1,15 +1,17 @@
 {
- "updated_at": "2026-12-23T10:52:08.025791+09:00",
+ "updated_at": "2026-12-23T15:42:43.924214+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 23,
-   "channel_count": 14,
-   "total_views": 1456953,
-   "latest": "2026-12-23T10:51:15+09:00",
+   "video_count": 24,
+   "channel_count": 15,
+   "total_views": 2322656,
+   "latest": "2026-12-23T13:19:19+09:00",
    "video_ids": [
-    "qo28si7uha8",
+    "T002yUnTLos",
+    "GHizBOmMEH4",
+    "UEVEU0uxl90",
     "XtZ7C5JR7ak",
     "E0ZgaFpLCQA",
     "YYKVmZl81tA",
@@ -24,7 +26,6 @@
     "s_Ogmn997aw",
     "iXBTmTh0kkM",
     "A2zo8bRyMWY",
-    "BB8krevDO_c",
     "C2mwAF_G6mo",
     "_cYIbWjFjZs",
     "o_G3QC34UQw",
@@ -34,6 +35,7 @@
     "N-5SbG8RmFc"
    ],
    "channels": [
+    "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼",
     "내일은 투자왕 - 김단테",
@@ -71,12 +73,12 @@
      "channels": 2
     },
     {
-     "word": "삼성전자",
+     "word": "신용등급",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "대중국",
+     "word": "삼성전자",
      "videos": 2,
      "channels": 2
     }
@@ -86,41 +88,35 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 22,
-   "channel_count": 10,
-   "total_views": 1493922,
-   "latest": "2026-12-23T10:51:15+09:00",
+   "video_count": 18,
+   "channel_count": 8,
+   "total_views": 1397644,
+   "latest": "2026-12-23T15:37:25+09:00",
    "video_ids": [
-    "qo28si7uha8",
-    "iZ_nDsLJrss",
+    "6DUfno-9A3g",
+    "mD2b02CgWbc",
+    "-__A6RXEEuc",
+    "HuxAqNVg8d0",
+    "tMmS5ltN00w",
+    "GHizBOmMEH4",
     "5gJLB7Ef4eI",
-    "WCTm_M5B5zM",
-    "PG2XFzLveNA",
     "XtZ7C5JR7ak",
     "8_zQ5wL14o8",
-    "WM38XUiFGR8",
     "ElRb2pPkyAE",
     "Za5b3Y1Xtvo",
-    "8iVQdO4qhLM",
     "3NmAbCBnpTc",
     "rB1asdQ8VrY",
     "s_Ogmn997aw",
-    "R9QTRr_8CyM",
-    "9Z57GcEIF84",
-    "sdMq91rY2XU",
     "C2mwAF_G6mo",
     "SOREYIUFP8g",
-    "ef9s5GkdBK8",
     "qdd_cPmJV68",
     "tfPVbuB_4nM"
    ],
    "channels": [
     "815머니톡",
-    "경제 읽어주는 남자 (김광석)",
     "내일은 투자왕 - 김단테",
     "달란트투자",
     "미주은 (미국주식으로 은퇴하기)",
-    "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
     "염블리와 함께 (염승환)",
     "증시각도기TV",
@@ -129,7 +125,7 @@
    "subtopics": [
     {
      "word": "삼성전자",
-     "videos": 5,
+     "videos": 7,
      "channels": 4
     },
     {
@@ -138,8 +134,13 @@
      "channels": 4
     },
     {
-     "word": "대표",
-     "videos": 5,
+     "word": "수출",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "반도체주",
+     "videos": 4,
      "channels": 2
     },
     {
@@ -148,13 +149,8 @@
      "channels": 2
     },
     {
-     "word": "규제",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "추세",
-     "videos": 3,
+     "word": "대표",
+     "videos": 4,
      "channels": 2
     }
    ],
@@ -163,12 +159,14 @@
   {
    "id": "관세_무역",
    "name": "관세·무역",
-   "video_count": 6,
-   "channel_count": 6,
-   "total_views": 849094,
-   "latest": "2026-12-23T09:19:09+09:00",
+   "video_count": 8,
+   "channel_count": 8,
+   "total_views": 1776177,
+   "latest": "2026-12-23T15:37:25+09:00",
    "video_ids": [
-    "WCTm_M5B5zM",
+    "6DUfno-9A3g",
+    "T002yUnTLos",
+    "GHizBOmMEH4",
     "XtZ7C5JR7ak",
     "nb6ZPXSXMA4",
     "501fpicdf98",
@@ -176,31 +174,43 @@
     "s_Ogmn997aw"
    ],
    "channels": [
+    "815머니톡",
     "삼프로TV 3PROTV",
     "슈카월드",
     "슈퍼개미 이세무사TV",
     "염블리와 함께 (염승환)",
     "증시각도기TV",
+    "체슬리TV (박세익)",
     "최준영 박사의 지구본 연구소"
    ],
    "subtopics": [
     {
      "word": "반도체",
+     "videos": 4,
+     "channels": 4
+    },
+    {
+     "word": "수출",
      "videos": 3,
      "channels": 3
     },
     {
+     "word": "엔비디아",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "신용등급",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "통제법",
+     "videos": 2,
+     "channels": 2
+    },
+    {
      "word": "12월",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "대중국",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "수출",
      "videos": 2,
      "channels": 2
     }
@@ -210,21 +220,18 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 7,
-   "channel_count": 5,
-   "total_views": 607486,
-   "latest": "2026-12-22T20:00:13+09:00",
+   "video_count": 5,
+   "channel_count": 4,
+   "total_views": 374077,
+   "latest": "2026-12-22T18:02:21+09:00",
    "video_ids": [
-    "WM38XUiFGR8",
     "B3AwHHuJQJU",
     "xzEM8pltlJ4",
-    "sdMq91rY2XU",
     "M_cVf8h3lCg",
     "B39X5cV2nLI",
     "qdd_cPmJV68"
    ],
    "channels": [
-    "815머니톡",
     "경제사냥꾼",
     "슈퍼개미 이세무사TV",
     "염블리와 함께 (염승환)",
@@ -237,17 +244,7 @@
      "channels": 3
     },
     {
-     "word": "삼성전자",
-     "videos": 2,
-     "channels": 2
-    },
-    {
      "word": "12월",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "외국인",
      "videos": 2,
      "channels": 2
     },
@@ -255,74 +252,26 @@
      "word": "현대차",
      "videos": 2,
      "channels": 2
-    },
-    {
-     "word": "떴다",
-     "videos": 2,
-     "channels": 2
     }
    ],
    "active": true
   },
   {
-   "id": "정책_정치",
-   "name": "정책·정치",
-   "video_count": 6,
-   "channel_count": 3,
-   "total_views": 375553,
-   "latest": "2026-12-23T10:20:26+09:00",
-   "video_ids": [
-    "iZ_nDsLJrss",
-    "WCTm_M5B5zM",
-    "PG2XFzLveNA",
-    "WM38XUiFGR8",
-    "R9QTRr_8CyM",
-    "6yd_zC1MrtQ"
-   ],
-   "channels": [
-    "815머니톡",
-    "경제 읽어주는 남자 (김광석)",
-    "삼프로TV 3PROTV"
-   ],
-   "subtopics": [
-    {
-     "word": "반도체",
-     "videos": 4,
-     "channels": 2
-    },
-    {
-     "word": "규제",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "대중",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "대표",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "환율_달러",
-   "name": "환율·달러",
+   "id": "미국증시",
+   "name": "미국증시",
    "video_count": 3,
-   "channel_count": 2,
-   "total_views": 32305,
-   "latest": "2026-12-23T10:51:15+09:00",
+   "channel_count": 3,
+   "total_views": 888558,
+   "latest": "2026-12-23T13:19:19+09:00",
    "video_ids": [
-    "qo28si7uha8",
-    "A2zo8bRyMWY",
-    "N-5SbG8RmFc"
+    "T002yUnTLos",
+    "8_zQ5wL14o8",
+    "Fmzo43ttsqE"
    ],
    "channels": [
-    "경제사냥꾼",
-    "삼프로TV 3PROTV"
+    "내일은 투자왕 - 김단테",
+    "삼프로TV 3PROTV",
+    "소수몽키"
    ],
    "subtopics": [],
    "active": true
@@ -332,7 +281,7 @@
    "name": "중국경제",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 109700,
+   "total_views": 126424,
    "latest": "2026-12-22T19:30:23+09:00",
    "video_ids": [
     "ElRb2pPkyAE",
