@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-24T23:30:24.790542+09:00",
+ "updated_at": "2026-12-25T05:56:16.791934+09:00",
  "topics": [
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 14,
-   "channel_count": 10,
-   "total_views": 1031935,
+   "video_count": 13,
+   "channel_count": 9,
+   "total_views": 953288,
    "latest": "2026-12-24T19:30:17+09:00",
    "video_ids": [
     "KmmtRKP8lWs",
@@ -21,13 +21,11 @@
     "yseKnWTs3mk",
     "d12oIFjt2Js",
     "NUjNvPaqV1E",
-    "XtZ7C5JR7ak",
-    "8_zQ5wL14o8"
+    "XtZ7C5JR7ak"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
-    "내일은 투자왕 - 김단테",
     "달란트투자",
     "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
@@ -75,7 +73,7 @@
    "name": "AI·엔비디아",
    "video_count": 9,
    "channel_count": 6,
-   "total_views": 491650,
+   "total_views": 516538,
    "latest": "2026-12-24T20:01:26+09:00",
    "video_ids": [
     "aGLQ8qbvfto",
@@ -135,7 +133,7 @@
    "name": "국내증시",
    "video_count": 9,
    "channel_count": 6,
-   "total_views": 845832,
+   "total_views": 896051,
    "latest": "2026-12-24T20:00:11+09:00",
    "video_ids": [
     "jA2DZNawesw",
@@ -195,7 +193,7 @@
    "name": "환율·달러",
    "video_count": 6,
    "channel_count": 4,
-   "total_views": 291447,
+   "total_views": 525804,
    "latest": "2026-12-24T20:01:26+09:00",
    "video_ids": [
     "aGLQ8qbvfto",
@@ -219,7 +217,7 @@
    "name": "유가·에너지",
    "video_count": 4,
    "channel_count": 3,
-   "total_views": 269022,
+   "total_views": 472046,
    "latest": "2026-12-24T20:00:11+09:00",
    "video_ids": [
     "jA2DZNawesw",
@@ -246,7 +244,7 @@
    "name": "정책·정치",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 20550,
+   "total_views": 43449,
    "latest": "2026-12-24T21:25:15+09:00",
    "video_ids": [
     "RO7zTYfsq_Y",
@@ -272,7 +270,7 @@
    "name": "배당·ETF",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 331367,
+   "total_views": 425914,
    "latest": "2026-12-24T21:00:22+09:00",
    "video_ids": [
     "BTHD4Cxg1RE",
@@ -298,41 +296,11 @@
    "active": true
   },
   {
-   "id": "미국증시",
-   "name": "미국증시",
-   "video_count": 3,
-   "channel_count": 2,
-   "total_views": 234261,
-   "latest": "2026-12-24T18:00:11+09:00",
-   "video_ids": [
-    "NlKXi6afuBo",
-    "-VnNSHjbW4A",
-    "8_zQ5wL14o8"
-   ],
-   "channels": [
-    "내일은 투자왕 - 김단테",
-    "미주은 (미국주식으로 은퇴하기)"
-   ],
-   "subtopics": [
-    {
-     "word": "초이스스탁",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "ft",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
    "id": "물가_인플레",
    "name": "물가·인플레",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 291868,
+   "total_views": 295547,
    "latest": "2026-12-23T23:24:16+09:00",
    "video_ids": [
     "Ko6MomoEiWk",
@@ -365,7 +333,7 @@
      "channels": 1
     }
    ],
-   "active": false
+   "active": true
   }
  ]
 }
