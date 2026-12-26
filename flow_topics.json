@@ -1,14 +1,16 @@
 {
- "updated_at": "2026-12-26T10:55:09.060310+09:00",
+ "updated_at": "2026-12-26T15:51:50.391462+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 13,
+   "video_count": 14,
    "channel_count": 6,
-   "total_views": 1178072,
-   "latest": "2026-12-26T09:00:09+09:00",
+   "total_views": 1377735,
+   "latest": "2026-12-26T15:00:06+09:00",
    "video_ids": [
+    "AW5CIO6dXM8",
+    "34-xRceS_BM",
     "mk8Fci1SOKA",
     "r0TarFJykPA",
     "E-gf_s1dJ-c",
@@ -20,8 +22,7 @@
     "252Dx_G9EdQ",
     "miVtsS9tjfs",
     "aGLQ8qbvfto",
-    "ick6mCRJH9Y",
-    "EZV_ue86e-c"
+    "ick6mCRJH9Y"
    ],
    "channels": [
     "경제사냥꾼",
@@ -32,6 +33,11 @@
     "티타임즈TV"
    ],
    "subtopics": [
+    {
+     "word": "있다",
+     "videos": 2,
+     "channels": 2
+    },
     {
      "word": "기업",
      "videos": 2,
@@ -48,7 +54,12 @@
      "channels": 1
     },
     {
-     "word": "앤트로픽",
+     "word": "학습부장",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "별주부전",
      "videos": 2,
      "channels": 1
     }
@@ -58,9 +69,9 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 9,
-   "channel_count": 6,
-   "total_views": 813747,
+   "video_count": 8,
+   "channel_count": 5,
+   "total_views": 855113,
    "latest": "2026-12-26T08:30:26+09:00",
    "video_ids": [
     "lbVfdPC-EmA",
@@ -70,16 +81,14 @@
     "6VLahUMCsKU",
     "9BtV-wXgvPY",
     "KkSNPNwKftM",
-    "NvdwbRBslXE",
-    "eQV2_bUv8rE"
+    "NvdwbRBslXE"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "염블리와 함께 (염승환)",
     "이효석아카데미",
-    "증시각도기TV",
-    "체슬리TV (박세익)"
+    "증시각도기TV"
    ],
    "subtopics": [
     {
@@ -103,11 +112,6 @@
      "channels": 2
     },
     {
-     "word": "메모리",
-     "videos": 2,
-     "channels": 2
-    },
-    {
      "word": "대표",
      "videos": 2,
      "channels": 1
@@ -120,16 +124,16 @@
    "name": "환율·달러",
    "video_count": 7,
    "channel_count": 4,
-   "total_views": 947411,
-   "latest": "2026-12-26T08:00:30+09:00",
+   "total_views": 1007522,
+   "latest": "2026-12-26T15:00:06+09:00",
    "video_ids": [
+    "AW5CIO6dXM8",
     "r0TarFJykPA",
     "NvsfmTDXj4M",
     "aGLQ8qbvfto",
     "9BtV-wXgvPY",
     "RdGE_r6vHjo",
-    "2_YLhdVhb3Y",
-    "EZV_ue86e-c"
+    "2_YLhdVhb3Y"
    ],
    "channels": [
     "경제사냥꾼",
@@ -143,15 +147,14 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 5,
+   "video_count": 4,
    "channel_count": 4,
-   "total_views": 424295,
+   "total_views": 282939,
    "latest": "2026-12-26T08:00:34+09:00",
    "video_ids": [
     "4TPTIfp9UNo",
     "nTRfO56ZK7E",
     "8G2Ehj8AANU",
-    "g9JVfiyqeBE",
     "9BtV-wXgvPY"
    ],
    "channels": [
@@ -163,20 +166,50 @@
    "subtopics": [
     {
      "word": "코스피",
-     "videos": 5,
+     "videos": 4,
      "channels": 4
-    },
-    {
-     "word": "주말인터뷰",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "대표",
-     "videos": 2,
-     "channels": 1
     }
    ],
+   "active": true
+  },
+  {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 106602,
+   "latest": "2026-12-26T14:55:09+09:00",
+   "video_ids": [
+    "9Rtr1v1rEVg",
+    "NMbSgq234Mg",
+    "UoE8msLo1mo"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "언더스탠딩",
+    "이효석아카데미"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "부동산",
+   "name": "부동산",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 827723,
+   "latest": "2026-12-26T12:00:02+09:00",
+   "video_ids": [
+    "pqlUxbm2f0s",
+    "UkxIJcP-tZg",
+    "2hcFnH_f2aA"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "경제사냥꾼",
+    "박종훈의 지식한방"
+   ],
+   "subtopics": [],
    "active": true
   },
   {
@@ -184,26 +217,26 @@
    "name": "중국경제",
    "video_count": 4,
    "channel_count": 2,
-   "total_views": 441708,
-   "latest": "2026-12-26T10:30:09+09:00",
+   "total_views": 153561,
+   "latest": "2026-12-26T15:00:35+09:00",
    "video_ids": [
+    "Y2iChhLOoI0",
     "Z_v3XIGYz_8",
     "1U2AO9OZZqw",
-    "v6t8pkwfTJA",
-    "Pq0STz8UMB0"
+    "v6t8pkwfTJA"
    ],
    "channels": [
     "815머니톡",
-    "달란트투자"
+    "삼프로TV 3PROTV"
    ],
    "subtopics": [
     {
-     "word": "북한",
+     "word": "중국",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "중국",
+     "word": "교수",
      "videos": 2,
      "channels": 2
     },
