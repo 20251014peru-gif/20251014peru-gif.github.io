@@ -1,14 +1,15 @@
 {
- "updated_at": "2026-12-26T08:15:17.842554+09:00",
+ "updated_at": "2026-12-26T10:55:09.060310+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
    "video_count": 13,
    "channel_count": 6,
-   "total_views": 1270460,
-   "latest": "2026-12-26T08:00:30+09:00",
+   "total_views": 1178072,
+   "latest": "2026-12-26T09:00:09+09:00",
    "video_ids": [
+    "mk8Fci1SOKA",
     "r0TarFJykPA",
     "E-gf_s1dJ-c",
     "MsXeg6ze_gs",
@@ -20,8 +21,7 @@
     "miVtsS9tjfs",
     "aGLQ8qbvfto",
     "ick6mCRJH9Y",
-    "EZV_ue86e-c",
-    "pn1ODXJhHWA"
+    "EZV_ue86e-c"
    ],
    "channels": [
     "경제사냥꾼",
@@ -33,11 +33,6 @@
    ],
    "subtopics": [
     {
-     "word": "앤트로픽",
-     "videos": 3,
-     "channels": 2
-    },
-    {
      "word": "기업",
      "videos": 2,
      "channels": 2
@@ -48,12 +43,12 @@
      "channels": 2
     },
     {
-     "word": "미국시황",
+     "word": "2027년",
      "videos": 2,
      "channels": 1
     },
     {
-     "word": "12월",
+     "word": "앤트로픽",
      "videos": 2,
      "channels": 1
     }
@@ -63,11 +58,12 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 8,
+   "video_count": 9,
    "channel_count": 6,
-   "total_views": 780637,
-   "latest": "2026-12-25T18:05:07+09:00",
+   "total_views": 813747,
+   "latest": "2026-12-26T08:30:26+09:00",
    "video_ids": [
+    "lbVfdPC-EmA",
     "Zyvu917Q5pA",
     "1U2AO9OZZqw",
     "Arx0faB1i2k",
@@ -87,12 +83,12 @@
    ],
    "subtopics": [
     {
-     "word": "SK하이닉스",
-     "videos": 3,
+     "word": "삼성전자",
+     "videos": 4,
      "channels": 3
     },
     {
-     "word": "삼성전자",
+     "word": "SK하이닉스",
      "videos": 3,
      "channels": 3
     },
@@ -110,55 +106,9 @@
      "word": "메모리",
      "videos": 2,
      "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "국내증시",
-   "name": "국내증시",
-   "video_count": 6,
-   "channel_count": 5,
-   "total_views": 461269,
-   "latest": "2026-12-26T08:00:34+09:00",
-   "video_ids": [
-    "4TPTIfp9UNo",
-    "nTRfO56ZK7E",
-    "8G2Ehj8AANU",
-    "TA7jgsE_TP0",
-    "g9JVfiyqeBE",
-    "9BtV-wXgvPY"
-   ],
-   "channels": [
-    "815머니톡",
-    "달란트투자",
-    "삼프로TV 3PROTV",
-    "슈퍼개미 이세무사TV",
-    "염블리와 함께 (염승환)"
-   ],
-   "subtopics": [
-    {
-     "word": "코스피",
-     "videos": 6,
-     "channels": 5
     },
     {
      "word": "대표",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "한국",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "증시",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "주말인터뷰",
      "videos": 2,
      "channels": 1
     }
@@ -170,7 +120,7 @@
    "name": "환율·달러",
    "video_count": 7,
    "channel_count": 4,
-   "total_views": 915569,
+   "total_views": 947411,
    "latest": "2026-12-26T08:00:30+09:00",
    "video_ids": [
     "r0TarFJykPA",
@@ -191,13 +141,53 @@
    "active": true
   },
   {
+   "id": "국내증시",
+   "name": "국내증시",
+   "video_count": 5,
+   "channel_count": 4,
+   "total_views": 424295,
+   "latest": "2026-12-26T08:00:34+09:00",
+   "video_ids": [
+    "4TPTIfp9UNo",
+    "nTRfO56ZK7E",
+    "8G2Ehj8AANU",
+    "g9JVfiyqeBE",
+    "9BtV-wXgvPY"
+   ],
+   "channels": [
+    "달란트투자",
+    "삼프로TV 3PROTV",
+    "슈퍼개미 이세무사TV",
+    "염블리와 함께 (염승환)"
+   ],
+   "subtopics": [
+    {
+     "word": "코스피",
+     "videos": 5,
+     "channels": 4
+    },
+    {
+     "word": "주말인터뷰",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "대표",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "중국경제",
    "name": "중국경제",
-   "video_count": 3,
+   "video_count": 4,
    "channel_count": 2,
-   "total_views": 416918,
-   "latest": "2026-12-25T18:00:20+09:00",
+   "total_views": 441708,
+   "latest": "2026-12-26T10:30:09+09:00",
    "video_ids": [
+    "Z_v3XIGYz_8",
     "1U2AO9OZZqw",
     "v6t8pkwfTJA",
     "Pq0STz8UMB0"
@@ -207,6 +197,11 @@
     "달란트투자"
    ],
    "subtopics": [
+    {
+     "word": "북한",
+     "videos": 2,
+     "channels": 2
+    },
     {
      "word": "중국",
      "videos": 2,
