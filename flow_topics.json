@@ -1,14 +1,17 @@
 {
- "updated_at": "2026-12-26T15:51:50.391462+09:00",
+ "updated_at": "2026-12-27T04:48:05.684801+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 14,
-   "channel_count": 6,
-   "total_views": 1377735,
-   "latest": "2026-12-26T15:00:06+09:00",
+   "video_count": 15,
+   "channel_count": 7,
+   "total_views": 2027297,
+   "latest": "2026-12-26T21:26:18+09:00",
    "video_ids": [
+    "89Awl2_GWVY",
+    "hsRNJ6sLfPg",
+    "QSQMfznXzn8",
     "AW5CIO6dXM8",
     "34-xRceS_BM",
     "mk8Fci1SOKA",
@@ -20,11 +23,10 @@
     "6VLahUMCsKU",
     "NMbSgq234Mg",
     "252Dx_G9EdQ",
-    "miVtsS9tjfs",
-    "aGLQ8qbvfto",
-    "ick6mCRJH9Y"
+    "miVtsS9tjfs"
    ],
    "channels": [
+    "815머니톡",
     "경제사냥꾼",
     "박종훈의 지식한방",
     "이효석아카데미",
@@ -34,33 +36,33 @@
    ],
    "subtopics": [
     {
-     "word": "있다",
-     "videos": 2,
-     "channels": 2
-    },
-    {
      "word": "기업",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "사람",
-     "videos": 2,
-     "channels": 2
+     "videos": 3,
+     "channels": 3
     },
     {
      "word": "2027년",
      "videos": 2,
-     "channels": 1
+     "channels": 2
     },
     {
      "word": "학습부장",
-     "videos": 2,
+     "videos": 3,
      "channels": 1
     },
     {
      "word": "별주부전",
-     "videos": 2,
+     "videos": 3,
+     "channels": 1
+    },
+    {
+     "word": "박세익",
+     "videos": 3,
+     "channels": 1
+    },
+    {
+     "word": "체슬리",
+     "videos": 3,
      "channels": 1
     }
    ],
@@ -70,104 +72,55 @@
    "id": "반도체",
    "name": "반도체",
    "video_count": 8,
-   "channel_count": 5,
-   "total_views": 855113,
-   "latest": "2026-12-26T08:30:26+09:00",
+   "channel_count": 4,
+   "total_views": 791032,
+   "latest": "2026-12-26T20:00:17+09:00",
    "video_ids": [
+    "HUnJNo86IFo",
+    "WK92Rxyivkk",
+    "QSQMfznXzn8",
+    "wdxxi0Ml1ic",
     "lbVfdPC-EmA",
     "Zyvu917Q5pA",
-    "1U2AO9OZZqw",
     "Arx0faB1i2k",
-    "6VLahUMCsKU",
-    "9BtV-wXgvPY",
-    "KkSNPNwKftM",
-    "NvdwbRBslXE"
+    "6VLahUMCsKU"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
-    "염블리와 함께 (염승환)",
-    "이효석아카데미",
+    "달란트투자",
     "증시각도기TV"
    ],
    "subtopics": [
     {
+     "word": "대표",
+     "videos": 4,
+     "channels": 2
+    },
+    {
+     "word": "2027년",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "트럼프",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "증시",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "AI",
+     "videos": 2,
+     "channels": 2
+    },
+    {
      "word": "삼성전자",
      "videos": 4,
-     "channels": 3
-    },
-    {
-     "word": "SK하이닉스",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "12월",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "24일",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "대표",
-     "videos": 2,
      "channels": 1
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "환율_달러",
-   "name": "환율·달러",
-   "video_count": 7,
-   "channel_count": 4,
-   "total_views": 1007522,
-   "latest": "2026-12-26T15:00:06+09:00",
-   "video_ids": [
-    "AW5CIO6dXM8",
-    "r0TarFJykPA",
-    "NvsfmTDXj4M",
-    "aGLQ8qbvfto",
-    "9BtV-wXgvPY",
-    "RdGE_r6vHjo",
-    "2_YLhdVhb3Y"
-   ],
-   "channels": [
-    "경제사냥꾼",
-    "김영익의 경제스쿨",
-    "언더스탠딩",
-    "염블리와 함께 (염승환)"
-   ],
-   "subtopics": [],
-   "active": true
-  },
-  {
-   "id": "국내증시",
-   "name": "국내증시",
-   "video_count": 4,
-   "channel_count": 4,
-   "total_views": 282939,
-   "latest": "2026-12-26T08:00:34+09:00",
-   "video_ids": [
-    "4TPTIfp9UNo",
-    "nTRfO56ZK7E",
-    "8G2Ehj8AANU",
-    "9BtV-wXgvPY"
-   ],
-   "channels": [
-    "달란트투자",
-    "삼프로TV 3PROTV",
-    "슈퍼개미 이세무사TV",
-    "염블리와 함께 (염승환)"
-   ],
-   "subtopics": [
-    {
-     "word": "코스피",
-     "videos": 4,
-     "channels": 4
     }
    ],
    "active": true
@@ -175,11 +128,12 @@
   {
    "id": "금리_연준",
    "name": "금리·연준",
-   "video_count": 3,
+   "video_count": 4,
    "channel_count": 3,
-   "total_views": 106602,
-   "latest": "2026-12-26T14:55:09+09:00",
+   "total_views": 214711,
+   "latest": "2026-12-26T18:05:12+09:00",
    "video_ids": [
+    "2dXs2zsiobw",
     "9Rtr1v1rEVg",
     "NMbSgq234Mg",
     "UoE8msLo1mo"
@@ -189,7 +143,49 @@
     "언더스탠딩",
     "이효석아카데미"
    ],
-   "subtopics": [],
+   "subtopics": [
+    {
+     "word": "2027년",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "유동성",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "중국경제",
+   "name": "중국경제",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 243950,
+   "latest": "2026-12-26T19:00:39+09:00",
+   "video_ids": [
+    "WK92Rxyivkk",
+    "Y2iChhLOoI0",
+    "Z_v3XIGYz_8"
+   ],
+   "channels": [
+    "815머니톡",
+    "달란트투자",
+    "삼프로TV 3PROTV"
+   ],
+   "subtopics": [
+    {
+     "word": "중국",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "교수",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
    "active": true
   },
   {
@@ -197,7 +193,7 @@
    "name": "부동산",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 827723,
+   "total_views": 972662,
    "latest": "2026-12-26T12:00:02+09:00",
    "video_ids": [
     "pqlUxbm2f0s",
@@ -213,39 +209,21 @@
    "active": true
   },
   {
-   "id": "중국경제",
-   "name": "중국경제",
-   "video_count": 4,
-   "channel_count": 2,
-   "total_views": 153561,
-   "latest": "2026-12-26T15:00:35+09:00",
+   "id": "환율_달러",
+   "name": "환율·달러",
+   "video_count": 3,
+   "channel_count": 1,
+   "total_views": 45134,
+   "latest": "2026-12-26T15:00:06+09:00",
    "video_ids": [
-    "Y2iChhLOoI0",
-    "Z_v3XIGYz_8",
-    "1U2AO9OZZqw",
-    "v6t8pkwfTJA"
+    "AW5CIO6dXM8",
+    "r0TarFJykPA",
+    "NvsfmTDXj4M"
    ],
    "channels": [
-    "815머니톡",
-    "삼프로TV 3PROTV"
+    "경제사냥꾼"
    ],
-   "subtopics": [
-    {
-     "word": "중국",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "교수",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "대표",
-     "videos": 2,
-     "channels": 1
-    }
-   ],
+   "subtopics": [],
    "active": true
   }
  ]
