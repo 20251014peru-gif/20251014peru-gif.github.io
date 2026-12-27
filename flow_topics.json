@@ -1,14 +1,16 @@
 {
- "updated_at": "2026-12-27T10:06:23.368127+09:00",
+ "updated_at": "2026-12-27T15:43:42.736836+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
    "video_count": 14,
-   "channel_count": 7,
-   "total_views": 797712,
-   "latest": "2026-12-27T10:00:36+09:00",
+   "channel_count": 8,
+   "total_views": 930327,
+   "latest": "2026-12-27T15:00:17+09:00",
    "video_ids": [
+    "Oc5Bdnnr-Ws",
+    "GCatwZd4Kcs",
     "NzHsZ4uhYgg",
     "O_40dhmnvW0",
     "1oQfynYNCFw",
@@ -20,15 +22,14 @@
     "34-xRceS_BM",
     "mk8Fci1SOKA",
     "r0TarFJykPA",
-    "E-gf_s1dJ-c",
-    "MsXeg6ze_gs",
-    "NvsfmTDXj4M"
+    "E-gf_s1dJ-c"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼",
     "박종훈의 지식한방",
+    "삼프로TV 3PROTV",
     "이효석아카데미",
     "체슬리TV (박세익)",
     "티타임즈TV"
@@ -50,12 +51,12 @@
      "channels": 2
     },
     {
-     "word": "하는",
+     "word": "월가",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "기업",
+     "word": "하는",
      "videos": 2,
      "channels": 2
     },
@@ -70,11 +71,13 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 9,
-   "channel_count": 5,
-   "total_views": 528290,
-   "latest": "2026-12-27T09:00:28+09:00",
+   "video_count": 10,
+   "channel_count": 6,
+   "total_views": 603332,
+   "latest": "2026-12-27T12:00:42+09:00",
    "video_ids": [
+    "QMWHt7I6YJ4",
+    "T4Fkp3Va0Hw",
     "O_40dhmnvW0",
     "QKmIrWk5lZQ",
     "u2ohyUn7Mbo",
@@ -82,29 +85,29 @@
     "WK92Rxyivkk",
     "QSQMfznXzn8",
     "wdxxi0Ml1ic",
-    "Zyvu917Q5pA",
-    "Arx0faB1i2k"
+    "Zyvu917Q5pA"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "달란트투자",
     "이효석아카데미",
+    "증시각도기TV",
     "체슬리TV (박세익)"
    ],
    "subtopics": [
+    {
+     "word": "2027년",
+     "videos": 3,
+     "channels": 3
+    },
     {
      "word": "대표",
      "videos": 4,
      "channels": 2
     },
     {
-     "word": "2027년",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "증시",
+     "word": "아니라",
      "videos": 2,
      "channels": 2
     },
@@ -131,7 +134,7 @@
    "name": "금리·연준",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 114160,
+   "total_views": 188176,
    "latest": "2026-12-27T09:24:21+09:00",
    "video_ids": [
     "hqEB6ZHTZx0",
@@ -147,42 +150,11 @@
    "active": true
   },
   {
-   "id": "국내증시",
-   "name": "국내증시",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 258240,
-   "latest": "2026-12-27T08:30:38+09:00",
-   "video_ids": [
-    "QKmIrWk5lZQ",
-    "4TPTIfp9UNo",
-    "8G2Ehj8AANU"
-   ],
-   "channels": [
-    "815머니톡",
-    "삼프로TV 3PROTV",
-    "슈퍼개미 이세무사TV"
-   ],
-   "subtopics": [
-    {
-     "word": "코스피",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "대표",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
    "id": "조선_방산",
    "name": "조선·방산",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 66910,
+   "total_views": 193306,
    "latest": "2026-12-27T08:00:21+09:00",
    "video_ids": [
     "lo95Vsar-08",
@@ -193,55 +165,6 @@
     "달란트투자",
     "삼프로TV 3PROTV",
     "최준영 박사의 지구본 연구소"
-   ],
-   "subtopics": [],
-   "active": true
-  },
-  {
-   "id": "중국경제",
-   "name": "중국경제",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 311565,
-   "latest": "2026-12-26T19:00:39+09:00",
-   "video_ids": [
-    "WK92Rxyivkk",
-    "Y2iChhLOoI0",
-    "Z_v3XIGYz_8"
-   ],
-   "channels": [
-    "815머니톡",
-    "달란트투자",
-    "삼프로TV 3PROTV"
-   ],
-   "subtopics": [
-    {
-     "word": "중국",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "교수",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "환율_달러",
-   "name": "환율·달러",
-   "video_count": 3,
-   "channel_count": 1,
-   "total_views": 46981,
-   "latest": "2026-12-26T15:00:06+09:00",
-   "video_ids": [
-    "AW5CIO6dXM8",
-    "r0TarFJykPA",
-    "NvsfmTDXj4M"
-   ],
-   "channels": [
-    "경제사냥꾼"
    ],
    "subtopics": [],
    "active": true
