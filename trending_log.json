@@ -97,7 +97,7 @@
   },
   "신의 구슬": {
    "first": "2026-12-07 02:23",
-   "seen": 8,
+   "seen": 9,
    "hits": [
     "2026-12-07 02:23",
     "2026-12-07 08:32",
@@ -106,9 +106,10 @@
     "2026-12-20 08:37",
     "2026-12-21 07:40",
     "2026-12-27 07:45",
-    "2026-12-28 05:11"
+    "2026-12-28 05:11",
+    "2026-12-28 09:08"
    ],
-   "last": "2026-12-28 05:11",
+   "last": "2026-12-28 09:08",
    "traffic": "",
    "invest": false,
    "score": 0,
@@ -2173,22 +2174,24 @@
   },
   "대동": {
    "first": "2026-12-17 12:28",
-   "seen": 1,
+   "seen": 2,
    "hits": [
-    "2026-12-17 12:28"
+    "2026-12-17 12:28",
+    "2026-12-28 09:08"
    ],
-   "last": "2026-12-17 12:28",
+   "last": "2026-12-28 09:08",
    "traffic": "500+",
    "invest": true,
-   "score": 6,
+   "score": 9,
    "why": [
     "상장사 '대동'",
-    "경제면 6/12"
+    "경제면 9/14",
+    "단어 인수,M&A (+3)"
    ],
    "src": "google",
    "news": [
-    "대동, 조성우·유용규도 떠난다…부사장단 5명 전원 퇴진",
-    "잘나가던 '농슬라' 대동은 어쩌다…TYM·두산밥캣과 달랐던 이유"
+    "`농슬라` 대동 몰락에 남품업체들 `날벼락`",
+    "'농슬라' 대동 M&A에 印 타페·美 PEF 참전"
    ]
   },
   "공공기관 지방이전": {
@@ -15201,7 +15204,270 @@
     "경제면 0/7"
    ],
    "src": "signal"
+  },
+  "권상우": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "500+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
+    "권상우♥손태영, 430억 추산 성수동 부지에 유기견 입양 행사…대관료 0원"
+   ]
+  },
+  "치프스 대 포티나이너스": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "200+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "경제면 0/6",
+    "단어 수출 / 무관 우승,사망 (-3)"
+   ],
+   "src": "google",
+   "news": [
+    "49ers vs. Chiefs score, live updates: MVP favorite Brock Purdy without Mike Evans, Deebo Samuel Sr. in Week 16",
+    "San Francisco 49ers kicker Eddy Piñeiro’s 41-yard FG trims Kansas City Chiefs’ lead to 13-9 in fourth quarter"
+   ]
+  },
+  "klasemen crystal palace vs arsenal": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "100+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google"
+  },
+  "머니투데이": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "500+",
+   "invest": false,
+   "score": 0,
+   "why": [
+    "경제면 1/14"
+   ],
+   "src": "google",
+   "news": [
+    "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
+    "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\""
+   ]
+  },
+  "캄보디아": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "200+",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "google",
+   "news": [
+    "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+    "[기획] 경주시, 농촌 일손 확보에만 급급했나…계절근로자 도입사업의 사각지대(중)"
+   ]
+  },
+  "crystal palace f.c. vs arsenal f.c. standings": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+    "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener"
+   ]
+  },
+  "thứ hạng của crystal palace gặp arsenal": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Video bóng đá Crystal Palace - Arsenal: 1 điểm quý giá (Ngoại hạng Anh)",
+    "Max Dowman 16 tuổi đá chính lần thứ hai tại Premier League, tiếp tục trên sân Crystal Palace"
+   ]
+  },
+  "al-nassr vs al wasl f.c. standings": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "500+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "Why is Cristiano Ronaldo not playing for Al-Nassr against Al-Wasl in the 2026-27 AFC Champions League Elite?",
+    "Licensable picture: AFC Champions League Elite - Al Nassr v Al Wasl"
+   ]
+  },
+  "天気": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "200+",
+   "invest": false,
+   "score": -5,
+   "why": [
+    "경제면 0/4",
+    "단어  / 무관 배우,날씨 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "積雪や凍結 30日にかけ道路影響大",
+    "【年末年始の天気は】元日 大荒れのおそれ 気象予報士解説動画"
+   ]
+  },
+  "트럼프 반도체 법 발효 허용": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": 2,
+   "why": [
+    "경제면 1/20",
+    "단어 수출,반도체 (+2)"
+   ],
+   "src": "signal"
+  },
+  "맨유 강등권 탈출!": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 시즌 (-2)"
+   ],
+   "src": "signal"
+  },
+  "이재명 지지율 반등": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": 0,
+   "why": [
+    "경제면 1/19"
+   ],
+   "src": "signal"
+  },
+  "성남 하수 찌꺼기 저장시설": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/4"
+   ],
+   "src": "signal"
+  },
+  "악뮤 이수현 SNS 계정 폭파 선언": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "signal"
+  },
+  "힌턴 AI 체르노빌 경고": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": 0,
+   "why": [
+    "경제면 1/17"
+   ],
+   "src": "signal"
+  },
+  "연합뉴스와 인터뷰하는 의장": {
+   "first": "2026-12-28 09:08",
+   "seen": 1,
+   "hits": [
+    "2026-12-28 09:08"
+   ],
+   "last": "2026-12-28 09:08",
+   "traffic": "",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "signal"
   }
  },
- "updated": "2026-12-28 05:11"
+ "updated": "2026-12-28 09:08"
 }
