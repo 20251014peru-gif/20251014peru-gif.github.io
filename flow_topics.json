@@ -1,17 +1,18 @@
 {
- "updated_at": "2026-12-30T11:20:01.765615+09:00",
+ "updated_at": "2026-12-30T16:28:50.411066+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 10,
-   "channel_count": 8,
-   "total_views": 226039,
-   "latest": "2026-12-30T09:00:00+09:00",
+   "video_count": 11,
+   "channel_count": 9,
+   "total_views": 318047,
+   "latest": "2026-12-30T15:11:38+09:00",
    "video_ids": [
+    "3DIVe6lwyxo",
+    "dMkFWZeqhnY",
     "uAZCZwilt1o",
     "9HvkGIQdsfE",
-    "vQYYJl-vueE",
     "H3Zj1NG8mho",
     "qqRibMpSvf8",
     "7aD6k4Y7miQ",
@@ -21,9 +22,10 @@
     "9K6NuiniDs8"
    ],
    "channels": [
+    "815머니톡",
     "경제사냥꾼",
+    "내일은 투자왕 - 김단테",
     "미주은 (미국주식으로 은퇴하기)",
-    "삼프로TV 3PROTV",
     "소수몽키",
     "이효석아카데미",
     "증시각도기TV",
@@ -42,17 +44,7 @@
      "channels": 2
     },
     {
-     "word": "반도체",
-     "videos": 2,
-     "channels": 2
-    },
-    {
      "word": "준비하",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "월가",
      "videos": 2,
      "channels": 2
     },
@@ -67,18 +59,17 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 13,
+   "video_count": 12,
    "channel_count": 7,
-   "total_views": 888915,
-   "latest": "2026-12-30T10:47:02+09:00",
+   "total_views": 1022838,
+   "latest": "2026-12-30T13:00:23+09:00",
    "video_ids": [
+    "dMkFWZeqhnY",
+    "JXf3PdG30u8",
+    "dek6j4Odgzk",
     "3HEPD7kllOM",
-    "AvpOwE84Dcg",
-    "vQYYJl-vueE",
     "qqRibMpSvf8",
     "Lx8zVAH9Wcc",
-    "nTZ3xlYuOLs",
-    "siF_cJNfeIo",
     "uNZa3ZU1W5Y",
     "zeVN1apZysA",
     "nE5QUl5KFxc",
@@ -90,39 +81,39 @@
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼",
-    "삼프로TV 3PROTV",
     "언더스탠딩",
     "이효석아카데미",
-    "증시각도기TV"
+    "증시각도기TV",
+    "체슬리TV (박세익)"
    ],
    "subtopics": [
     {
-     "word": "2027년",
-     "videos": 6,
-     "channels": 4
-    },
-    {
      "word": "SK하이닉스",
-     "videos": 5,
-     "channels": 3
-    },
-    {
-     "word": "대표",
      "videos": 4,
      "channels": 3
     },
     {
+     "word": "2027년",
+     "videos": 3,
+     "channels": 3
+    },
+    {
      "word": "삼성전자",
-     "videos": 5,
+     "videos": 4,
      "channels": 2
     },
     {
-     "word": "마이크론",
+     "word": "대표",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "AI",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "1분기",
+     "word": "한국",
      "videos": 2,
      "channels": 2
     }
@@ -132,41 +123,34 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 8,
+   "video_count": 6,
    "channel_count": 4,
-   "total_views": 326439,
-   "latest": "2026-12-30T08:35:08+09:00",
+   "total_views": 177438,
+   "latest": "2026-12-30T15:30:14+09:00",
    "video_ids": [
-    "IxLdVQIqro4",
-    "nTZ3xlYuOLs",
-    "siF_cJNfeIo",
+    "gOl8zHPgPGs",
+    "nUHYN_k1zFc",
     "7jcUOEKGM0U",
     "BdHaLBN7q-U",
-    "OmJA0jMyRRo",
     "YcHjfaW_gA0",
     "WaVx7uWa39U"
    ],
    "channels": [
     "815머니톡",
-    "삼프로TV 3PROTV",
+    "달란트투자",
     "슈퍼개미 이세무사TV",
     "염블리와 함께 (염승환)"
    ],
    "subtopics": [
     {
      "word": "코스피",
-     "videos": 6,
+     "videos": 5,
      "channels": 4
     },
     {
-     "word": "코스닥",
+     "word": "2027년",
      "videos": 3,
      "channels": 3
-    },
-    {
-     "word": "2027년",
-     "videos": 4,
-     "channels": 2
     },
     {
      "word": "종목장세",
@@ -179,9 +163,107 @@
      "channels": 2
     },
     {
-     "word": "SK하이닉스",
+     "word": "코스닥",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "대표",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "금리_연준",
+   "name": "금리·연준",
+   "video_count": 6,
+   "channel_count": 4,
+   "total_views": 1105508,
+   "latest": "2026-12-30T12:19:58+09:00",
+   "video_ids": [
+    "dek6j4Odgzk",
+    "3A3hb9wtLno",
+    "gNIx4QpH3ig",
+    "EHwWraIsLTM",
+    "zeVN1apZysA",
+    "t_iXEs4dJJ4"
+   ],
+   "channels": [
+    "815머니톡",
+    "경제 읽어주는 남자 (김광석)",
+    "삼프로TV 3PROTV",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "뉴욕증시",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "약세",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "2027년",
      "videos": 2,
      "channels": 1
+    },
+    {
+     "word": "몰려온다",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "금리인상",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "유동성",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "미국증시",
+   "name": "미국증시",
+   "video_count": 4,
+   "channel_count": 4,
+   "total_views": 977797,
+   "latest": "2026-12-30T12:19:58+09:00",
+   "video_ids": [
+    "dek6j4Odgzk",
+    "3A3hb9wtLno",
+    "zeVN1apZysA",
+    "gibvEArXmK8"
+   ],
+   "channels": [
+    "815머니톡",
+    "내일은 투자왕 - 김단테",
+    "삼프로TV 3PROTV",
+    "증시각도기TV"
+   ],
+   "subtopics": [
+    {
+     "word": "뉴욕증시",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "트럼프",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "약세",
+     "videos": 2,
+     "channels": 2
     }
    ],
    "active": true
@@ -191,7 +273,7 @@
    "name": "중국경제",
    "video_count": 4,
    "channel_count": 3,
-   "total_views": 1420117,
+   "total_views": 1549796,
    "latest": "2026-12-29T19:15:14+09:00",
    "video_ids": [
     "pD0zWm5di-Y",
@@ -218,7 +300,7 @@
    "name": "유가·에너지",
    "video_count": 4,
    "channel_count": 3,
-   "total_views": 942381,
+   "total_views": 989573,
    "latest": "2026-12-28T22:45:59+09:00",
    "video_ids": [
     "zYzbxgN2qec",
@@ -241,47 +323,6 @@
      "word": "12월",
      "videos": 2,
      "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "금리_연준",
-   "name": "금리·연준",
-   "video_count": 4,
-   "channel_count": 2,
-   "total_views": 416579,
-   "latest": "2026-12-30T06:05:22+09:00",
-   "video_ids": [
-    "gNIx4QpH3ig",
-    "EHwWraIsLTM",
-    "zeVN1apZysA",
-    "t_iXEs4dJJ4"
-   ],
-   "channels": [
-    "경제 읽어주는 남자 (김광석)",
-    "증시각도기TV"
-   ],
-   "subtopics": [
-    {
-     "word": "2027년",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "몰려온다",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "금리인상",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "유동성",
-     "videos": 2,
-     "channels": 1
     }
    ],
    "active": true
