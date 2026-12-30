@@ -1,14 +1,15 @@
 {
- "updated_at": "2026-12-30T08:59:49.471011+09:00",
+ "updated_at": "2026-12-30T11:20:01.765615+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 9,
+   "video_count": 10,
    "channel_count": 8,
-   "total_views": 153137,
-   "latest": "2026-12-30T08:30:58+09:00",
+   "total_views": 226039,
+   "latest": "2026-12-30T09:00:00+09:00",
    "video_ids": [
+    "uAZCZwilt1o",
     "9HvkGIQdsfE",
     "vQYYJl-vueE",
     "H3Zj1NG8mho",
@@ -54,6 +55,11 @@
      "word": "월가",
      "videos": 2,
      "channels": 2
+    },
+    {
+     "word": "있습니다",
+     "videos": 2,
+     "channels": 1
     }
    ],
    "active": true
@@ -63,9 +69,10 @@
    "name": "반도체",
    "video_count": 13,
    "channel_count": 7,
-   "total_views": 855362,
-   "latest": "2026-12-30T07:53:47+09:00",
+   "total_views": 888915,
+   "latest": "2026-12-30T10:47:02+09:00",
    "video_ids": [
+    "3HEPD7kllOM",
     "AvpOwE84Dcg",
     "vQYYJl-vueE",
     "qqRibMpSvf8",
@@ -73,7 +80,6 @@
     "nTZ3xlYuOLs",
     "siF_cJNfeIo",
     "uNZa3ZU1W5Y",
-    "8ZblvA_H8xY",
     "zeVN1apZysA",
     "nE5QUl5KFxc",
     "oJhLphGccjw",
@@ -92,7 +98,7 @@
    "subtopics": [
     {
      "word": "2027년",
-     "videos": 7,
+     "videos": 6,
      "channels": 4
     },
     {
@@ -102,7 +108,7 @@
     },
     {
      "word": "대표",
-     "videos": 3,
+     "videos": 4,
      "channels": 3
     },
     {
@@ -111,12 +117,12 @@
      "channels": 2
     },
     {
-     "word": "1분기",
+     "word": "마이크론",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "미국",
+     "word": "1분기",
      "videos": 2,
      "channels": 2
     }
@@ -126,13 +132,12 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 9,
+   "video_count": 8,
    "channel_count": 4,
-   "total_views": 342246,
+   "total_views": 326439,
    "latest": "2026-12-30T08:35:08+09:00",
    "video_ids": [
     "IxLdVQIqro4",
-    "AO4_wZBvkqo",
     "nTZ3xlYuOLs",
     "siF_cJNfeIo",
     "7jcUOEKGM0U",
@@ -150,18 +155,18 @@
    "subtopics": [
     {
      "word": "코스피",
-     "videos": 7,
+     "videos": 6,
      "channels": 4
     },
     {
      "word": "코스닥",
-     "videos": 4,
-     "channels": 4
+     "videos": 3,
+     "channels": 3
     },
     {
      "word": "2027년",
-     "videos": 5,
-     "channels": 3
+     "videos": 4,
+     "channels": 2
     },
     {
      "word": "종목장세",
@@ -174,9 +179,9 @@
      "channels": 2
     },
     {
-     "word": "증시",
+     "word": "SK하이닉스",
      "videos": 2,
-     "channels": 2
+     "channels": 1
     }
    ],
    "active": true
@@ -184,19 +189,17 @@
   {
    "id": "중국경제",
    "name": "중국경제",
-   "video_count": 5,
-   "channel_count": 4,
-   "total_views": 1322511,
+   "video_count": 4,
+   "channel_count": 3,
+   "total_views": 1420117,
    "latest": "2026-12-29T19:15:14+09:00",
    "video_ids": [
     "pD0zWm5di-Y",
     "znAMN9fIwiU",
     "szo-q5S-NNM",
-    "8ZblvA_H8xY",
     "zuz06qjpNaM"
    ],
    "channels": [
-    "815머니톡",
     "달란트투자",
     "박종훈의 지식한방",
     "언더스탠딩"
@@ -204,12 +207,7 @@
    "subtopics": [
     {
      "word": "중국",
-     "videos": 4,
-     "channels": 3
-    },
-    {
-     "word": "미국",
-     "videos": 2,
+     "videos": 3,
      "channels": 2
     }
    ],
@@ -220,7 +218,7 @@
    "name": "유가·에너지",
    "video_count": 4,
    "channel_count": 3,
-   "total_views": 913334,
+   "total_views": 942381,
    "latest": "2026-12-28T22:45:59+09:00",
    "video_ids": [
     "zYzbxgN2qec",
@@ -252,7 +250,7 @@
    "name": "금리·연준",
    "video_count": 4,
    "channel_count": 2,
-   "total_views": 391675,
+   "total_views": 416579,
    "latest": "2026-12-30T06:05:22+09:00",
    "video_ids": [
     "gNIx4QpH3ig",
