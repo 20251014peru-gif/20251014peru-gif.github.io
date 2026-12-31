@@ -1,14 +1,15 @@
 {
- "updated_at": "2027-01-01T02:36:23.755108+09:00",
+ "updated_at": "2027-01-01T08:57:07.655748+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 17,
-   "channel_count": 10,
-   "total_views": 721934,
-   "latest": "2026-12-31T19:00:05+09:00",
+   "video_count": 16,
+   "channel_count": 9,
+   "total_views": 565489,
+   "latest": "2027-01-01T07:00:38+09:00",
    "video_ids": [
+    "qN3UUlWEYuM",
     "HDxcaBnFNTk",
     "wa8YJNI_Efo",
     "rPmIYQ3JZhM",
@@ -18,14 +19,12 @@
     "NunwdnC4ZPw",
     "idp89EgIpJA",
     "3nUPcXzF1Zc",
-    "Pv7_9wNCtb4",
     "32u2oxZqktk",
     "GURb5e3yq1w",
     "GF2hn33KQ7s",
     "WzwAwdQ0jIM",
     "3DIVe6lwyxo",
-    "uAZCZwilt1o",
-    "9HvkGIQdsfE"
+    "uAZCZwilt1o"
    ],
    "channels": [
     "815머니톡",
@@ -35,20 +34,19 @@
     "미주은 (미국주식으로 은퇴하기)",
     "소수몽키",
     "이효석아카데미",
-    "증시각도기TV",
     "체슬리TV (박세익)",
     "티타임즈TV"
    ],
    "subtopics": [
     {
      "word": "2027년",
-     "videos": 8,
-     "channels": 6
+     "videos": 7,
+     "channels": 5
     },
     {
      "word": "반도체",
-     "videos": 3,
-     "channels": 3
+     "videos": 2,
+     "channels": 2
     },
     {
      "word": "주도주",
@@ -61,12 +59,12 @@
      "channels": 2
     },
     {
-     "word": "체슬리투자자문",
+     "word": "팟캐스트",
      "videos": 2,
      "channels": 1
     },
     {
-     "word": "워매신박",
+     "word": "준비하",
      "videos": 2,
      "channels": 1
     }
@@ -76,13 +74,12 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 14,
-   "channel_count": 8,
-   "total_views": 772409,
+   "video_count": 12,
+   "channel_count": 7,
+   "total_views": 850805,
    "latest": "2026-12-31T20:00:33+09:00",
    "video_ids": [
     "PL2t_vwK0Zg",
-    "DaYJsS1zexg",
     "F7eTz40Itj4",
     "NAZ8WSqn25Y",
     "UCVZGSEGmtA",
@@ -92,7 +89,6 @@
     "pYvdMqaO6Lg",
     "QP0VAc3RqJ4",
     "NunwdnC4ZPw",
-    "Pv7_9wNCtb4",
     "TnRTNsUY3gM",
     "WzwAwdQ0jIM"
    ],
@@ -103,8 +99,7 @@
     "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
     "이효석아카데미",
-    "증시각도기TV",
-    "체슬리TV (박세익)"
+    "증시각도기TV"
    ],
    "subtopics": [
     {
@@ -133,7 +128,7 @@
      "channels": 2
     },
     {
-     "word": "중국",
+     "word": "대표",
      "videos": 2,
      "channels": 2
     }
@@ -145,12 +140,12 @@
    "name": "국내증시",
    "video_count": 6,
    "channel_count": 5,
-   "total_views": 575694,
-   "latest": "2026-12-31T20:00:33+09:00",
+   "total_views": 443475,
+   "latest": "2027-01-01T08:00:05+09:00",
    "video_ids": [
+    "oQwekGykqzY",
     "PL2t_vwK0Zg",
     "QP0VAc3RqJ4",
-    "1bhWktndLJM",
     "wU7bl_pejmE",
     "cCoIR4Jsq1A",
     "Nz1QknY02K8"
@@ -197,11 +192,59 @@
    "active": true
   },
   {
+   "id": "바이오",
+   "name": "바이오",
+   "video_count": 4,
+   "channel_count": 4,
+   "total_views": 282558,
+   "latest": "2027-01-01T06:00:37+09:00",
+   "video_ids": [
+    "wdUE84js0A8",
+    "cPx-8wv6WIA",
+    "idp89EgIpJA",
+    "Nz1QknY02K8"
+   ],
+   "channels": [
+    "소수몽키",
+    "언더스탠딩",
+    "증시각도기TV",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [],
+   "active": true
+  },
+  {
+   "id": "부동산",
+   "name": "부동산",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 127822,
+   "latest": "2027-01-01T06:05:34+09:00",
+   "video_ids": [
+    "1bh6rgWt3-c",
+    "n5eMMPA6VbU",
+    "kQ_al5mbEj0"
+   ],
+   "channels": [
+    "경제 읽어주는 남자 (김광석)",
+    "달란트투자",
+    "언더스탠딩"
+   ],
+   "subtopics": [
+    {
+     "word": "기자",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "배당_ETF",
    "name": "배당·ETF",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 51468,
+   "total_views": 160612,
    "latest": "2026-12-31T22:29:15+09:00",
    "video_ids": [
     "g5cqGRALSe4",
@@ -212,46 +255,6 @@
     "소수몽키",
     "증시각도기TV",
     "홍춘욱의 경제강의노트"
-   ],
-   "subtopics": [],
-   "active": true
-  },
-  {
-   "id": "바이오",
-   "name": "바이오",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 258422,
-   "latest": "2026-12-31T21:25:37+09:00",
-   "video_ids": [
-    "cPx-8wv6WIA",
-    "idp89EgIpJA",
-    "Nz1QknY02K8"
-   ],
-   "channels": [
-    "소수몽키",
-    "언더스탠딩",
-    "증시각도기TV"
-   ],
-   "subtopics": [],
-   "active": true
-  },
-  {
-   "id": "정책_정치",
-   "name": "정책·정치",
-   "video_count": 3,
-   "channel_count": 3,
-   "total_views": 751934,
-   "latest": "2026-12-30T19:06:05+09:00",
-   "video_ids": [
-    "Mac2qvs525c",
-    "ZgG7HoMVoXI",
-    "9HvkGIQdsfE"
-   ],
-   "channels": [
-    "슈카월드",
-    "언더스탠딩",
-    "증시각도기TV"
    ],
    "subtopics": [],
    "active": true
