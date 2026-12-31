@@ -1,14 +1,15 @@
 {
- "updated_at": "2026-12-31T09:13:34.421551+09:00",
+ "updated_at": "2026-12-31T11:01:43.620868+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 18,
+   "video_count": 19,
    "channel_count": 11,
-   "total_views": 614872,
-   "latest": "2026-12-31T08:45:22+09:00",
+   "total_views": 661805,
+   "latest": "2026-12-31T09:34:06+09:00",
    "video_ids": [
+    "v-bZonIhAkc",
     "QP0VAc3RqJ4",
     "NunwdnC4ZPw",
     "-QovwPVJELQ",
@@ -76,11 +77,74 @@
    "active": true
   },
   {
+   "id": "반도체",
+   "name": "반도체",
+   "video_count": 12,
+   "channel_count": 6,
+   "total_views": 602344,
+   "latest": "2026-12-31T11:00:02+09:00",
+   "video_ids": [
+    "pYvdMqaO6Lg",
+    "QP0VAc3RqJ4",
+    "NunwdnC4ZPw",
+    "mDCQe3gz4KY",
+    "xPqFJYy6ICw",
+    "Pv7_9wNCtb4",
+    "TnRTNsUY3gM",
+    "dris_qJGBrI",
+    "k3VgPcN_cw4",
+    "JXf3PdG30u8",
+    "qqRibMpSvf8",
+    "uNZa3ZU1W5Y"
+   ],
+   "channels": [
+    "815머니톡",
+    "경제 읽어주는 남자 (김광석)",
+    "삼프로TV 3PROTV",
+    "슈퍼개미 이세무사TV",
+    "이효석아카데미",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [
+    {
+     "word": "2027년",
+     "videos": 7,
+     "channels": 4
+    },
+    {
+     "word": "AI",
+     "videos": 3,
+     "channels": 3
+    },
+    {
+     "word": "대표",
+     "videos": 4,
+     "channels": 2
+    },
+    {
+     "word": "주도주",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "코스닥",
+     "videos": 3,
+     "channels": 2
+    },
+    {
+     "word": "코스피",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "국내증시",
    "name": "국내증시",
    "video_count": 11,
    "channel_count": 6,
-   "total_views": 731133,
+   "total_views": 802447,
    "latest": "2026-12-31T08:45:22+09:00",
    "video_ids": [
     "QP0VAc3RqJ4",
@@ -138,73 +202,11 @@
    "active": true
   },
   {
-   "id": "반도체",
-   "name": "반도체",
-   "video_count": 11,
-   "channel_count": 6,
-   "total_views": 567030,
-   "latest": "2026-12-31T08:45:22+09:00",
-   "video_ids": [
-    "QP0VAc3RqJ4",
-    "NunwdnC4ZPw",
-    "mDCQe3gz4KY",
-    "xPqFJYy6ICw",
-    "Pv7_9wNCtb4",
-    "TnRTNsUY3gM",
-    "dris_qJGBrI",
-    "k3VgPcN_cw4",
-    "JXf3PdG30u8",
-    "qqRibMpSvf8",
-    "uNZa3ZU1W5Y"
-   ],
-   "channels": [
-    "815머니톡",
-    "경제 읽어주는 남자 (김광석)",
-    "삼프로TV 3PROTV",
-    "슈퍼개미 이세무사TV",
-    "이효석아카데미",
-    "체슬리TV (박세익)"
-   ],
-   "subtopics": [
-    {
-     "word": "2027년",
-     "videos": 7,
-     "channels": 4
-    },
-    {
-     "word": "AI",
-     "videos": 3,
-     "channels": 3
-    },
-    {
-     "word": "주도주",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "코스닥",
-     "videos": 3,
-     "channels": 2
-    },
-    {
-     "word": "코스피",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "한국",
-     "videos": 2,
-     "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
    "id": "정책_정치",
    "name": "정책·정치",
    "video_count": 4,
    "channel_count": 4,
-   "total_views": 571107,
+   "total_views": 617920,
    "latest": "2026-12-30T19:06:05+09:00",
    "video_ids": [
     "Mac2qvs525c",
@@ -232,7 +234,7 @@
    "name": "금리·연준",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 138735,
+   "total_views": 144769,
    "latest": "2026-12-30T21:00:27+09:00",
    "video_ids": [
     "rJXhONDXkGk",
@@ -277,7 +279,7 @@
    "name": "환율·달러",
    "video_count": 3,
    "channel_count": 2,
-   "total_views": 1002054,
+   "total_views": 1022689,
    "latest": "2026-12-30T19:03:50+09:00",
    "video_ids": [
     "3nUPcXzF1Zc",
