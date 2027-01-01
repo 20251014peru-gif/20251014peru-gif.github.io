@@ -1,14 +1,15 @@
 {
- "updated_at": "2027-01-01T11:19:29.050863+09:00",
+ "updated_at": "2027-01-01T16:45:57.772177+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
    "video_count": 15,
-   "channel_count": 9,
-   "total_views": 475991,
-   "latest": "2027-01-01T09:00:04+09:00",
+   "channel_count": 8,
+   "total_views": 428711,
+   "latest": "2027-01-01T12:00:23+09:00",
    "video_ids": [
+    "zmjugWtT_RM",
     "mHhT8EB8RFM",
     "qN3UUlWEYuM",
     "HDxcaBnFNTk",
@@ -22,14 +23,12 @@
     "32u2oxZqktk",
     "GURb5e3yq1w",
     "GF2hn33KQ7s",
-    "WzwAwdQ0jIM",
-    "3DIVe6lwyxo"
+    "WzwAwdQ0jIM"
    ],
    "channels": [
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "경제사냥꾼",
-    "내일은 투자왕 - 김단테",
     "미주은 (미국주식으로 은퇴하기)",
     "소수몽키",
     "이효석아카데미",
@@ -39,8 +38,8 @@
    "subtopics": [
     {
      "word": "2027년",
-     "videos": 6,
-     "channels": 4
+     "videos": 7,
+     "channels": 5
     },
     {
      "word": "대표",
@@ -53,17 +52,17 @@
      "channels": 2
     },
     {
+     "word": "투자자들",
+     "videos": 2,
+     "channels": 1
+    },
+    {
      "word": "팟캐스트",
      "videos": 2,
      "channels": 1
     },
     {
      "word": "준비하",
-     "videos": 2,
-     "channels": 1
-    },
-    {
-     "word": "리서치",
      "videos": 2,
      "channels": 1
     }
@@ -74,16 +73,16 @@
    "id": "반도체",
    "name": "반도체",
    "video_count": 10,
-   "channel_count": 7,
-   "total_views": 650815,
-   "latest": "2027-01-01T09:00:04+09:00",
+   "channel_count": 6,
+   "total_views": 547524,
+   "latest": "2027-01-01T16:30:28+09:00",
    "video_ids": [
+    "TpC0BZg5YR4",
+    "u1CBkdB-BTs",
+    "U78SyStcdVE",
     "mHhT8EB8RFM",
     "PL2t_vwK0Zg",
     "F7eTz40Itj4",
-    "NAZ8WSqn25Y",
-    "UCVZGSEGmtA",
-    "sSINLhp63ng",
     "lMa_Awgzewo",
     "NunwdnC4ZPw",
     "TnRTNsUY3gM",
@@ -93,7 +92,6 @@
     "815머니톡",
     "경제 읽어주는 남자 (김광석)",
     "달란트투자",
-    "삼프로TV 3PROTV",
     "슈퍼개미 이세무사TV",
     "이효석아카데미",
     "증시각도기TV"
@@ -107,67 +105,27 @@
     {
      "word": "삼성전자",
      "videos": 7,
-     "channels": 4
-    },
-    {
-     "word": "SK하이닉스",
-     "videos": 5,
-     "channels": 2
-    },
-    {
-     "word": "결정적",
-     "videos": 2,
-     "channels": 2
+     "channels": 3
     },
     {
      "word": "D램",
-     "videos": 2,
+     "videos": 3,
      "channels": 2
     },
     {
      "word": "대표",
-     "videos": 2,
+     "videos": 3,
      "channels": 2
-    }
-   ],
-   "active": true
-  },
-  {
-   "id": "바이오",
-   "name": "바이오",
-   "video_count": 5,
-   "channel_count": 5,
-   "total_views": 302307,
-   "latest": "2027-01-01T09:00:04+09:00",
-   "video_ids": [
-    "mHhT8EB8RFM",
-    "wdUE84js0A8",
-    "cPx-8wv6WIA",
-    "idp89EgIpJA",
-    "Nz1QknY02K8"
-   ],
-   "channels": [
-    "815머니톡",
-    "소수몽키",
-    "언더스탠딩",
-    "증시각도기TV",
-    "체슬리TV (박세익)"
-   ],
-   "subtopics": [
+    },
     {
-     "word": "만에",
+     "word": "1월",
      "videos": 2,
      "channels": 2
     },
     {
-     "word": "AI",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "신약",
-     "videos": 2,
-     "channels": 2
+     "word": "SK하이닉스",
+     "videos": 5,
+     "channels": 1
     }
    ],
    "active": true
@@ -175,11 +133,12 @@
   {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 5,
+   "video_count": 6,
    "channel_count": 5,
-   "total_views": 369207,
-   "latest": "2027-01-01T08:00:05+09:00",
+   "total_views": 413526,
+   "latest": "2027-01-01T14:00:01+09:00",
    "video_ids": [
+    "u1CBkdB-BTs",
     "oQwekGykqzY",
     "PL2t_vwK0Zg",
     "wU7bl_pejmE",
@@ -218,6 +177,77 @@
      "word": "네이버",
      "videos": 2,
      "channels": 2
+    },
+    {
+     "word": "SK하이닉스",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "바이오",
+   "name": "바이오",
+   "video_count": 5,
+   "channel_count": 5,
+   "total_views": 373255,
+   "latest": "2027-01-01T09:00:04+09:00",
+   "video_ids": [
+    "mHhT8EB8RFM",
+    "wdUE84js0A8",
+    "cPx-8wv6WIA",
+    "idp89EgIpJA",
+    "Nz1QknY02K8"
+   ],
+   "channels": [
+    "815머니톡",
+    "소수몽키",
+    "언더스탠딩",
+    "증시각도기TV",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [
+    {
+     "word": "만에",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "AI",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "신약",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
+   "id": "정책_정치",
+   "name": "정책·정치",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 656337,
+   "latest": "2027-01-01T13:00:30+09:00",
+   "video_ids": [
+    "3FmMFb7i1O0",
+    "Mac2qvs525c",
+    "ZgG7HoMVoXI"
+   ],
+   "channels": [
+    "삼프로TV 3PROTV",
+    "슈카월드",
+    "언더스탠딩"
+   ],
+   "subtopics": [
+    {
+     "word": "교수",
+     "videos": 2,
+     "channels": 2
     }
    ],
    "active": true
@@ -227,7 +257,7 @@
    "name": "미국증시",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 285889,
+   "total_views": 563434,
    "latest": "2027-01-01T09:56:29+09:00",
    "video_ids": [
     "Hwd9OKZZzb0",
@@ -247,7 +277,7 @@
    "name": "부동산",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 144143,
+   "total_views": 178017,
    "latest": "2027-01-01T06:05:34+09:00",
    "video_ids": [
     "1bh6rgWt3-c",
@@ -273,7 +303,7 @@
    "name": "배당·ETF",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 190645,
+   "total_views": 242951,
    "latest": "2026-12-31T22:29:15+09:00",
    "video_ids": [
     "g5cqGRALSe4",
@@ -287,6 +317,40 @@
    ],
    "subtopics": [],
    "active": true
+  },
+  {
+   "id": "환율_달러",
+   "name": "환율·달러",
+   "video_count": 3,
+   "channel_count": 1,
+   "total_views": 27767,
+   "latest": "2027-01-01T12:00:23+09:00",
+   "video_ids": [
+    "zmjugWtT_RM",
+    "wa8YJNI_Efo",
+    "3nUPcXzF1Zc"
+   ],
+   "channels": [
+    "경제사냥꾼"
+   ],
+   "subtopics": [
+    {
+     "word": "투자자들",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "1월",
+     "videos": 2,
+     "channels": 1
+    },
+    {
+     "word": "4일",
+     "videos": 2,
+     "channels": 1
+    }
+   ],
+   "active": false
   }
  ]
 }
