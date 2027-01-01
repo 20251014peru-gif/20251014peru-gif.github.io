@@ -1,21 +1,21 @@
 {
- "updated_at": "2027-01-01T08:57:07.655748+09:00",
+ "updated_at": "2027-01-01T11:19:29.050863+09:00",
  "topics": [
   {
    "id": "AI_엔비디아",
    "name": "AI·엔비디아",
-   "video_count": 16,
+   "video_count": 15,
    "channel_count": 9,
-   "total_views": 565489,
-   "latest": "2027-01-01T07:00:38+09:00",
+   "total_views": 475991,
+   "latest": "2027-01-01T09:00:04+09:00",
    "video_ids": [
+    "mHhT8EB8RFM",
     "qN3UUlWEYuM",
     "HDxcaBnFNTk",
     "wa8YJNI_Efo",
     "rPmIYQ3JZhM",
     "U6STcZnmgbw",
     "v-bZonIhAkc",
-    "QP0VAc3RqJ4",
     "NunwdnC4ZPw",
     "idp89EgIpJA",
     "3nUPcXzF1Zc",
@@ -23,8 +23,7 @@
     "GURb5e3yq1w",
     "GF2hn33KQ7s",
     "WzwAwdQ0jIM",
-    "3DIVe6lwyxo",
-    "uAZCZwilt1o"
+    "3DIVe6lwyxo"
    ],
    "channels": [
     "815머니톡",
@@ -40,16 +39,11 @@
    "subtopics": [
     {
      "word": "2027년",
-     "videos": 7,
-     "channels": 5
+     "videos": 6,
+     "channels": 4
     },
     {
-     "word": "반도체",
-     "videos": 2,
-     "channels": 2
-    },
-    {
-     "word": "주도주",
+     "word": "대표",
      "videos": 2,
      "channels": 2
     },
@@ -67,6 +61,11 @@
      "word": "준비하",
      "videos": 2,
      "channels": 1
+    },
+    {
+     "word": "리서치",
+     "videos": 2,
+     "channels": 1
     }
    ],
    "active": true
@@ -74,20 +73,18 @@
   {
    "id": "반도체",
    "name": "반도체",
-   "video_count": 12,
+   "video_count": 10,
    "channel_count": 7,
-   "total_views": 850805,
-   "latest": "2026-12-31T20:00:33+09:00",
+   "total_views": 650815,
+   "latest": "2027-01-01T09:00:04+09:00",
    "video_ids": [
+    "mHhT8EB8RFM",
     "PL2t_vwK0Zg",
     "F7eTz40Itj4",
     "NAZ8WSqn25Y",
     "UCVZGSEGmtA",
-    "me4Cc8WXuTI",
     "sSINLhp63ng",
     "lMa_Awgzewo",
-    "pYvdMqaO6Lg",
-    "QP0VAc3RqJ4",
     "NunwdnC4ZPw",
     "TnRTNsUY3gM",
     "WzwAwdQ0jIM"
@@ -104,8 +101,8 @@
    "subtopics": [
     {
      "word": "2027년",
-     "videos": 7,
-     "channels": 6
+     "videos": 5,
+     "channels": 5
     },
     {
      "word": "삼성전자",
@@ -114,7 +111,7 @@
     },
     {
      "word": "SK하이닉스",
-     "videos": 4,
+     "videos": 5,
      "channels": 2
     },
     {
@@ -123,7 +120,7 @@
      "channels": 2
     },
     {
-     "word": "주도주",
+     "word": "D램",
      "videos": 2,
      "channels": 2
     },
@@ -136,16 +133,55 @@
    "active": true
   },
   {
+   "id": "바이오",
+   "name": "바이오",
+   "video_count": 5,
+   "channel_count": 5,
+   "total_views": 302307,
+   "latest": "2027-01-01T09:00:04+09:00",
+   "video_ids": [
+    "mHhT8EB8RFM",
+    "wdUE84js0A8",
+    "cPx-8wv6WIA",
+    "idp89EgIpJA",
+    "Nz1QknY02K8"
+   ],
+   "channels": [
+    "815머니톡",
+    "소수몽키",
+    "언더스탠딩",
+    "증시각도기TV",
+    "체슬리TV (박세익)"
+   ],
+   "subtopics": [
+    {
+     "word": "만에",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "AI",
+     "videos": 2,
+     "channels": 2
+    },
+    {
+     "word": "신약",
+     "videos": 2,
+     "channels": 2
+    }
+   ],
+   "active": true
+  },
+  {
    "id": "국내증시",
    "name": "국내증시",
-   "video_count": 6,
+   "video_count": 5,
    "channel_count": 5,
-   "total_views": 443475,
+   "total_views": 369207,
    "latest": "2027-01-01T08:00:05+09:00",
    "video_ids": [
     "oQwekGykqzY",
     "PL2t_vwK0Zg",
-    "QP0VAc3RqJ4",
     "wU7bl_pejmE",
     "cCoIR4Jsq1A",
     "Nz1QknY02K8"
@@ -162,11 +198,6 @@
      "word": "코스피",
      "videos": 4,
      "channels": 4
-    },
-    {
-     "word": "2027년",
-     "videos": 2,
-     "channels": 2
     },
     {
      "word": "코스닥",
@@ -192,23 +223,21 @@
    "active": true
   },
   {
-   "id": "바이오",
-   "name": "바이오",
-   "video_count": 4,
-   "channel_count": 4,
-   "total_views": 282558,
-   "latest": "2027-01-01T06:00:37+09:00",
+   "id": "미국증시",
+   "name": "미국증시",
+   "video_count": 3,
+   "channel_count": 3,
+   "total_views": 285889,
+   "latest": "2027-01-01T09:56:29+09:00",
    "video_ids": [
-    "wdUE84js0A8",
-    "cPx-8wv6WIA",
-    "idp89EgIpJA",
-    "Nz1QknY02K8"
+    "Hwd9OKZZzb0",
+    "gK-MC4sc5M4",
+    "GF2hn33KQ7s"
    ],
    "channels": [
-    "소수몽키",
-    "언더스탠딩",
-    "증시각도기TV",
-    "체슬리TV (박세익)"
+    "내일은 투자왕 - 김단테",
+    "미주은 (미국주식으로 은퇴하기)",
+    "증시각도기TV"
    ],
    "subtopics": [],
    "active": true
@@ -218,7 +247,7 @@
    "name": "부동산",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 127822,
+   "total_views": 144143,
    "latest": "2027-01-01T06:05:34+09:00",
    "video_ids": [
     "1bh6rgWt3-c",
@@ -244,7 +273,7 @@
    "name": "배당·ETF",
    "video_count": 3,
    "channel_count": 3,
-   "total_views": 160612,
+   "total_views": 190645,
    "latest": "2026-12-31T22:29:15+09:00",
    "video_ids": [
     "g5cqGRALSe4",
