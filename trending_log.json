@@ -55,7 +55,7 @@
   },
   "신의 구슬": {
    "first": "2026-12-07 02:23",
-   "seen": 9,
+   "seen": 10,
    "hits": [
     "2026-12-07 02:23",
     "2026-12-07 08:32",
@@ -65,9 +65,10 @@
     "2026-12-21 07:40",
     "2026-12-27 07:45",
     "2026-12-28 05:11",
-    "2026-12-28 09:08"
+    "2026-12-28 09:08",
+    "2027-01-03 02:09"
    ],
-   "last": "2026-12-28 09:08",
+   "last": "2027-01-03 02:09",
    "traffic": "",
    "invest": false,
    "score": 0,
@@ -427,24 +428,6 @@
     "영주시, 전통시장 활성화 사업 국비 12억3천만원 확보"
    ]
   },
-  "xsmb": {
-   "first": "2026-12-18 22:27",
-   "seen": 2,
-   "hits": [
-    "2026-12-18 22:27",
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "500+",
-   "invest": false,
-   "score": 0,
-   "why": [],
-   "src": "google",
-   "news": [
-    "kết quả xổ số miền bắc tra cứu 300 ngày - Ứng dụng trên Google Play",
-    "XSMB 20/12. Kết quả xổ số miền Bắc hôm nay ngày 20/12/2026. XSMB chủ Nhật ngày 20/12"
-   ]
-  },
   "설현": {
    "first": "2026-12-18 22:27",
    "seen": 2,
@@ -520,22 +503,6 @@
     "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\""
    ]
   },
-  "조희대 탄핵 대리인단 전관예우": {
-   "first": "2026-12-19 16:02",
-   "seen": 2,
-   "hits": [
-    "2026-12-19 16:02",
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "",
-   "invest": false,
-   "score": -1,
-   "why": [
-    "경제면 0/18"
-   ],
-   "src": "signal"
-  },
   "중국 메르스 확진": {
    "first": "2026-12-19 16:02",
    "seen": 3,
@@ -571,63 +538,6 @@
    ],
    "src": "signal"
   },
-  "이정재": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "200+",
-   "invest": false,
-   "score": 0,
-   "why": [
-    "경제면 1/8"
-   ],
-   "src": "google",
-   "news": [
-    "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
-    "이정재, 박살난 피부 상태 공개… “참담한 심정” [DA피플]"
-   ]
-  },
-  "소득세": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "200+",
-   "invest": false,
-   "score": 2,
-   "why": [
-    "경제면 7/15"
-   ],
-   "src": "google",
-   "news": [
-    "감사원 \"종합소득세, 꼭 법정기간에 신고안해도…사전예약 가능\"",
-    "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택"
-   ]
-  },
-  "브렌트퍼드 대 뉴캐슬": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "2000+",
-   "invest": false,
-   "score": -4,
-   "why": [
-    "단어  / 무관 시즌,감독 (-4)"
-   ],
-   "src": "google",
-   "news": [
-    "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
-    "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외"
-   ]
-  },
   "weather tomorrow": {
    "first": "2026-12-19 22:10",
    "seen": 2,
@@ -644,92 +554,6 @@
    "news": [
     "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
     "Red flood warning issued in Ayrshire amid Boxing Day downpour"
-   ]
-  },
-  "погода завтра": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "1000+",
-   "invest": false,
-   "score": 0,
-   "why": [],
-   "src": "google"
-  },
-  "띠": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "1000+",
-   "invest": false,
-   "score": 1,
-   "why": [
-    "경제면 2/9"
-   ],
-   "src": "google",
-   "news": [
-    "[2027년 새해운세] 띠별 올해의 운세(2027년 2월 4일~2028년 2월 3일까지)",
-    "2027년 좋은 띠"
-   ]
-  },
-  "thời tiết ngày mai": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "2000+",
-   "invest": false,
-   "score": 0,
-   "why": [],
-   "src": "google",
-   "news": [
-    "Miền Bắc chuyển rét, Nam Bộ vẫn nắng nóng là do đâu?",
-    "Cảnh báo vùng biển Hải Phòng có gió giật cấp 9, sóng cao tới 4 m, biển động mạnh"
-   ]
-  },
-  "cuaca besok": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "500+",
-   "invest": false,
-   "score": 0,
-   "why": [],
-   "src": "google",
-   "news": [
-    "BMKG Keluarkan Peringatan Dini Cuaca Jakarta",
-    "Tujuh Belas Provinsi Siaga Hujan Lebat"
-   ]
-  },
-  "중동호흡기증후군": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "500+",
-   "invest": false,
-   "score": -5,
-   "why": [
-    "경제면 0/20",
-    "단어  / 무관 사망,숨져 (-4)"
-   ],
-   "src": "google",
-   "news": [
-    "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
-    "11년 전 공포에 떨었었는데 “한국인은 잊지 못해”…中서 다시 발생한 ‘메르스’"
    ]
   },
   "장재인 사랑이 온다 OST 발매": {
@@ -762,68 +586,6 @@
    "score": -1,
    "why": [
     "경제면 0/11"
-   ],
-   "src": "signal"
-  },
-  "내일 날씨": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "",
-   "invest": false,
-   "score": -3,
-   "why": [
-    "경제면 0/14",
-    "단어  / 무관 날씨 (-2)"
-   ],
-   "src": "signal"
-  },
-  "트럼프 김정은 회동 가능성": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "",
-   "invest": false,
-   "score": 1,
-   "why": [
-    "경제면 1/20",
-    "단어 무역 (+1)"
-   ],
-   "src": "signal"
-  },
-  "조수미 특집에 심장 요동치는 가수들": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "",
-   "invest": false,
-   "score": -2,
-   "why": [
-    "단어  / 무관 가수 (-2)"
-   ],
-   "src": "signal"
-  },
-  "송혜교, 강렬하게 더글로리 문동은?": {
-   "first": "2026-12-19 22:10",
-   "seen": 1,
-   "hits": [
-    "2026-12-19 22:10"
-   ],
-   "last": "2026-12-19 22:10",
-   "traffic": "",
-   "invest": false,
-   "score": 1,
-   "why": [
-    "단어 유가 (+1)"
    ],
    "src": "signal"
   },
@@ -16281,7 +16043,302 @@
     "단어  / 무관 결혼,이혼,배우 (-4)"
    ],
    "src": "signal"
+  },
+  "세리에 a": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "100+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "단어  / 무관 우승,득점 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "토리노, 베네치아에 2-1 승리…세리에A 17라운드",
+    "Nicola, 친정 토리노 상대 14전 2승 4무 8패…득점도 17-28 열세"
+   ]
+  },
+  "liverpool vs coventry": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "500+",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "google",
+   "news": [
+    "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
+    "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more"
+   ]
+  },
+  "가오슝": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "200+",
+   "invest": false,
+   "score": 0,
+   "why": [],
+   "src": "google",
+   "news": [
+    "'전참시' 리센느, 한 끼 110만 원 플렉스…가오슝 울린 '야호'",
+    "'선글라스 무대' 리센느 원이, 다래끼 5개 났는데도 겸손했다 \"선배님들이 괜찮다고 해\"('전참시')"
+   ]
+  },
+  "arsenal vs ipswich town": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "500+",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "google",
+   "news": [
+    "Arsenal vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+    "Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live"
+   ]
+  },
+  "아야세 하루카 결혼": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "200+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "단어  / 무관 결혼,배우,아이돌 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "日 톱배우 아야세 하루카, 11세 연하 아이돌 제시와 결혼 [공식]",
+    "'4살차' 박보영♥공명 같은 날, 日에선 11살차 부부 탄생..톱배우·아이돌 결혼 [Oh! 재팬]"
+   ]
+  },
+  "fotmob": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "100+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "단어  / 무관 결혼,열애,시즌 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "CF Montréal, forward Alexis Sánchez agree to mutual contract termination",
+    "‘17-Game Scoreless Humiliation’: Chilean Legend Parts Ways With MLS's Montreal"
+   ]
+  },
+  "아스널 대 입스위치": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "5000+",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 득점 (-2)"
+   ],
+   "src": "google",
+   "news": [
+    "[팬 반응] 전반전 아스널 0-0 입스위치 타운, 다우먼·플레밍 아슬아슬한 슈팅",
+    "프리미어 리그 아스날 대 입스위치 축구 예측"
+   ]
+  },
+  "브렌트퍼드 대 크리스털 팰리스": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "2000+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "단어  / 무관 시즌,감독 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "Brentford vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+    "Brentford vs Crystal Palace LIVE! Premier League score updates, news, prediction and line-ups"
+   ]
+  },
+  "지성오": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "1000+",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 고백 (-2)"
+   ],
+   "src": "google",
+   "news": [
+    "그것이 알고싶다 1518회 다시보기 : 살인범의 고백과 감춰진 시나리오 - 대전 지성오 강도살인 사건",
+    "'그것이 알고싶다' 1518회, 대전 지성오 강도살인…'살인범의 고백'과 감춰진 시나리오"
+   ]
+  },
+  "축구": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "2000+",
+   "invest": false,
+   "score": -4,
+   "why": [
+    "경제면 1/14",
+    "단어  / 무관 선수,득점,사망 (-4)"
+   ],
+   "src": "google",
+   "news": [
+    "1000억원에 바르샤행, 헛소리 아니다! '6경기 6골' 김민수 향한 스코틀랜드의 극찬 \"그와 함께 할 수 있을때 즐겨라\", \"레인저스 역대 최고 이적료 가능!\"→12월 선수상도 유력",
+    "'멀티골'로 4경기 연속 득점‥\"활력 불어넣는 선수\""
+   ]
+  },
+  "미국 이란 공습": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": 0,
+   "why": [
+    "경제면 3/20",
+    "단어 기업 / 무관 사망 (-1)"
+   ],
+   "src": "signal"
+  },
+  "박보영 공명 결혼식장 탐방": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 결혼 (-2)"
+   ],
+   "src": "signal"
+  },
+  "22기 영식 사망": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": -2,
+   "why": [
+    "단어  / 무관 사망 (-2)"
+   ],
+   "src": "signal"
+  },
+  "대구 섬유공장 화재": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/13"
+   ],
+   "src": "signal"
+  },
+  "김규하 합참의장 최전방 점검": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/14"
+   ],
+   "src": "signal"
+  },
+  "조현아의 재테크 조언": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": 1,
+   "why": [
+    "단어 투자 (+1)"
+   ],
+   "src": "signal"
+  },
+  "한준호 장관 제주 기름유출 방제 참여": {
+   "first": "2027-01-03 02:09",
+   "seen": 1,
+   "hits": [
+    "2027-01-03 02:09"
+   ],
+   "last": "2027-01-03 02:09",
+   "traffic": "",
+   "invest": false,
+   "score": -1,
+   "why": [
+    "경제면 0/20"
+   ],
+   "src": "signal"
   }
  },
- "updated": "2027-01-02 19:43"
+ "updated": "2027-01-03 02:09"
 }
